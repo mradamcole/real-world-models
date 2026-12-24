@@ -1,0 +1,471 @@
+{
+  "about": "Buildings many people know, described by eye from photos on Wikimedia Commons (file names under photos; no picture is kept here). places/LANDMARKS.md explains the fields. Shapes, towers and heights are measured; colours, rows of windows and stonework are described.",
+  "buildings": {
+    "osm-way-25795267": {
+      "name": "Yorkminster Park Baptist Church",
+      "photos": ["Yorkminster Park Baptist Church - Toronto, ON.jpg"],
+      "lower": ["stone", "#a89d86"],
+      "upper": ["stone", "#a89d86"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 6, "to": 13.5, "bay": 7, "storey": 7.5, "window": [0.3, 0.78], "colour": "#a89d86", "arched": true}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.8, "depth": 0.35, "colour": "#b9ae97"}
+      ],
+      "pediments": [
+        {"along": 63, "from": 14.9, "width": 17, "height": 2.8, "depth": 0.4, "back": 50, "colour": "#b0a58d"}
+      ],
+      "arches": [
+        {"kind": "window", "along": 59.4, "from": 6, "width": 2.5, "height": 7.1, "colour": "#3c4650", "surround": "#c0b59e"},
+        {"kind": "window", "along": 63, "from": 6, "width": 2.5, "height": 7.8, "colour": "#3c4650", "surround": "#c0b59e"},
+        {"kind": "window", "along": 66.6, "from": 6, "width": 2.5, "height": 7.1, "colour": "#3c4650", "surround": "#c0b59e"},
+        {"kind": "door", "along": 59.4, "from": 0.6, "width": 1.9, "height": 3.4, "colour": "#4a3325", "surround": "#c0b59e"},
+        {"kind": "door", "along": 63, "from": 0.6, "width": 1.9, "height": 3.4, "colour": "#4a3325", "surround": "#c0b59e"},
+        {"kind": "door", "along": 66.6, "from": 0.6, "width": 1.9, "height": 3.4, "colour": "#4a3325", "surround": "#c0b59e"}
+      ],
+      "towers": [
+        {"at": [-396, -1762], "stages": [{"size": [9.5, 9.5], "from": 0, "to": 26.3, "wall": ["stone", "#a89d86"], "bands": [{"from": 17, "to": 25, "bay": 4.6, "storey": 8, "window": [0.5, 0.74], "colour": "#a89d86", "arched": true}]}], "top": {"kind": "battlements", "height": 1.3, "colour": "#b9ae97"}}
+      ]
+    },
+    "osm-way-43809951": {
+      "name": "Christ Church Deer Park",
+      "photos": ["Christ Church Deer Park.JPG"],
+      "lower": ["stone", "#9d9a8d"],
+      "upper": ["stone", "#9d9a8d"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 1.6, "to": 4, "bay": 6, "storey": 2.4, "window": [0.2, 0.7], "colour": "#9d9a8d", "arched": true}
+      ],
+      "arches": [
+        {"kind": "window", "along": 13.4, "from": 5.6, "width": 5, "height": 7, "colour": "#38424c", "surround": "#b9b4a4"},
+        {"kind": "door", "along": 13.4, "from": 0.4, "width": 2.6, "height": 4, "colour": "#6b3f28", "surround": "#b9b4a4"}
+      ]
+    },
+    "osm-way-22372262": {
+      "name": "North Toronto Station",
+      "photos": ["North Toronto station, July 7 2025 (01).jpg", "North Toronto station 2025.jpg"],
+      "lower": ["concrete", "#b3a68c"],
+      "upper": ["concrete", "#cbbfa4"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 0.6, "to": 4.4, "bay": 4, "storey": 3.8, "window": [0.55, 0.66], "colour": "#b3a68c"},
+        {"from": 5.4, "to": 13, "bay": 9, "storey": 7.6, "window": [0.44, 0.86], "colour": "#cbbfa4", "arched": true}
+      ],
+      "ledges": [
+        {"at": 4.4, "height": 0.5, "depth": 1.4, "colour": "#6f6a5e"},
+        {"at": "top", "height": 1.0, "depth": 0.6, "colour": "#d5cab1"}
+      ],
+      "towers": [
+        {"at": [-70, -2792.5], "stages": [{"size": [7.6, 7.6], "from": 0, "to": 28, "wall": ["concrete", "#cbbfa4"], "bands": [{"from": 6, "to": 26, "bay": 3.8, "storey": 6.6, "window": [0.14, 0.4], "colour": "#cbbfa4"}]}, {"size": [8.6, 8.6], "from": 28, "to": 29, "wall": ["concrete", "#d5cab1"]}, {"size": [7.2, 7.2], "from": 29, "to": 35, "wall": ["concrete", "#cbbfa4"], "bands": [{"from": 29.4, "to": 34.6, "bay": 2.4, "storey": 5.2, "window": [0.5, 0.9], "colour": "#cbbfa4"}]}, {"size": [8, 8], "from": 35, "to": 36, "wall": ["concrete", "#d5cab1"]}, {"size": [5.4, 5.4], "from": 36, "to": 39.3, "wall": ["concrete", "#cbbfa4"]}], "top": {"kind": "pyramid", "height": 6.1, "colour": "#5f9c86"}, "clock": {"height": 37.65, "radius": 1.4}}
+      ]
+    },
+    "osm-way-59036049": {
+      "name": "Masonic Temple",
+      "photos": ["CTV Temple.jpg"],
+      "lower": ["concrete", "#b8ae9c"],
+      "upper": ["brick", "#6b5145"],
+      "upper_from": 10.5,
+      "bands": [
+        {"from": 0.8, "to": 4.6, "bay": 4.4, "storey": 3.8, "window": [0.24, 0.62], "colour": "#b8ae9c"},
+        {"from": 5.2, "to": 9.4, "bay": 4.4, "storey": 4.2, "window": [0.24, 0.56], "colour": "#b8ae9c"},
+        {"from": 11, "to": 22.5, "bay": 5.6, "storey": 5.6, "window": [0.2, 0.42], "colour": "#6b5145"}
+      ],
+      "ledges": [
+        {"at": 10, "height": 0.6, "depth": 0.3, "colour": "#c4baa8"},
+        {"at": "top", "height": 1.5, "depth": 0.6, "colour": "#c4baa8"}
+      ]
+    },
+    "osm-way-28156063": {
+      "name": "Toronto Reference Library",
+      "photos": ["TorontoReferenceLibrary8.jpg", "Toronto Reference Library April 2023.jpg"],
+      "lower": ["concrete", "#8b8881"],
+      "upper": ["brick", "#a4523a"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 0.3, "to": 4.4, "bay": 3.2, "storey": 4.1, "window": [0.92, 0.84], "colour": "#3e4144"},
+        {"from": 8.5, "to": 11, "bay": 1.6, "storey": 2.5, "window": [0.42, 0.9], "colour": "#a4523a"},
+        {"from": 27.5, "bay": 2.2, "storey": 3.4, "window": [0.95, 0.86], "colour": "#6b7478"}
+      ],
+      "towers": [
+        {"at": {"along": 76, "ahead": -7}, "stages": [{"size": [19, 17], "from": 4, "to": 17, "wall": ["metal", "#aeb6ba"], "bands": [{"from": 4.6, "to": 16.6, "bay": 3.2, "storey": 3, "window": [0.94, 0.92], "colour": "#c3cacd"}]}]}
+      ],
+      "shops_up_to": 4.2
+    },
+    "osm-way-61760101": {
+      "name": "Odd Fellows Hall",
+      "photos": ["Independent Order of Odd Fellows Hall in Toronto, May 22 2026 (cropped).jpg"],
+      "lower": ["concrete", "#2c2a29"],
+      "upper": ["brick", "#8d4631"],
+      "upper_from": 4.4,
+      "bands": [
+        {"from": 0.4, "to": 4.3, "bay": 3, "storey": 3.9, "window": [0.86, 0.8], "colour": "#2c2a29"},
+        {"from": 4.9, "to": 16.3, "bay": 2.8, "storey": 3.8, "window": [0.42, 0.6], "colour": "#8d4631"},
+        {"from": 16.4, "to": 20, "bay": 2.8, "storey": 3.6, "window": [0.46, 0.74], "colour": "#8d4631", "arched": true}
+      ],
+      "ledges": [
+        {"at": 4.4, "height": 0.4, "depth": 0.25, "colour": "#b08a6c"},
+        {"at": 8.6, "height": 0.25, "depth": 0.15, "colour": "#b08a6c"},
+        {"at": 12.4, "height": 0.25, "depth": 0.15, "colour": "#b08a6c"},
+        {"at": "top", "height": 0.7, "depth": 0.35, "colour": "#7c3d2b"}
+      ],
+      "towers": [
+        {"at": {"along": 2.4, "ahead": -2.4}, "stages": [{"size": [5.4, 5.4], "from": 4.4, "to": 22.6, "wall": ["brick", "#8d4631"], "bands": [{"from": 4.9, "to": 21, "bay": 2.7, "storey": 3.8, "window": [0.42, 0.6], "colour": "#8d4631"}]}], "top": {"kind": "battlements", "height": 0.7, "colour": "#7c3d2b"}},
+        {"at": [547, -4950], "stages": [{"size": [6, 6], "from": 16, "to": 19, "wall": ["brick", "#8d4631"]}], "top": {"kind": "pyramid", "height": 5.3, "colour": "#474a4e"}}
+      ],
+      "shops_up_to": 4.4
+    },
+    "osm-way-305364537": {
+      "name": "College Park",
+      "photos": ["College ParkYonge.jpg"],
+      "lower": ["concrete", "#aaa08d"],
+      "upper": ["concrete", "#c2b9a6"],
+      "upper_from": 7,
+      "bands": [
+        {"from": 0.4, "to": 5.8, "bay": 6.2, "storey": 5.4, "window": [0.84, 0.8], "colour": "#3d3a36"},
+        {"from": 8, "to": 33, "bay": 6.2, "storey": 4.6, "window": [0.44, 0.6], "colour": "#c2b9a6"},
+        {"from": 34.5, "to": 39.5, "bay": 3.1, "storey": 4.6, "window": [0.42, 0.6], "colour": "#c2b9a6"}
+      ],
+      "ledges": [
+        {"at": 6.4, "height": 0.7, "depth": 0.45, "colour": "#d0c7b4"},
+        {"at": 33.4, "height": 0.8, "depth": 0.5, "colour": "#d0c7b4"},
+        {"at": "top", "height": 1.1, "depth": 0.8, "colour": "#d0c7b4"}
+      ],
+      "pilasters": [
+        {"from": 7.1, "to": 33.4, "every": 6.2, "width": 1.3, "depth": 0.35, "colour": "#cbc2af"}
+      ],
+      "shops_up_to": 6.2
+    },
+    "osm-way-298926536": {
+      "name": "Student Learning Centre",
+      "photos": ["Student Learning Centre at TMU, May 30 2026.jpg"],
+      "lower": ["metal", "#2f4f7c"],
+      "upper": ["metal", "#a8bbc6"],
+      "upper_from": 9,
+      "bands": [
+        {"from": 0.4, "to": 8.6, "bay": 2.4, "storey": 4.1, "window": [0.93, 0.9], "colour": "#2f4f7c"},
+        {"from": 9, "bay": 1.4, "storey": 1.4, "window": [0.62, 0.62], "colour": "#a8bbc6"}
+      ]
+    },
+    "osm-way-4321312": {
+      "name": "Toronto Eaton Centre",
+      "photos": ["CF Toronto Eaton Centre.jpg", "Eaton Centre (43740059).jpg", "Eaton Centre, Toronto (6196208831).jpg", "Canadian Geese Taking Over the Eaton Centre (9162165216).jpg"],
+      "lower": ["concrete", "#5b5d5f"],
+      "upper": ["stucco", "#d5d3cc"],
+      "upper_from": 6.2,
+      "bands": [
+        {"from": 0.3, "to": 5.9, "bay": 4.4, "storey": 5.6, "window": [0.95, 0.86], "colour": "#4a4d50"},
+        {"from": 7.6, "to": 13.6, "bay": 8.8, "storey": 6, "window": [0.86, 0.72], "colour": "#d5d3cc"},
+        {"from": 20, "bay": 2.2, "storey": 3.8, "window": [0.94, 0.8], "colour": "#8d979d"}
+      ],
+      "ledges": [
+        {"at": 6, "height": 0.6, "depth": 1.1, "colour": "#3f4245"},
+        {"at": 14.4, "height": 0.35, "depth": 0.25, "colour": "#bdbbb4"}
+      ],
+      "shops_up_to": 5.8,
+      "screens": [
+        {"along": 60, "from": 15.2, "width": 10, "height": 6.5, "colour": "#dfe6ee"},
+        {"along": 150, "from": 15.2, "width": 10, "height": 6.5, "colour": "#e8d9c4"},
+        {"along": 260, "from": 15.2, "width": 10, "height": 6.5, "colour": "#d3e2e6"},
+        {"along": 340, "from": 15.2, "width": 10, "height": 6.5, "colour": "#e6e0ea"}
+      ]
+    },
+    "osm-way-104934500": {
+      "name": "Bank of Toronto",
+      "photos": ["205 Yonge St.jpg"],
+      "lower": ["concrete", "#d2c7b1"],
+      "upper": ["concrete", "#d2c7b1"],
+      "upper_from": 2,
+      "bands": [
+        {"from": 2.6, "to": 8, "bay": 3.4, "storey": 5.4, "window": [0.34, 0.62], "colour": "#d2c7b1"},
+        {"from": 8.4, "to": 12.4, "bay": 3.4, "storey": 4, "window": [0.34, 0.6], "colour": "#d2c7b1"}
+      ],
+      "ledges": [
+        {"at": 13.2, "height": 0.8, "depth": 0.7, "colour": "#d2c7b1"},
+        {"at": "top", "height": 0.8, "depth": 0.5, "colour": "#d2c7b1"}
+      ],
+      "columns": [
+        {"along": [1.4, 11.6], "count": 4, "ahead": 1.6, "radius": 0.72, "from": -0.3, "to": 13.2, "colour": "#dacfba"}
+      ],
+      "pediments": [
+        {"along": 6.5, "from": 14.1, "width": 13.4, "height": 3, "depth": 2.6, "colour": "#d2c7b1"}
+      ],
+      "towers": [
+        {"at": [899, -5824], "stages": [{"size": [11, 11], "from": 15, "to": 18.6, "wall": ["concrete", "#d2c7b1"]}], "top": {"kind": "dome", "height": 4.2, "colour": "#8fa0a0", "overhang": -0.4}}
+      ]
+    },
+    "osm-way-779981247": {
+      "name": "Former Bank of Montreal, Yonge and Queen",
+      "photos": ["Bank of Montreal Yonge and Queen.jpg"],
+      "lower": ["concrete", "#bfb49e"],
+      "upper": ["concrete", "#bfb49e"],
+      "upper_from": 2,
+      "bands": [
+        {"from": 1.4, "to": 9, "bay": 5.6, "storey": 7.6, "window": [0.5, 0.86], "colour": "#bfb49e", "arched": true},
+        {"from": 10, "to": 12.6, "bay": 2.8, "storey": 2.6, "window": [0.4, 0.66], "colour": "#bfb49e"}
+      ],
+      "ledges": [
+        {"at": 1.1, "height": 0.4, "depth": 0.25, "colour": "#bfb49e"},
+        {"at": 9.4, "height": 0.5, "depth": 0.4, "colour": "#cbc0aa"},
+        {"at": "top", "height": 0.8, "depth": 0.6, "colour": "#cbc0aa"}
+      ]
+    },
+    "osm-way-178090074": {
+      "name": "Confederation Life Building",
+      "photos": ["Confederation Life Building in Toronto, May 22 2026.jpg"],
+      "lower": ["brick", "#7a3d2b"],
+      "upper": ["brick", "#84432f"],
+      "upper_from": 7.6,
+      "bands": [
+        {"from": 0.5, "to": 7.2, "bay": 5.4, "storey": 6.7, "window": [0.7, 0.84], "colour": "#7a3d2b", "arched": true},
+        {"from": 8.2, "to": 19.8, "bay": 2.7, "storey": 3.9, "window": [0.5, 0.62], "colour": "#84432f"},
+        {"from": 20.4, "to": 26.6, "bay": 5.4, "storey": 6.2, "window": [0.62, 0.82], "colour": "#84432f", "arched": true}
+      ],
+      "ledges": [
+        {"at": 7.4, "height": 0.5, "depth": 0.35, "colour": "#9a5a42"},
+        {"at": 20, "height": 0.4, "depth": 0.25, "colour": "#9a5a42"},
+        {"at": "top", "height": 1, "depth": 0.5, "colour": "#9a5a42"}
+      ],
+      "shops_up_to": 5,
+      "towers": [
+        {"at": [986, -5996], "stages": [{"size": [8, 8], "from": 0, "to": 38, "wall": ["brick", "#84432f"], "bands": [{"from": 8.2, "to": 36, "bay": 2.7, "storey": 4.6, "window": [0.44, 0.62], "colour": "#84432f"}]}], "top": {"kind": "pyramid", "height": 13.8, "colour": "#6fa08c"}},
+        {"at": [1026, -5985], "stages": [{"size": [7, 7], "from": 0, "to": 34, "wall": ["brick", "#84432f"], "bands": [{"from": 8.2, "to": 33, "bay": 3.5, "storey": 4.6, "window": [0.44, 0.62], "colour": "#84432f"}]}], "top": {"kind": "pyramid", "height": 10.5, "colour": "#6fa08c"}},
+        {"at": [957.5, -6004], "stages": [{"size": [7, 7], "from": 7.5, "to": 35, "wall": ["brick", "#84432f"], "bands": [{"from": 8.2, "to": 34, "bay": 3.5, "storey": 4.6, "window": [0.44, 0.62], "colour": "#84432f"}]}], "top": {"kind": "pyramid", "height": 6.9, "colour": "#6fa08c"}}
+      ]
+    },
+    "osm-way-217672218": {
+      "name": "Dineen Building",
+      "photos": ["Dineen Building 2025-05-18.jpg"],
+      "lower": ["metal", "#26292c"],
+      "upper": ["brick", "#c79f7a"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.3, "to": 4.7, "bay": 3.2, "storey": 4.4, "window": [0.9, 0.86], "colour": "#26292c"},
+        {"from": 5.4, "to": 12.8, "bay": 3.2, "storey": 3.7, "window": [0.44, 0.62], "colour": "#c79f7a"},
+        {"from": 12.9, "to": 16.2, "bay": 1.6, "storey": 3.3, "window": [0.46, 0.6], "colour": "#c79f7a", "arched": true},
+        {"from": 17.2, "bay": 2, "storey": 3.8, "window": [0.93, 0.88], "colour": "#2b3034"}
+      ],
+      "ledges": [
+        {"at": 4.8, "height": 0.35, "depth": 0.3, "colour": "#26292c"},
+        {"at": 16.4, "height": 0.8, "depth": 0.7, "colour": "#5a4636"}
+      ],
+      "shops_up_to": 4.7
+    },
+    "osm-way-117236058": {
+      "name": "Lumsden Building",
+      "photos": ["Lumsden Building in Toronto, May 22 2026.jpg"],
+      "lower": ["concrete", "#6d675d"],
+      "upper": ["concrete", "#9f9787"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 0.4, "to": 4.5, "bay": 3.6, "storey": 4.1, "window": [0.7, 0.78], "colour": "#6d675d"},
+        {"from": 5, "bay": 2.7, "storey": 3.2, "window": [0.5, 0.6], "colour": "#9f9787"}
+      ],
+      "ledges": [
+        {"at": 4.7, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 7.9, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 11.1, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 14.3, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 17.5, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 20.7, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 23.9, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 27.1, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": 30.3, "height": 0.3, "depth": 0.28, "colour": "#aca493"},
+        {"at": "top", "height": 1, "depth": 0.7, "colour": "#aca493"}
+      ],
+      "shops_up_to": 4.4
+    },
+    "osm-way-62058576": {
+      "name": "Royal Bank Building",
+      "photos": ["Royal Bank Building Toronto Cropped.jpg"],
+      "lower": ["concrete", "#5c6165"],
+      "upper": ["metal", "#8f979b"],
+      "upper_from": 5.4,
+      "bands": [
+        {"from": 0.3, "to": 5.2, "bay": 3.2, "storey": 4.9, "window": [0.92, 0.86], "colour": "#33383b"},
+        {"from": 5.6, "bay": 1.55, "storey": 3.7, "window": [0.42, 0.94], "colour": "#8f979b"}
+      ],
+      "pilasters": [
+        {"from": 5.4, "to": 78, "every": 3.1, "width": 0.3, "depth": 0.35, "colour": "#a9b0b3"}
+      ],
+      "shops_up_to": 4.8
+    },
+    "osm-way-137923156": {
+      "name": "Canadian Pacific Building",
+      "photos": ["69 Yonge Street.JPG"],
+      "lower": ["concrete", "#8c867b"],
+      "upper": ["concrete", "#c6bda9"],
+      "upper_from": 12,
+      "bands": [
+        {"from": 0.4, "to": 5.6, "bay": 4.2, "storey": 5.2, "window": [0.76, 0.82], "colour": "#55524c"},
+        {"from": 6, "to": 11.4, "bay": 4.2, "storey": 5.4, "window": [0.62, 0.8], "colour": "#8c867b"},
+        {"from": 13, "to": 56, "bay": 2.8, "storey": 3.7, "window": [0.42, 0.56], "colour": "#c6bda9"},
+        {"from": 57.4, "to": 64.8, "bay": 2.8, "storey": 3.7, "window": [0.5, 0.72], "colour": "#c6bda9"}
+      ],
+      "ledges": [
+        {"at": 11.8, "height": 0.8, "depth": 0.6, "colour": "#a69d8b"},
+        {"at": 56.4, "height": 0.6, "depth": 0.45, "colour": "#c6bda9"},
+        {"at": "top", "height": 1.4, "depth": 0.9, "colour": "#c6bda9"}
+      ],
+      "pilasters": [
+        {"from": 0.4, "to": 11.8, "every": 4.2, "width": 0.9, "depth": 0.35, "colour": "#a69d8b"}
+      ],
+      "shops_up_to": 5
+    },
+    "osm-way-137923159": {
+      "name": "Traders Bank Building",
+      "photos": ["Traders Bank Building Toronto.jpg"],
+      "lower": ["concrete", "#aaa08a"],
+      "upper": ["concrete", "#bcb29b"],
+      "upper_from": 12.6,
+      "bands": [
+        {"from": 0.4, "to": 4.8, "bay": 3.8, "storey": 4.4, "window": [0.6, 0.76], "colour": "#aaa08a"},
+        {"from": 5.4, "to": 12.2, "bay": 3.8, "storey": 6.8, "window": [0.52, 0.9], "colour": "#aaa08a"},
+        {"from": 13.8, "to": 48.6, "bay": 3.8, "storey": 3.7, "window": [0.4, 0.54], "colour": "#bcb29b"},
+        {"from": 49.8, "to": 54, "bay": 3.8, "storey": 4.2, "window": [0.46, 0.74], "colour": "#bcb29b", "arched": true}
+      ],
+      "ledges": [
+        {"at": 4.9, "height": 0.5, "depth": 0.4, "colour": "#bcb29b"},
+        {"at": 12.4, "height": 0.9, "depth": 0.7, "colour": "#c8bea7"},
+        {"at": 48.8, "height": 0.7, "depth": 0.5, "colour": "#c8bea7"},
+        {"at": "top", "height": 1.4, "depth": 1.1, "colour": "#c8bea7"}
+      ],
+      "pilasters": [
+        {"from": 5.4, "to": 12.4, "every": 3.8, "width": 1.1, "depth": 0.5, "colour": "#c8bea7"}
+      ],
+      "shops_up_to": 4.6
+    },
+    "osm-way-62255416": {
+      "name": "Hockey Hall of Fame",
+      "photos": ["Hockey Hall of Fame, Toronto.jpg"],
+      "lower": ["concrete", "#94866b"],
+      "upper": ["concrete", "#a99a7c"],
+      "upper_from": 2.2,
+      "bands": [
+        {"from": 2.4, "to": 9.4, "bay": 4.4, "storey": 7, "window": [0.44, 0.84], "colour": "#a99a7c", "arched": true}
+      ],
+      "ledges": [
+        {"at": 2, "height": 0.35, "depth": 0.3, "colour": "#a99a7c"},
+        {"at": 9.8, "height": 0.9, "depth": 0.6, "colour": "#b7a88a"},
+        {"at": "top", "height": 1.1, "depth": 0.6, "colour": "#b7a88a"}
+      ],
+      "pilasters": [
+        {"from": 2.4, "to": 9.8, "every": 4.4, "width": 0.95, "depth": 0.55, "colour": "#b7a88a"}
+      ],
+      "pediments": [
+        {"along": 11, "from": 11.6, "width": 11, "height": 2.9, "depth": 1, "colour": "#b7a88a"}
+      ],
+      "towers": [
+        {"at": [1097, -6545.5], "stages": [{"size": [12, 12], "from": 12, "to": 15, "wall": ["concrete", "#a99a7c"]}], "top": {"kind": "dome", "height": 4.2, "colour": "#6d7f7a", "overhang": -0.4}}
+      ]
+    },
+    "osm-way-31728090": {
+      "name": "Dominion Public Building",
+      "photos": ["Dominion Public Building Toronto.JPG"],
+      "lower": ["concrete", "#a39a86"],
+      "upper": ["concrete", "#b3a995"],
+      "upper_from": 7.6,
+      "bands": [
+        {"from": 0.8, "to": 7, "bay": 5.2, "storey": 6.2, "window": [0.46, 0.82], "colour": "#a39a86", "arched": true},
+        {"from": 8.4, "to": 21, "bay": 5.2, "storey": 4.2, "window": [0.42, 0.6], "colour": "#b3a995"},
+        {"from": 22.8, "to": 26.4, "bay": 2.6, "storey": 3.6, "window": [0.4, 0.56], "colour": "#b3a995"}
+      ],
+      "ledges": [
+        {"at": 7.2, "height": 0.6, "depth": 0.4, "colour": "#c1b7a3"},
+        {"at": 21.6, "height": 0.9, "depth": 0.7, "colour": "#c1b7a3"},
+        {"at": "top", "height": 1, "depth": 0.5, "colour": "#c1b7a3"}
+      ],
+      "pilasters": [
+        {"from": 7.8, "to": 21.6, "every": 5.2, "width": 1.1, "depth": 0.4, "colour": "#bdb39f"}
+      ]
+    },
+    "osm-way-42334918": {
+      "name": "Meridian Hall",
+      "photos": ["Meridian Hall photo by Djuradj Vujcic.jpg"],
+      "lower": ["concrete", "#8f8272"],
+      "upper": ["concrete", "#bda58a"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.3, "to": 4.8, "bay": 2.8, "storey": 4.5, "window": [0.93, 0.9], "colour": "#4d4a46"}
+      ],
+      "ledges": [
+        {"at": 5, "height": 0.5, "depth": 2.6, "colour": "#c9bda9"}
+      ]
+    },
+    "osm-way-34573775": {
+      "name": "One Yonge Street",
+      "photos": ["Toronto - ON - Toronto Star Building.jpg"],
+      "lower": ["concrete", "#4a433d"],
+      "upper": ["concrete", "#3b342f"],
+      "upper_from": 6,
+      "bands": [
+        {"from": 0.3, "to": 5.8, "bay": 5.1, "storey": 5.5, "window": [0.88, 0.86], "colour": "#3b342f"},
+        {"from": 6.4, "bay": 2.55, "storey": 3.75, "window": [0.62, 0.56], "colour": "#3b342f"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 96, "every": 5.1, "width": 0.7, "depth": 0.5, "colour": "#463e38"}
+      ],
+      "shops_up_to": 5.4
+    },
+    "osm-way-27991582": {
+      "name": "Two Bloor West",
+      "photos": ["Two Bloor West 2025.jpg", "Two Bloor West, CIBC building.JPG"],
+      "lower": ["metal", "#3a3633"],
+      "upper": ["metal", "#4a4038"],
+      "upper_from": 11,
+      "bands": [
+        {"from": 0.3, "to": 10.6, "bay": 3, "storey": 5.1, "window": [0.95, 0.88], "colour": "#56666f"},
+        {"from": 11.4, "bay": 1.6, "storey": 3.75, "window": [0.84, 0.66], "colour": "#4a4038"}
+      ],
+      "shops_up_to": 5
+    },
+    "osm-way-19852787": {
+      "name": "Hudson's Bay Centre",
+      "photos": ["HBC Tower.JPG"],
+      "lower": ["concrete", "#6a645a"],
+      "upper": ["concrete", "#c5beae"],
+      "upper_from": 6,
+      "bands": [
+        {"from": 0.3, "to": 5.7, "bay": 4.6, "storey": 5.4, "window": [0.9, 0.84], "colour": "#4b4845"},
+        {"from": 8, "bay": 3.1, "storey": 3.7, "window": [0.8, 0.46], "colour": "#c5beae"}
+      ],
+      "shops_up_to": 5.4
+    },
+    "osm-way-27778593": {
+      "name": "Atrium on Bay",
+      "photos": ["Atrium on Bay 2025-05-18.jpg"],
+      "lower": ["concrete", "#cfc7b2"],
+      "upper": ["metal", "#20262b"],
+      "upper_from": 6.4,
+      "bands": [
+        {"from": 0.3, "to": 6, "bay": 4.4, "storey": 5.7, "window": [0.9, 0.84], "colour": "#cfc7b2"},
+        {"from": 6.8, "bay": 1.5, "storey": 3.7, "window": [0.95, 0.93], "colour": "#20262b"}
+      ],
+      "ledges": [
+        {"at": 6, "height": 0.7, "depth": 0.8, "colour": "#d6cfbb"},
+        {"at": "top", "height": 0.8, "depth": 0.3, "colour": "#d6cfbb"}
+      ],
+      "shops_up_to": 5.6
+    },
+    "osm-way-366547307": {
+      "name": "The Tenor",
+      "photos": ["10 Dundas East, Toronto, South view 20170417 1.jpg"],
+      "lower": ["metal", "#3d4144"],
+      "upper": ["metal", "#8c9195"],
+      "upper_from": 6,
+      "bands": [
+        {"from": 0.3, "to": 5.8, "bay": 3.6, "storey": 5.5, "window": [0.94, 0.86], "colour": "#3d4144"},
+        {"from": 6.4, "to": 17.5, "bay": 2.4, "storey": 3.7, "window": [0.93, 0.7], "colour": "#5e666b"}
+      ],
+      "ledges": [
+        {"at": 5.9, "height": 0.5, "depth": 1.2, "colour": "#34383b"}
+      ],
+      "shops_up_to": 5.4,
+      "screens": [
+        {"along": 12, "from": 19, "width": 16, "height": 9, "colour": "#dbe7ee"},
+        {"along": 46, "from": 9, "width": 7, "height": 24, "colour": "#cfe3f0"},
+        {"along": 62, "from": 19, "width": 18, "height": 12, "colour": "#e3e3ea"}
+      ]
+    }
+  }
+}

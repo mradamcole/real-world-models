@@ -1,0 +1,5588 @@
+{
+ "paving": [
+  {
+   "kind": "driveway",
+   "material": "asphalt",
+   "colour": "#8d8782",
+   "condition": "cracked",
+   "outline": [
+    [
+     36.2,
+     3.6
+    ],
+    [
+     39.4,
+     3.6
+    ],
+    [
+     39.5,
+     25.7
+    ],
+    [
+     36.2,
+     25.7
+    ]
+   ],
+   "address": "258-260",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "asphalt",
+   "colour": "#b8ab9b",
+   "condition": "worn",
+   "outline": [
+    [
+     34.6,
+     17.7
+    ],
+    [
+     36.2,
+     17.7
+    ],
+    [
+     36.2,
+     25.7
+    ],
+    [
+     47.3,
+     25.8
+    ],
+    [
+     46.0,
+     32.7
+    ],
+    [
+     45.8,
+     46.0
+    ],
+    [
+     35.8,
+     46.0
+    ],
+    [
+     35.6,
+     31.0
+    ]
+   ],
+   "address": "rear lot north",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "asphalt",
+   "colour": "#9d9085",
+   "condition": "worn",
+   "outline": [
+    [
+     35.2,
+     -4.9
+    ],
+    [
+     40.3,
+     -4.9
+    ],
+    [
+     40.0,
+     -10.0
+    ],
+    [
+     39.5,
+     -14.4
+    ],
+    [
+     39.4,
+     -28.9
+    ],
+    [
+     36.2,
+     -26.1
+    ],
+    [
+     36.1,
+     -17.6
+    ],
+    [
+     35.2,
+     -10.8
+    ]
+   ],
+   "address": "305-309 lane",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "asphalt",
+   "colour": "#b5a593",
+   "condition": "cracked",
+   "outline": [
+    [
+     33.8,
+     -26.1
+    ],
+    [
+     36.2,
+     -26.1
+    ],
+    [
+     39.4,
+     -28.9
+    ],
+    [
+     39.6,
+     -38.5
+    ],
+    [
+     37.0,
+     -41.0
+    ],
+    [
+     33.8,
+     -41.0
+    ]
+   ],
+   "address": "rear lot south",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "asphalt",
+   "colour": "#a3968c",
+   "condition": "worn",
+   "outline": [
+    [
+     57.1,
+     -4.9
+    ],
+    [
+     64.35,
+     -4.9
+    ],
+    [
+     64.35,
+     -14.2
+    ],
+    [
+     62.5,
+     -14.3
+    ],
+    [
+     62.6,
+     -28.3
+    ],
+    [
+     61.0,
+     -28.3
+    ],
+    [
+     61.0,
+     -14.2
+    ],
+    [
+     57.1,
+     -13.3
+    ]
+   ],
+   "address": "315-319",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "interlock",
+   "colour": "#b8917f",
+   "condition": "worn",
+   "outline": [
+    [
+     64.35,
+     -4.9
+    ],
+    [
+     67.1,
+     -4.9
+    ],
+    [
+     67.1,
+     -13.9
+    ],
+    [
+     64.35,
+     -14.1
+    ]
+   ],
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "asphalt",
+   "colour": "#a5988c",
+   "condition": "patched",
+   "outline": [
+    [
+     60.4,
+     -28.3
+    ],
+    [
+     64.5,
+     -28.4
+    ],
+    [
+     64.7,
+     -34.6
+    ],
+    [
+     59.1,
+     -34.6
+    ],
+    [
+     59.1,
+     -31.5
+    ],
+    [
+     60.4,
+     -31.4
+    ]
+   ],
+   "address": "315-319",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "interlock",
+   "colour": "#b39583",
+   "condition": "worn",
+   "outline": [
+    [
+     43.4,
+     -6.9
+    ],
+    [
+     44.2,
+     -6.9
+    ],
+    [
+     44.2,
+     -13.4
+    ],
+    [
+     43.4,
+     -13.4
+    ]
+   ],
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#cdbba3",
+   "condition": "cracked",
+   "outline": [
+    [
+     44.9,
+     -6.9
+    ],
+    [
+     45.7,
+     -6.9
+    ],
+    [
+     45.7,
+     -13.4
+    ],
+    [
+     44.9,
+     -13.4
+    ]
+   ],
+   "address": "311",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "flagstone",
+   "colour": "#a8a095",
+   "condition": "worn",
+   "outline": [
+    [
+     51.5,
+     -6.9
+    ],
+    [
+     52.6,
+     -6.9
+    ],
+    [
+     52.4,
+     -10.4
+    ],
+    [
+     52.6,
+     -13.6
+    ],
+    [
+     51.5,
+     -13.6
+    ],
+    [
+     51.3,
+     -10.4
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#cbbda6",
+   "condition": "worn",
+   "outline": [
+    [
+     56.3,
+     -6.9
+    ],
+    [
+     57.0,
+     -6.9
+    ],
+    [
+     57.0,
+     -13.3
+    ],
+    [
+     56.0,
+     -13.3
+    ],
+    [
+     56.0,
+     -12.4
+    ],
+    [
+     56.3,
+     -12.4
+    ]
+   ],
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "flagstone",
+   "colour": "#c0a592",
+   "condition": "worn",
+   "outline": [
+    [
+     44.5,
+     5.3
+    ],
+    [
+     45.6,
+     5.3
+    ],
+    [
+     45.8,
+     8.8
+    ],
+    [
+     46.0,
+     12.2
+    ],
+    [
+     44.2,
+     12.2
+    ],
+    [
+     44.6,
+     8.8
+    ]
+   ],
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#a49e98",
+   "condition": "cracked",
+   "outline": [
+    [
+     47.2,
+     5.3
+    ],
+    [
+     48.2,
+     5.3
+    ],
+    [
+     47.7,
+     10.0
+    ],
+    [
+     47.6,
+     12.0
+    ],
+    [
+     46.7,
+     12.0
+    ],
+    [
+     46.8,
+     10.0
+    ]
+   ],
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "interlock",
+   "colour": "#c0a08d",
+   "condition": "worn",
+   "outline": [
+    [
+     56.2,
+     3.6
+    ],
+    [
+     59.0,
+     3.6
+    ],
+    [
+     58.9,
+     10.9
+    ],
+    [
+     56.2,
+     10.9
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "interlock",
+   "colour": "#b8a08e",
+   "condition": "worn",
+   "outline": [
+    [
+     57.8,
+     10.9
+    ],
+    [
+     59.2,
+     10.9
+    ],
+    [
+     59.2,
+     14.4
+    ],
+    [
+     57.8,
+     14.4
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "interlock",
+   "colour": "#cdb698",
+   "condition": "worn",
+   "outline": [
+    [
+     63.4,
+     5.2
+    ],
+    [
+     64.55,
+     5.2
+    ],
+    [
+     64.6,
+     10.0
+    ],
+    [
+     60.5,
+     10.0
+    ],
+    [
+     60.5,
+     9.2
+    ],
+    [
+     62.3,
+     9.0
+    ],
+    [
+     63.4,
+     8.4
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "brick",
+   "colour": "#cbb193",
+   "condition": "worn",
+   "outline": [
+    [
+     60.4,
+     5.2
+    ],
+    [
+     61.0,
+     5.2
+    ],
+    [
+     61.0,
+     7.0
+    ],
+    [
+     60.6,
+     9.2
+    ],
+    [
+     60.4,
+     9.2
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "interlock",
+   "colour": "#9c8576",
+   "condition": "worn",
+   "outline": [
+    [
+     64.6,
+     3.6
+    ],
+    [
+     66.05,
+     3.6
+    ],
+    [
+     66.05,
+     9.0
+    ],
+    [
+     64.7,
+     9.0
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "asphalt",
+   "colour": "#85736a",
+   "condition": "worn",
+   "outline": [
+    [
+     66.05,
+     3.6
+    ],
+    [
+     67.6,
+     3.6
+    ],
+    [
+     67.5,
+     9.0
+    ],
+    [
+     66.05,
+     9.0
+    ]
+   ],
+   "address": "268",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#c3b29a",
+   "condition": "cracked",
+   "outline": [
+    [
+     65.6,
+     9.0
+    ],
+    [
+     66.6,
+     9.0
+    ],
+    [
+     66.6,
+     12.0
+    ],
+    [
+     66.4,
+     21.5
+    ],
+    [
+     65.6,
+     21.5
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#d6c3a3",
+   "condition": "worn",
+   "outline": [
+    [
+     47.3,
+     30.4
+    ],
+    [
+     47.95,
+     30.4
+    ],
+    [
+     47.95,
+     40.5
+    ],
+    [
+     47.3,
+     40.5
+    ]
+   ],
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "brick",
+   "colour": "#b0694f",
+   "condition": "worn",
+   "outline": [
+    [
+     55.4,
+     27.2
+    ],
+    [
+     58.6,
+     27.2
+    ],
+    [
+     58.0,
+     29.0
+    ],
+    [
+     57.7,
+     30.8
+    ],
+    [
+     55.6,
+     31.5
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#c9ab7e",
+   "condition": "worn",
+   "outline": [
+    [
+     60.8,
+     28.0
+    ],
+    [
+     63.5,
+     28.0
+    ],
+    [
+     63.5,
+     24.5
+    ],
+    [
+     65.1,
+     24.5
+    ],
+    [
+     64.9,
+     31.6
+    ],
+    [
+     64.4,
+     36.4
+    ],
+    [
+     60.8,
+     36.4
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "concrete",
+   "colour": "#aaa297",
+   "condition": "worn",
+   "outline": [
+    [
+     43.5,
+     -28.0
+    ],
+    [
+     44.6,
+     -28.0
+    ],
+    [
+     44.6,
+     -31.0
+    ],
+    [
+     43.5,
+     -30.8
+    ]
+   ],
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#b0957a",
+   "condition": "worn",
+   "outline": [
+    [
+     44.7,
+     -27.8
+    ],
+    [
+     47.4,
+     -27.8
+    ],
+    [
+     47.4,
+     -30.7
+    ],
+    [
+     44.7,
+     -30.7
+    ]
+   ],
+   "address": "311",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#9a8570",
+   "condition": "worn",
+   "outline": [
+    [
+     40.4,
+     -28.0
+    ],
+    [
+     43.4,
+     -28.0
+    ],
+    [
+     43.4,
+     -30.9
+    ],
+    [
+     40.4,
+     -30.6
+    ]
+   ],
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "flagstone",
+   "colour": "#c4b49c",
+   "condition": "worn",
+   "outline": [
+    [
+     51.6,
+     -33.7
+    ],
+    [
+     53.2,
+     -32.6
+    ],
+    [
+     54.2,
+     -34.6
+    ],
+    [
+     52.5,
+     -35.2
+    ]
+   ],
+   "address": "313",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "interlock",
+   "colour": "#c3a78f",
+   "condition": "worn",
+   "outline": [
+    [
+     55.8,
+     -30.0
+    ],
+    [
+     58.0,
+     -30.0
+    ],
+    [
+     58.0,
+     -33.9
+    ],
+    [
+     58.8,
+     -34.6
+    ],
+    [
+     56.8,
+     -34.7
+    ],
+    [
+     56.7,
+     -35.9
+    ],
+    [
+     55.8,
+     -35.8
+    ]
+   ],
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "brick",
+   "colour": "#b4664c",
+   "condition": "worn",
+   "outline": [
+    [
+     64.8,
+     -29.8
+    ],
+    [
+     67.4,
+     -29.8
+    ],
+    [
+     67.4,
+     -36.5
+    ],
+    [
+     65.0,
+     -36.5
+    ]
+   ],
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "brick",
+   "colour": "#cbb193",
+   "condition": "worn",
+   "outline": [
+    [
+     60.2,
+     10.0
+    ],
+    [
+     62.5,
+     10.0
+    ],
+    [
+     62.5,
+     12.1
+    ],
+    [
+     61.2,
+     12.2
+    ],
+    [
+     61.2,
+     14.4
+    ],
+    [
+     60.2,
+     14.4
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  }
+ ],
+ "beds": [
+  {
+   "style": "planted",
+   "flowers": 0.15,
+   "edging": "stones",
+   "outline": [
+    [
+     39.8,
+     5.5
+    ],
+    [
+     44.4,
+     5.5
+    ],
+    [
+     44.5,
+     8.8
+    ],
+    [
+     44.1,
+     12.3
+    ],
+    [
+     42.2,
+     12.6
+    ],
+    [
+     42.0,
+     9.4
+    ],
+    [
+     39.8,
+     9.0
+    ]
+   ],
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.05,
+   "edging": "none",
+   "outline": [
+    [
+     39.8,
+     9.0
+    ],
+    [
+     42.0,
+     9.4
+    ],
+    [
+     42.2,
+     15.4
+    ],
+    [
+     39.8,
+     15.4
+    ]
+   ],
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.35,
+   "edging": "stones",
+   "outline": [
+    [
+     45.7,
+     5.5
+    ],
+    [
+     46.9,
+     5.5
+    ],
+    [
+     46.6,
+     10.8
+    ],
+    [
+     46.1,
+     11.6
+    ],
+    [
+     45.9,
+     8.8
+    ]
+   ],
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     50.4,
+     10.8
+    ],
+    [
+     54.2,
+     10.8
+    ],
+    [
+     54.5,
+     12.4
+    ],
+    [
+     54.4,
+     14.7
+    ],
+    [
+     50.6,
+     14.7
+    ]
+   ],
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.25,
+   "edging": "timber",
+   "outline": [
+    [
+     48.3,
+     5.5
+    ],
+    [
+     53.7,
+     5.5
+    ],
+    [
+     53.8,
+     8.6
+    ],
+    [
+     50.0,
+     8.6
+    ],
+    [
+     48.0,
+     8.4
+    ]
+   ],
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.1,
+   "edging": "timber",
+   "outline": [
+    [
+     54.2,
+     5.4
+    ],
+    [
+     56.1,
+     5.4
+    ],
+    [
+     56.0,
+     8.1
+    ],
+    [
+     55.7,
+     9.8
+    ],
+    [
+     54.3,
+     10.8
+    ],
+    [
+     53.8,
+     9.0
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.4,
+   "edging": "none",
+   "outline": [
+    [
+     55.2,
+     10.1
+    ],
+    [
+     56.5,
+     10.1
+    ],
+    [
+     56.5,
+     11.0
+    ],
+    [
+     55.2,
+     11.0
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.6,
+   "edging": "bricks",
+   "outline": [
+    [
+     61.05,
+     5.7
+    ],
+    [
+     63.35,
+     5.7
+    ],
+    [
+     63.35,
+     8.3
+    ],
+    [
+     62.3,
+     8.95
+    ],
+    [
+     60.65,
+     9.15
+    ],
+    [
+     60.65,
+     7.1
+    ],
+    [
+     61.05,
+     7.0
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     62.8,
+     10.0
+    ],
+    [
+     65.3,
+     10.0
+    ],
+    [
+     65.3,
+     11.0
+    ],
+    [
+     62.8,
+     11.0
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.2,
+   "edging": "stones",
+   "outline": [
+    [
+     66.7,
+     9.2
+    ],
+    [
+     68.0,
+     9.2
+    ],
+    [
+     68.0,
+     10.9
+    ],
+    [
+     66.7,
+     10.9
+    ]
+   ],
+   "address": "268",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     40.4,
+     -6.95
+    ],
+    [
+     42.8,
+     -6.95
+    ],
+    [
+     42.6,
+     -9.8
+    ],
+    [
+     41.7,
+     -10.6
+    ],
+    [
+     41.7,
+     -13.3
+    ],
+    [
+     39.9,
+     -13.9
+    ],
+    [
+     39.8,
+     -10.5
+    ],
+    [
+     40.3,
+     -9.6
+    ]
+   ],
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.4,
+   "edging": "bricks",
+   "outline": [
+    [
+     41.8,
+     -12.8
+    ],
+    [
+     43.35,
+     -12.9
+    ],
+    [
+     43.35,
+     -13.8
+    ],
+    [
+     41.8,
+     -13.8
+    ]
+   ],
+   "address": "309",
+   "source": "guess"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.05,
+   "edging": "stones",
+   "outline": [
+    [
+     45.8,
+     -7.0
+    ],
+    [
+     49.4,
+     -7.0
+    ],
+    [
+     49.4,
+     -10.2
+    ],
+    [
+     45.8,
+     -10.2
+    ]
+   ],
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "style": "rocks",
+   "flowers": 0.2,
+   "edging": "none",
+   "outline": [
+    [
+     45.8,
+     -10.3
+    ],
+    [
+     49.4,
+     -10.3
+    ],
+    [
+     49.3,
+     -13.4
+    ],
+    [
+     45.8,
+     -13.4
+    ]
+   ],
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.0,
+   "edging": "timber",
+   "outline": [
+    [
+     50.0,
+     -7.1
+    ],
+    [
+     51.3,
+     -7.1
+    ],
+    [
+     51.2,
+     -10.4
+    ],
+    [
+     51.3,
+     -13.5
+    ],
+    [
+     50.0,
+     -13.5
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.3,
+   "edging": "stones",
+   "outline": [
+    [
+     52.7,
+     -7.1
+    ],
+    [
+     55.2,
+     -7.1
+    ],
+    [
+     55.2,
+     -9.8
+    ],
+    [
+     52.6,
+     -9.8
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.5,
+   "edging": "stones",
+   "outline": [
+    [
+     52.6,
+     -11.7
+    ],
+    [
+     55.2,
+     -11.7
+    ],
+    [
+     55.2,
+     -13.6
+    ],
+    [
+     52.7,
+     -13.6
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.3,
+   "edging": "concrete",
+   "outline": [
+    [
+     55.4,
+     -7.1
+    ],
+    [
+     56.2,
+     -7.1
+    ],
+    [
+     56.2,
+     -12.3
+    ],
+    [
+     55.9,
+     -13.5
+    ],
+    [
+     55.4,
+     -13.5
+    ]
+   ],
+   "address": "315",
+   "source": "guess"
+  },
+  {
+   "style": "rocks",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     57.1,
+     -13.3
+    ],
+    [
+     59.2,
+     -13.3
+    ],
+    [
+     59.2,
+     -14.1
+    ],
+    [
+     57.1,
+     -14.1
+    ]
+   ],
+   "address": "315",
+   "source": "guess"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.1,
+   "edging": "timber",
+   "outline": [
+    [
+     67.2,
+     -7.0
+    ],
+    [
+     67.95,
+     -7.0
+    ],
+    [
+     67.9,
+     -13.8
+    ],
+    [
+     67.2,
+     -13.8
+    ]
+   ],
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.2,
+   "edging": "none",
+   "outline": [
+    [
+     48.1,
+     30.3
+    ],
+    [
+     52.5,
+     30.3
+    ],
+    [
+     52.4,
+     31.3
+    ],
+    [
+     48.1,
+     31.2
+    ]
+   ],
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.4,
+   "edging": "none",
+   "outline": [
+    [
+     64.9,
+     28.5
+    ],
+    [
+     65.8,
+     28.5
+    ],
+    [
+     65.8,
+     36.4
+    ],
+    [
+     64.6,
+     36.4
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.5,
+   "edging": "none",
+   "outline": [
+    [
+     66.0,
+     29.9
+    ],
+    [
+     67.7,
+     29.9
+    ],
+    [
+     67.6,
+     32.9
+    ],
+    [
+     66.0,
+     32.9
+    ]
+   ],
+   "address": "268",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     40.2,
+     -31.2
+    ],
+    [
+     44.4,
+     -31.2
+    ],
+    [
+     44.4,
+     -36.0
+    ],
+    [
+     40.2,
+     -36.0
+    ]
+   ],
+   "address": "309",
+   "source": "guess"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     44.8,
+     -31.2
+    ],
+    [
+     49.3,
+     -31.2
+    ],
+    [
+     49.3,
+     -36.0
+    ],
+    [
+     44.8,
+     -36.0
+    ]
+   ],
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     50.0,
+     -35.3
+    ],
+    [
+     55.3,
+     -35.3
+    ],
+    [
+     55.3,
+     -37.0
+    ],
+    [
+     50.0,
+     -37.0
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  }
+ ],
+ "lawns": [
+  {
+   "condition": "patchy",
+   "outline": [
+    [
+     48.0,
+     8.5
+    ],
+    [
+     50.0,
+     8.6
+    ],
+    [
+     53.8,
+     8.6
+    ],
+    [
+     53.2,
+     10.7
+    ],
+    [
+     50.4,
+     10.8
+    ],
+    [
+     47.9,
+     10.8
+    ]
+   ],
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     41.8,
+     -9.9
+    ],
+    [
+     43.35,
+     -9.3
+    ],
+    [
+     43.35,
+     -13.0
+    ],
+    [
+     41.8,
+     -12.8
+    ]
+   ],
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "condition": "weedy",
+   "outline": [
+    [
+     52.6,
+     -9.8
+    ],
+    [
+     55.2,
+     -9.8
+    ],
+    [
+     55.2,
+     -11.7
+    ],
+    [
+     52.6,
+     -11.7
+    ]
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     48.0,
+     31.0
+    ],
+    [
+     52.6,
+     31.0
+    ],
+    [
+     52.6,
+     40.3
+    ],
+    [
+     48.0,
+     40.3
+    ]
+   ],
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "condition": "lush",
+   "outline": [
+    [
+     55.8,
+     31.5
+    ],
+    [
+     59.0,
+     31.0
+    ],
+    [
+     59.0,
+     42.0
+    ],
+    [
+     55.8,
+     42.0
+    ]
+   ],
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     60.9,
+     37.0
+    ],
+    [
+     63.7,
+     37.0
+    ],
+    [
+     63.7,
+     42.0
+    ],
+    [
+     60.9,
+     42.0
+    ]
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "condition": "lush",
+   "outline": [
+    [
+     56.8,
+     -34.8
+    ],
+    [
+     58.9,
+     -34.8
+    ],
+    [
+     60.1,
+     -36.6
+    ],
+    [
+     60.1,
+     -38.0
+    ],
+    [
+     56.8,
+     -38.0
+    ]
+   ],
+   "address": "315",
+   "source": "seen"
+  }
+ ],
+ "hedges": [
+  {
+   "path": [
+    [
+     59.9,
+     11.4
+    ],
+    [
+     59.85,
+     8.5
+    ],
+    [
+     59.6,
+     5.6
+    ]
+   ],
+   "width": 1.2,
+   "height": 1.8,
+   "colour": "mid green",
+   "clipped": false,
+   "kind": "leafy",
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     44.55,
+     -7.2
+    ],
+    [
+     44.55,
+     -13.2
+    ]
+   ],
+   "width": 0.5,
+   "height": 0.6,
+   "colour": "dark green",
+   "clipped": false,
+   "kind": "boxwood",
+   "address": "309-311",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     46.6,
+     32.8
+    ],
+    [
+     46.6,
+     38.0
+    ]
+   ],
+   "width": 1.1,
+   "height": 1.8,
+   "colour": "mid green",
+   "clipped": false,
+   "kind": "leafy",
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     54.6,
+     29.3
+    ],
+    [
+     54.7,
+     35.0
+    ],
+    [
+     54.7,
+     42.0
+    ]
+   ],
+   "width": 1.8,
+   "height": 3.2,
+   "colour": "mid green",
+   "clipped": false,
+   "kind": "leafy",
+   "address": "262-264",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     60.0,
+     27.3
+    ],
+    [
+     60.0,
+     35.0
+    ],
+    [
+     60.0,
+     42.0
+    ]
+   ],
+   "width": 1.5,
+   "height": 3.0,
+   "colour": "fresh mid green",
+   "clipped": true,
+   "kind": "cedar",
+   "address": "264-266",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     67.9,
+     -32.4
+    ],
+    [
+     67.9,
+     -36.0
+    ]
+   ],
+   "width": 0.9,
+   "height": 1.7,
+   "colour": "mid green",
+   "clipped": false,
+   "kind": "leafy",
+   "address": "319",
+   "source": "seen"
+  }
+ ],
+ "shrubs": [
+  {
+   "at": [
+    40.6,
+    12.7
+   ],
+   "radius": 0.6,
+   "height": 1.1,
+   "kind": "leafy",
+   "colour": "yellow-green",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    41.7,
+    12.9
+   ],
+   "radius": 0.5,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "dark green",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    43.5,
+    11.5
+   ],
+   "radius": 0.55,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "blue-green hosta",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    42.8,
+    8.0
+   ],
+   "radius": 0.45,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "lime green hosta",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    41.0,
+    7.0
+   ],
+   "radius": 0.6,
+   "height": 1.0,
+   "kind": "flowering",
+   "colour": "mid green with cream flowers",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    43.6,
+    6.2
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "grass",
+   "colour": "pale green sedge",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    46.2,
+    7.6
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "dark green with pink astilbe",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    46.3,
+    10.4
+   ],
+   "radius": 0.35,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "fern green",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    51.4,
+    12.4
+   ],
+   "radius": 1.0,
+   "height": 1.9,
+   "kind": "leafy",
+   "colour": "dark green",
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "at": [
+    53.0,
+    12.7
+   ],
+   "radius": 1.1,
+   "height": 2.3,
+   "kind": "leafy",
+   "colour": "mid green",
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "at": [
+    53.6,
+    11.4
+   ],
+   "radius": 0.6,
+   "height": 1.3,
+   "kind": "flowering",
+   "colour": "mid green with white panicles",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    49.4,
+    6.4
+   ],
+   "radius": 0.45,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "burgundy heuchera",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    51.8,
+    6.1
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "grass",
+   "colour": "striped green-white",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    52.9,
+    7.6
+   ],
+   "radius": 0.55,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "dark glossy green",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    48.8,
+    7.7
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "silver green with purple catmint",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    50.8,
+    9.9
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "fern green",
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.9,
+    10.45
+   ],
+   "radius": 0.5,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "dark green",
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "at": [
+    54.7,
+    9.6
+   ],
+   "radius": 0.35,
+   "height": 0.45,
+   "kind": "grass",
+   "colour": "straw and green",
+   "address": "264",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.3,
+    8.9
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "grey-green lavender",
+   "address": "264",
+   "source": "guess"
+  },
+  {
+   "at": [
+    54.5,
+    5.9
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "low pink geranium",
+   "address": "264",
+   "source": "guess"
+  },
+  {
+   "at": [
+    54.6,
+    10.4
+   ],
+   "radius": 0.4,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "yellow-green",
+   "address": "264",
+   "source": "guess"
+  },
+  {
+   "at": [
+    61.55,
+    8.05
+   ],
+   "radius": 0.8,
+   "height": 1.9,
+   "kind": "flowering",
+   "colour": "white hydrangea globe on a short trunk",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    63.0,
+    7.75
+   ],
+   "radius": 0.52,
+   "height": 0.9,
+   "kind": "ball",
+   "colour": "blue-green",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    61.8,
+    6.5
+   ],
+   "radius": 0.55,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "dark purple",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    62.7,
+    6.3
+   ],
+   "radius": 0.5,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "plum purple",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    62.6,
+    5.95
+   ],
+   "radius": 0.25,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "silver green, white flowers",
+   "address": "266",
+   "source": "guess"
+  },
+  {
+   "at": [
+    63.7,
+    10.25
+   ],
+   "radius": 0.45,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "olive green",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    64.7,
+    10.5
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "yellow-green",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    67.3,
+    10.4
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "yellow-green with white flowers",
+   "address": "268",
+   "source": "seen"
+  },
+  {
+   "at": [
+    41.5,
+    -8.2
+   ],
+   "radius": 1.15,
+   "height": 2.4,
+   "kind": "leafy",
+   "colour": "dark olive green",
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "at": [
+    42.4,
+    -7.6
+   ],
+   "radius": 0.7,
+   "height": 1.4,
+   "kind": "leafy",
+   "colour": "dark green",
+   "address": "309",
+   "source": "guess"
+  },
+  {
+   "at": [
+    42.5,
+    -10.3
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "grass",
+   "colour": "straw brown seed heads",
+   "address": "309",
+   "source": "seen"
+  },
+  {
+   "at": [
+    42.9,
+    -12.6
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "grey-green with yellow flowers",
+   "address": "309",
+   "source": "guess"
+  },
+  {
+   "at": [
+    46.4,
+    -11.4
+   ],
+   "radius": 0.55,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "mid green",
+   "address": "311",
+   "source": "seen"
+  },
+  {
+   "at": [
+    47.6,
+    -12.6
+   ],
+   "radius": 0.5,
+   "height": 0.9,
+   "kind": "conifer",
+   "colour": "blue-green dwarf spruce",
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    48.7,
+    -12.1
+   ],
+   "radius": 0.45,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "variegated cream and green",
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    48.5,
+    -10.0
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "large blue hosta",
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    46.5,
+    -8.9
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "dark fern green",
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    48.0,
+    -8.4
+   ],
+   "radius": 0.3,
+   "height": 0.35,
+   "kind": "flowering",
+   "colour": "low, white sweet woodruff",
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    50.6,
+    -12.8
+   ],
+   "radius": 0.55,
+   "height": 1.2,
+   "kind": "leafy",
+   "colour": "glossy dark green yew-like",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    50.6,
+    -10.6
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "gold-edged hosta",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    53.4,
+    -12.8
+   ],
+   "radius": 0.5,
+   "height": 1.0,
+   "kind": "flowering",
+   "colour": "mid green with blue hydrangea heads",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    54.6,
+    -12.8
+   ],
+   "radius": 0.45,
+   "height": 0.9,
+   "kind": "flowering",
+   "colour": "green with pink roses",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    53.6,
+    -7.8
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "bronze heuchera",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    54.7,
+    -8.7
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "blue-green hosta",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.8,
+    -8.0
+   ],
+   "radius": 0.35,
+   "height": 0.6,
+   "kind": "grass",
+   "colour": "blue-green fescue",
+   "address": "315",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.8,
+    -9.6
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "silver green with purple salvia",
+   "address": "315",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.8,
+    -11.3
+   ],
+   "radius": 0.38,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "burgundy barberry",
+   "address": "315",
+   "source": "guess"
+  },
+  {
+   "at": [
+    60.0,
+    -13.3
+   ],
+   "radius": 0.45,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "fresh green",
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "at": [
+    67.45,
+    -7.75
+   ],
+   "radius": 0.62,
+   "height": 1.0,
+   "kind": "ball",
+   "colour": "dark green",
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "at": [
+    67.55,
+    -9.4
+   ],
+   "radius": 0.62,
+   "height": 1.0,
+   "kind": "ball",
+   "colour": "bright yellow-green",
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "at": [
+    67.55,
+    -11.2
+   ],
+   "radius": 0.3,
+   "height": 0.45,
+   "kind": "grass",
+   "colour": "brown and green",
+   "address": "319",
+   "source": "seen"
+  },
+  {
+   "at": [
+    67.55,
+    -12.7
+   ],
+   "radius": 0.35,
+   "height": 0.7,
+   "kind": "flowering",
+   "colour": "green with white flowers",
+   "address": "319",
+   "source": "guess"
+  },
+  {
+   "at": [
+    66.9,
+    28.7
+   ],
+   "radius": 1.0,
+   "height": 2.0,
+   "kind": "leafy",
+   "colour": "dark green",
+   "address": "268",
+   "source": "seen"
+  },
+  {
+   "at": [
+    59.4,
+    -29.4
+   ],
+   "radius": 0.95,
+   "height": 2.6,
+   "kind": "leafy",
+   "colour": "bright golden yellow",
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "at": [
+    59.6,
+    -30.8
+   ],
+   "radius": 0.75,
+   "height": 2.2,
+   "kind": "leafy",
+   "colour": "golden yellow",
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "at": [
+    34.3,
+    -29.7
+   ],
+   "radius": 0.4,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "weedy green",
+   "address": "osm-way-124818575",
+   "source": "seen"
+  },
+  {
+   "at": [
+    34.8,
+    27.9
+   ],
+   "radius": 0.35,
+   "height": 1.0,
+   "kind": "leafy",
+   "colour": "weedy green",
+   "address": "rear lot north",
+   "source": "seen"
+  },
+  {
+   "at": [
+    34.8,
+    29.0
+   ],
+   "radius": 0.35,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "weedy green",
+   "address": "rear lot north",
+   "source": "seen"
+  }
+ ],
+ "trees": [
+  {
+   "crown_radius": 5.2,
+   "leaf_colour": "mid green, slightly yellow-green in the sun",
+   "conifer": false,
+   "texture": "fine",
+   "density": "normal",
+   "species_guess": "Honey locust",
+   "source": "seen",
+   "mapped_at": [
+    43.02,
+    6.95
+   ]
+  },
+  {
+   "at": [
+    38.9,
+    8.6
+   ],
+   "crown_radius": 4.3,
+   "height": 10.5,
+   "leaf_colour": "mid green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "dense",
+   "species_guess": "Honey locust or ash; the canopy from s 35 to 48 is too wide for T30 alone",
+   "source": "guess"
+  },
+  {
+   "at": [
+    51.3,
+    6.9
+   ],
+   "crown_radius": 3.8,
+   "leaf_colour": "mid green with pale silvery highlights",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "normal",
+   "species_guess": "Sugar maple",
+   "source": "seen",
+   "mapped_at": [
+    50.65,
+    7.21
+   ]
+  },
+  {
+   "at": [
+    55.2,
+    6.6
+   ],
+   "crown_radius": 1.3,
+   "height": 3.0,
+   "leaf_colour": "dark purple",
+   "conifer": false,
+   "texture": "fine",
+   "density": "dense",
+   "species_guess": "Japanese maple, purple-leaved",
+   "source": "seen"
+  },
+  {
+   "at": [
+    46.6,
+    -7.1
+   ],
+   "crown_radius": 4.3,
+   "note": "crown leans over the road: its visible centre is about [46.3,-5.2]; the walks of 309 and 311 stay open to the sky from d -9.3 to -12.7",
+   "leaf_colour": "very dark green",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "dense",
+   "species_guess": "Norway maple",
+   "source": "seen",
+   "mapped_at": [
+    48.11,
+    -8.04
+   ]
+  },
+  {
+   "crown_radius": 5.6,
+   "leaf_colour": "olive to yellow-green",
+   "conifer": false,
+   "texture": "fine",
+   "density": "dense",
+   "species_guess": "Littleleaf linden",
+   "source": "seen",
+   "mapped_at": [
+    51.78,
+    -8.68
+   ]
+  },
+  {
+   "at": [
+    40.7,
+    -12.0
+   ],
+   "crown_radius": 1.4,
+   "height": 4.5,
+   "leaf_colour": "fresh bright green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "dense",
+   "species_guess": "Serviceberry or tall lilac",
+   "source": "seen",
+   "mapped_at": [
+    40.11,
+    -13.37
+   ]
+  },
+  {
+   "at": [
+    50.9,
+    -32.0
+   ],
+   "crown_radius": 3.0,
+   "leaf_colour": "fresh mid green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "normal",
+   "species_guess": "Manitoba maple",
+   "source": "seen",
+   "mapped_at": [
+    51.35,
+    -29.8
+   ]
+  },
+  {
+   "at": [
+    45.0,
+    -35.8
+   ],
+   "crown_radius": 4.6,
+   "leaf_colour": "dull olive green",
+   "conifer": false,
+   "texture": "fine",
+   "density": "open",
+   "species_guess": "Siberian elm",
+   "source": "seen",
+   "mapped_at": [
+    43.35,
+    -37.31
+   ]
+  },
+  {
+   "at": [
+    54.9,
+    -40.2
+   ],
+   "crown_radius": 4.7,
+   "leaf_colour": "fresh mid green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "dense",
+   "species_guess": "Mulberry",
+   "source": "seen",
+   "mapped_at": [
+    54.93,
+    -38.71
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    65.98,
+    10.19
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    53.88,
+    39.4
+   ]
+  }
+ ],
+ "cars": [
+  {
+   "at": [
+    46.5,
+    2.7
+   ],
+   "heading": 180,
+   "length": 4.5,
+   "type": "sedan",
+   "colour": "dark blue-grey",
+   "where": "street",
+   "source": "seen"
+  },
+  {
+   "at": [
+    36.3,
+    -12.95
+   ],
+   "heading": 270,
+   "length": 4.6,
+   "type": "suv",
+   "colour": "white",
+   "where": "lane",
+   "source": "seen"
+  },
+  {
+   "at": [
+    58.9,
+    -10.35
+   ],
+   "heading": 270,
+   "length": 4.7,
+   "type": "suv",
+   "colour": "white",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    43.0,
+    29.9
+   ],
+   "heading": 180,
+   "length": 4.2,
+   "type": "suv",
+   "colour": "silver grey",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    43.6,
+    37.6
+   ],
+   "heading": 180,
+   "length": 4.9,
+   "type": "sedan",
+   "colour": "dark grey",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    43.1,
+    42.9
+   ],
+   "heading": 180,
+   "length": 4.3,
+   "type": "suv",
+   "colour": "white",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    43.8,
+    45.4
+   ],
+   "heading": 0,
+   "length": 4.8,
+   "type": "suv",
+   "colour": "white",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    48.2,
+    43.9
+   ],
+   "heading": 270,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "faded red",
+   "where": "driveway",
+   "source": "seen"
+  }
+ ],
+ "fences": [
+  {
+   "path": [
+    [
+     39.7,
+     5.5
+    ],
+    [
+     39.7,
+     13.5
+    ]
+   ],
+   "height": 0.5,
+   "kind": "retaining_wall",
+   "colour": "grey stone",
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "path": [
+    [
+     55.9,
+     8.2
+    ],
+    [
+     55.9,
+     9.9
+    ]
+   ],
+   "height": 0.4,
+   "kind": "retaining_wall",
+   "colour": "reddish timber",
+   "address": "264",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     60.1,
+     13.0
+    ],
+    [
+     60.1,
+     11.3
+    ],
+    [
+     61.45,
+     11.2
+    ],
+    [
+     61.45,
+     10.1
+    ]
+   ],
+   "height": 1.0,
+   "kind": "iron",
+   "colour": "white",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     62.6,
+     12.2
+    ],
+    [
+     62.6,
+     10.1
+    ]
+   ],
+   "height": 1.0,
+   "kind": "iron",
+   "colour": "dark brown",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     50.0,
+     -7.0
+    ],
+    [
+     51.4,
+     -7.0
+    ]
+   ],
+   "height": 0.8,
+   "kind": "picket",
+   "colour": "grey-white peeling",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "path": [
+    [
+     52.7,
+     -7.0
+    ],
+    [
+     55.3,
+     -7.0
+    ]
+   ],
+   "height": 0.8,
+   "kind": "picket",
+   "colour": "grey-white peeling",
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "path": [
+    [
+     53.4,
+     30.3
+    ],
+    [
+     53.6,
+     41.0
+    ]
+   ],
+   "height": 1.7,
+   "kind": "board",
+   "colour": "weathered grey",
+   "address": "262",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     63.6,
+     24.6
+    ],
+    [
+     65.1,
+     24.6
+    ],
+    [
+     65.1,
+     28.2
+    ]
+   ],
+   "height": 1.0,
+   "kind": "picket",
+   "colour": "pale wood deck railing",
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     65.85,
+     22.0
+    ],
+    [
+     65.9,
+     36.5
+    ]
+   ],
+   "height": 1.8,
+   "kind": "board",
+   "colour": "pale grey",
+   "address": "266-268",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     44.6,
+     -28.2
+    ],
+    [
+     44.6,
+     -34.0
+    ]
+   ],
+   "height": 1.7,
+   "kind": "board",
+   "colour": "brown",
+   "address": "309-311",
+   "source": "guess"
+  },
+  {
+   "path": [
+    [
+     49.7,
+     -28.5
+    ],
+    [
+     49.8,
+     -37.0
+    ]
+   ],
+   "height": 1.7,
+   "kind": "board",
+   "colour": "white",
+   "address": "311-313",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     55.5,
+     -29.7
+    ],
+    [
+     55.6,
+     -37.0
+    ]
+   ],
+   "height": 1.8,
+   "kind": "board",
+   "colour": "white",
+   "address": "313-315",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     59.0,
+     -31.5
+    ],
+    [
+     59.0,
+     -34.7
+    ],
+    [
+     60.2,
+     -34.7
+    ]
+   ],
+   "height": 1.6,
+   "kind": "board",
+   "colour": "white",
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     67.6,
+     -29.6
+    ],
+    [
+     67.6,
+     -34.5
+    ]
+   ],
+   "height": 1.7,
+   "kind": "board",
+   "colour": "white",
+   "address": "319",
+   "source": "seen"
+  }
+ ],
+ "objects": [
+  {
+   "at": [
+    44.0,
+    12.7
+   ],
+   "kind": "planter",
+   "colour": "terracotta, red begonias",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "260",
+   "source": "guess"
+  },
+  {
+   "at": [
+    46.7,
+    13.0
+   ],
+   "kind": "bin",
+   "colour": "white cover over bins",
+   "size": [
+    0.7,
+    0.9
+   ],
+   "address": "260",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    42.4,
+    10.3
+   ],
+   "kind": "other",
+   "colour": "moss-covered field stones, group of three",
+   "size": [
+    1.1,
+    0.7
+   ],
+   "address": "260",
+   "source": "guess",
+   "heading": 20
+  },
+  {
+   "at": [
+    48.05,
+    12.15
+   ],
+   "kind": "chair",
+   "colour": "white",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "262",
+   "source": "seen",
+   "heading": 250
+  },
+  {
+   "at": [
+    48.15,
+    11.5
+   ],
+   "kind": "chair",
+   "colour": "white",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "262",
+   "source": "seen",
+   "heading": 280
+  },
+  {
+   "at": [
+    48.9,
+    10.45
+   ],
+   "kind": "bench",
+   "colour": "weathered pale grey",
+   "size": [
+    0.9,
+    0.4
+   ],
+   "address": "262",
+   "source": "seen",
+   "heading": 10
+  },
+  {
+   "at": [
+    47.6,
+    13.0
+   ],
+   "kind": "planter",
+   "colour": "glazed blue pot, trailing green",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "262",
+   "source": "guess"
+  },
+  {
+   "at": [
+    56.8,
+    10.3
+   ],
+   "kind": "planter",
+   "colour": "dark brown trough with small shrubs",
+   "size": [
+    0.8,
+    0.4
+   ],
+   "address": "264",
+   "source": "seen",
+   "heading": 10
+  },
+  {
+   "at": [
+    58.6,
+    12.3
+   ],
+   "kind": "planter",
+   "colour": "tall charcoal pot, clipped boxwood",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "264",
+   "source": "guess"
+  },
+  {
+   "at": [
+    59.8,
+    5.4
+   ],
+   "kind": "other",
+   "colour": "low white gate-post lamp",
+   "size": [
+    0.3,
+    0.3
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    61.9,
+    9.6
+   ],
+   "kind": "planter",
+   "colour": "grey stone bowl, orange flowers",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "266",
+   "source": "guess"
+  },
+  {
+   "at": [
+    60.6,
+    12.9
+   ],
+   "kind": "planter",
+   "colour": "terracotta pot",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    40.65,
+    -9.75
+   ],
+   "kind": "other",
+   "colour": "white mail box on a post",
+   "size": [
+    0.4,
+    0.3
+   ],
+   "address": "309",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    43.1,
+    -14.0
+   ],
+   "kind": "planter",
+   "colour": "black plastic pot, tomato plant",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "309",
+   "source": "guess"
+  },
+  {
+   "at": [
+    47.2,
+    -11.5
+   ],
+   "kind": "statue",
+   "colour": "weathered grey stone lantern",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "311",
+   "source": "guess"
+  },
+  {
+   "at": [
+    48.4,
+    -13.7
+   ],
+   "kind": "chair",
+   "colour": "faded blue wood",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "311",
+   "source": "guess",
+   "heading": 100
+  },
+  {
+   "at": [
+    51.2,
+    -13.9
+   ],
+   "kind": "planter",
+   "colour": "oak half barrel, red geraniums",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    53.9,
+    -10.8
+   ],
+   "kind": "other",
+   "colour": "bird bath, pale stone",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "313",
+   "source": "guess"
+  },
+  {
+   "at": [
+    56.5,
+    -13.7
+   ],
+   "kind": "other",
+   "colour": "pale concrete step with white railing",
+   "size": [
+    0.9,
+    0.7
+   ],
+   "address": "315",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    57.9,
+    -13.8
+   ],
+   "kind": "bin",
+   "colour": "blue recycling bin",
+   "size": [
+    0.65,
+    0.7
+   ],
+   "address": "315",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    58.7,
+    -13.8
+   ],
+   "kind": "bin",
+   "colour": "dark grey garbage bin",
+   "size": [
+    0.65,
+    0.7
+   ],
+   "address": "315",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    64.7,
+    -13.7
+   ],
+   "kind": "planter",
+   "colour": "rusty steel cube, ornamental grass",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "319",
+   "source": "guess"
+  },
+  {
+   "at": [
+    66.4,
+    -13.7
+   ],
+   "kind": "planter",
+   "colour": "terracotta, rosemary",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "319",
+   "source": "guess"
+  },
+  {
+   "at": [
+    62.8,
+    -13.8
+   ],
+   "kind": "bin",
+   "colour": "green bin",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "319",
+   "source": "guess"
+  },
+  {
+   "at": [
+    55.75,
+    29.55
+   ],
+   "kind": "table",
+   "colour": "grey",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "264",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    56.0,
+    30.4
+   ],
+   "kind": "chair",
+   "colour": "cream cushion",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "264",
+   "source": "seen",
+   "heading": 300
+  },
+  {
+   "at": [
+    57.1,
+    29.4
+   ],
+   "kind": "chair",
+   "colour": "cream cushion",
+   "size": [
+    0.7,
+    0.6
+   ],
+   "address": "264",
+   "source": "seen",
+   "heading": 40
+  },
+  {
+   "at": [
+    62.2,
+    29.35
+   ],
+   "kind": "umbrella",
+   "colour": "faded pale pink",
+   "size": [
+    2.6,
+    2.6
+   ],
+   "address": "266",
+   "source": "seen"
+  },
+  {
+   "at": [
+    62.2,
+    29.35
+   ],
+   "kind": "table",
+   "colour": "teak",
+   "size": [
+    1.5,
+    0.9
+   ],
+   "address": "266",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    62.2,
+    34.9
+   ],
+   "kind": "table",
+   "colour": "dark charcoal square fire table",
+   "size": [
+    1.25,
+    1.25
+   ],
+   "address": "266",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    61.2,
+    33.4
+   ],
+   "kind": "chair",
+   "colour": "dark grey",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "266",
+   "source": "seen",
+   "heading": 60
+  },
+  {
+   "at": [
+    61.2,
+    36.0
+   ],
+   "kind": "chair",
+   "colour": "white",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "266",
+   "source": "seen",
+   "heading": 320
+  },
+  {
+   "at": [
+    67.4,
+    34.4
+   ],
+   "kind": "shed",
+   "colour": "grey felt roof",
+   "size": [
+    2.7,
+    2.8
+   ],
+   "address": "268",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    42.1,
+    -30.6
+   ],
+   "kind": "bench",
+   "colour": "dark, with pale cushions",
+   "size": [
+    1.4,
+    0.6
+   ],
+   "address": "309",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    41.4,
+    -29.5
+   ],
+   "kind": "table",
+   "colour": "cream",
+   "size": [
+    1.2,
+    0.8
+   ],
+   "address": "309",
+   "source": "seen",
+   "heading": 10
+  },
+  {
+   "at": [
+    45.6,
+    -30.1
+   ],
+   "kind": "table",
+   "colour": "dark brown",
+   "size": [
+    0.9,
+    0.7
+   ],
+   "address": "311",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    46.8,
+    -30.1
+   ],
+   "kind": "chair",
+   "colour": "natural wood",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "311",
+   "source": "seen",
+   "heading": 240
+  },
+  {
+   "at": [
+    48.4,
+    -30.6
+   ],
+   "kind": "barbecue",
+   "colour": "black",
+   "size": [
+    1.1,
+    0.6
+   ],
+   "address": "311",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    54.1,
+    -32.4
+   ],
+   "kind": "barbecue",
+   "colour": "black cover",
+   "size": [
+    1.2,
+    0.6
+   ],
+   "address": "313",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    57.1,
+    -31.9
+   ],
+   "kind": "chair",
+   "colour": "pale wood",
+   "size": [
+    0.8,
+    0.7
+   ],
+   "address": "315",
+   "source": "seen",
+   "heading": 185
+  },
+  {
+   "at": [
+    57.1,
+    -32.9
+   ],
+   "kind": "chair",
+   "colour": "pale wood",
+   "size": [
+    0.8,
+    0.7
+   ],
+   "address": "315",
+   "source": "seen",
+   "heading": 185
+  },
+  {
+   "at": [
+    57.1,
+    -33.8
+   ],
+   "kind": "chair",
+   "colour": "pale wood",
+   "size": [
+    0.8,
+    0.7
+   ],
+   "address": "315",
+   "source": "seen",
+   "heading": 185
+  },
+  {
+   "at": [
+    56.1,
+    -35.2
+   ],
+   "kind": "table",
+   "colour": "grey-brown",
+   "size": [
+    0.6,
+    1.1
+   ],
+   "address": "315",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    57.4,
+    -34.5
+   ],
+   "kind": "planter",
+   "colour": "terracotta, orange-red flowers",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "315",
+   "source": "seen"
+  },
+  {
+   "at": [
+    65.6,
+    -32.7
+   ],
+   "kind": "table",
+   "colour": "bright orange-red picnic table with benches",
+   "size": [
+    1.9,
+    1.5
+   ],
+   "address": "319",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    66.9,
+    -31.2
+   ],
+   "kind": "ac_unit",
+   "colour": "white",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "319",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    64.1,
+    -36.9
+   ],
+   "kind": "shed",
+   "colour": "flat grey garage roof, two shades",
+   "size": [
+    7.6,
+    4.2
+   ],
+   "address": "315-319",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    35.5,
+    -26.5
+   ],
+   "kind": "bin",
+   "colour": "blue dumpster",
+   "size": [
+    0.95,
+    0.8
+   ],
+   "address": "osm-way-124818576",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    35.4,
+    -27.2
+   ],
+   "kind": "bin",
+   "colour": "black",
+   "size": [
+    0.8,
+    0.6
+   ],
+   "address": "osm-way-124818576",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    36.2,
+    -24.7
+   ],
+   "kind": "ac_unit",
+   "colour": "pale grey",
+   "size": [
+    0.6,
+    0.9
+   ],
+   "address": "osm-way-124818576",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    35.3,
+    30.0
+   ],
+   "kind": "bin",
+   "colour": "pale wood crates",
+   "size": [
+    0.6,
+    1.0
+   ],
+   "address": "rear lot north",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    35.5,
+    16.7
+   ],
+   "kind": "other",
+   "colour": "blue tarp",
+   "size": [
+    1.4,
+    0.6
+   ],
+   "address": "258",
+   "source": "seen",
+   "heading": 0
+  }
+ ],
+ "roofs": [
+  {
+   "address": "260",
+   "regions": [
+    {
+     "outline": [
+      [
+       39.1,
+       24.9
+      ],
+      [
+       42.7,
+       24.9
+      ],
+      [
+       42.6,
+       14.4
+      ],
+      [
+       39.1,
+       14.5
+      ]
+     ],
+     "colour": "#827d76",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       42.7,
+       24.9
+      ],
+      [
+       46.6,
+       24.8
+      ],
+      [
+       46.5,
+       14.5
+      ],
+      [
+       42.6,
+       14.4
+      ]
+     ],
+     "colour": "#8f887e",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       42.4,
+       14.4
+      ],
+      [
+       46.3,
+       14.4
+      ],
+      [
+       46.3,
+       12.5
+      ],
+      [
+       44.3,
+       12.5
+      ],
+      [
+       43.2,
+       13.6
+      ],
+      [
+       42.4,
+       13.8
+      ]
+     ],
+     "colour": "#8e8278",
+     "material": "shingle"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      39.6,
+      18.0
+     ],
+     "size": [
+      0.5,
+      0.95
+     ],
+     "colour": "cream brick"
+    },
+    {
+     "at": [
+      47.2,
+      18.55
+     ],
+     "size": [
+      0.6,
+      0.5
+     ],
+     "colour": "pale cream"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      42.3,
+      20.7
+     ]
+    },
+    {
+     "at": [
+      43.0,
+      20.7
+     ]
+    },
+    {
+     "at": [
+      42.3,
+      17.6
+     ]
+    },
+    {
+     "at": [
+      43.0,
+      17.6
+     ]
+    },
+    {
+     "at": [
+      45.8,
+      21.4
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Simple gable with the ridge running from street to back (front gable facing the street); lower porch roof across the east two thirds of the front.",
+   "source": "seen"
+  },
+  {
+   "address": "262",
+   "regions": [
+    {
+     "outline": [
+      [
+       46.7,
+       30.2
+      ],
+      [
+       54.0,
+       30.2
+      ],
+      [
+       50.4,
+       26.6
+      ],
+      [
+       50.3,
+       17.4
+      ],
+      [
+       46.8,
+       13.8
+      ]
+     ],
+     "colour": "#585859",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       54.0,
+       30.2
+      ],
+      [
+       54.1,
+       13.7
+      ],
+      [
+       46.8,
+       13.7
+      ],
+      [
+       50.3,
+       17.4
+      ],
+      [
+       50.4,
+       26.6
+      ]
+     ],
+     "colour": "#646260",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       46.8,
+       13.6
+      ],
+      [
+       50.6,
+       13.6
+      ],
+      [
+       50.6,
+       12.5
+      ],
+      [
+       47.2,
+       12.5
+      ]
+     ],
+     "colour": "#6a6561",
+     "material": "shingle"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      50.3,
+      27.3
+     ]
+    },
+    {
+     "at": [
+      49.9,
+      24.8
+     ]
+    },
+    {
+     "at": [
+      53.2,
+      24.8
+     ]
+    },
+    {
+     "at": [
+      49.9,
+      22.3
+     ]
+    },
+    {
+     "at": [
+      50.8,
+      22.3
+     ]
+    },
+    {
+     "at": [
+      49.9,
+      19.8
+     ]
+    },
+    {
+     "at": [
+      50.8,
+      19.8
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Long hipped roof in charcoal shingles, hips at front and back, small lean-to porch roof on the west half of the front.",
+   "source": "seen"
+  },
+  {
+   "address": "264,266",
+   "regions": [
+    {
+     "outline": [
+      [
+       55.0,
+       20.6
+      ],
+      [
+       60.0,
+       20.3
+      ],
+      [
+       60.0,
+       13.2
+      ],
+      [
+       56.2,
+       13.3
+      ],
+      [
+       55.0,
+       13.9
+      ]
+     ],
+     "colour": "#8a796c",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       60.0,
+       21.9
+      ],
+      [
+       65.2,
+       20.9
+      ],
+      [
+       65.2,
+       13.8
+      ],
+      [
+       60.0,
+       13.3
+      ]
+     ],
+     "colour": "#6d6a66",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       54.8,
+       13.1
+      ],
+      [
+       57.7,
+       13.2
+      ],
+      [
+       57.7,
+       10.9
+      ],
+      [
+       54.8,
+       10.9
+      ]
+     ],
+     "colour": "#8f7d6f",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       62.5,
+       13.0
+      ],
+      [
+       65.4,
+       13.0
+      ],
+      [
+       65.4,
+       10.8
+      ],
+      [
+       62.5,
+       10.8
+      ]
+     ],
+     "colour": "#5f5e5e",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       55.0,
+       26.8
+      ],
+      [
+       59.5,
+       26.8
+      ],
+      [
+       59.5,
+       20.5
+      ],
+      [
+       55.0,
+       20.6
+      ]
+     ],
+     "colour": "#656260",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       60.1,
+       27.6
+      ],
+      [
+       63.6,
+       27.6
+      ],
+      [
+       63.6,
+       22.0
+      ],
+      [
+       60.1,
+       22.0
+      ]
+     ],
+     "colour": "#64615f",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      60.05,
+      16.2
+     ],
+     "size": [
+      0.45,
+      1.0
+     ],
+     "colour": "cream painted brick"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      58.0,
+      19.6
+     ]
+    },
+    {
+     "at": [
+      58.4,
+      18.0
+     ]
+    },
+    {
+     "at": [
+      59.5,
+      18.0
+     ]
+    },
+    {
+     "at": [
+      56.5,
+      18.0
+     ]
+    },
+    {
+     "at": [
+      56.6,
+      17.1
+     ]
+    },
+    {
+     "at": [
+      58.2,
+      17.1
+     ]
+    },
+    {
+     "at": [
+      59.4,
+      17.2
+     ]
+    },
+    {
+     "at": [
+      55.9,
+      12.8
+     ]
+    },
+    {
+     "at": [
+      61.3,
+      18.5
+     ]
+    },
+    {
+     "at": [
+      62.4,
+      17.8
+     ]
+    },
+    {
+     "at": [
+      63.7,
+      17.5
+     ]
+    },
+    {
+     "at": [
+      60.5,
+      18.0
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Hipped semi: brown-taupe shingles on 264, grey on 266, colours meet exactly at s 60. Each half has a hipped bay projecting to the front (s 54.8-57.7 and s 62.5-65.4), white eaves between them; flat-roofed additions behind.",
+   "source": "seen"
+  },
+  {
+   "address": "309,311",
+   "regions": [
+    {
+     "outline": [
+      [
+       39.8,
+       -16.6
+      ],
+      [
+       48.9,
+       -16.6
+      ],
+      [
+       48.9,
+       -18.9
+      ],
+      [
+       39.8,
+       -18.9
+      ]
+     ],
+     "colour": "#6f5653",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       39.8,
+       -18.9
+      ],
+      [
+       48.9,
+       -18.9
+      ],
+      [
+       48.9,
+       -21.0
+      ],
+      [
+       39.7,
+       -21.0
+      ]
+     ],
+     "colour": "#8d7062",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       39.7,
+       -21.0
+      ],
+      [
+       48.9,
+       -21.0
+      ],
+      [
+       48.9,
+       -28.9
+      ],
+      [
+       39.7,
+       -28.9
+      ]
+     ],
+     "colour": "#636162",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       40.0,
+       -14.4
+      ],
+      [
+       48.7,
+       -14.4
+      ],
+      [
+       48.7,
+       -16.5
+      ],
+      [
+       40.0,
+       -16.5
+      ]
+     ],
+     "colour": "#836a61",
+     "material": "shingle"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      40.0,
+      -19.6
+     ],
+     "size": [
+      0.7,
+      0.75
+     ],
+     "colour": "cream"
+    },
+    {
+     "at": [
+      48.4,
+      -19.7
+     ],
+     "size": [
+      0.5,
+      0.6
+     ],
+     "colour": "cream"
+    },
+    {
+     "at": [
+      44.3,
+      -27.4
+     ],
+     "size": [
+      0.55,
+      0.8
+     ],
+     "colour": "pink-red brick"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      41.0,
+      -19.2
+     ]
+    },
+    {
+     "at": [
+      43.4,
+      -19.2
+     ]
+    },
+    {
+     "at": [
+      44.6,
+      -19.3
+     ]
+    },
+    {
+     "at": [
+      47.3,
+      -19.3
+     ]
+    },
+    {
+     "at": [
+      40.2,
+      -25.6
+     ]
+    },
+    {
+     "at": [
+      48.2,
+      -25.6
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Low red-brown gable across the front with the ridge parallel to the street, dark grey flat roof behind; one continuous porch roof over both fronts. Both halves have the same roof.",
+   "source": "seen"
+  },
+  {
+   "address": "313,315",
+   "regions": [
+    {
+     "outline": [
+      [
+       49.9,
+       -15.2
+      ],
+      [
+       60.6,
+       -15.2
+      ],
+      [
+       60.6,
+       -17.6
+      ],
+      [
+       55.2,
+       -20.0
+      ],
+      [
+       50.0,
+       -17.7
+      ]
+     ],
+     "colour": "#8d857b",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       50.0,
+       -17.7
+      ],
+      [
+       55.2,
+       -20.0
+      ],
+      [
+       60.6,
+       -17.6
+      ],
+      [
+       60.6,
+       -21.6
+      ],
+      [
+       49.8,
+       -21.6
+      ]
+     ],
+     "colour": "#857d74",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       49.9,
+       -21.6
+      ],
+      [
+       60.6,
+       -21.6
+      ],
+      [
+       60.6,
+       -28.4
+      ],
+      [
+       58.3,
+       -28.4
+      ],
+      [
+       58.3,
+       -30.9
+      ],
+      [
+       52.4,
+       -30.9
+      ],
+      [
+       52.3,
+       -28.4
+      ],
+      [
+       49.9,
+       -28.4
+      ]
+     ],
+     "colour": "#7e6a64",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       50.5,
+       -14.2
+      ],
+      [
+       60.8,
+       -14.1
+      ],
+      [
+       60.6,
+       -15.2
+      ],
+      [
+       50.5,
+       -15.2
+      ]
+     ],
+     "colour": "#77706a",
+     "material": "shingle"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      58.2,
+      -24.2
+     ],
+     "size": [
+      1.15,
+      1.2
+     ]
+    }
+   ],
+   "chimneys": [
+    {
+     "at": [
+      55.3,
+      -26.6
+     ],
+     "size": [
+      0.5,
+      1.1
+     ],
+     "colour": "red brick with white cap"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      55.6,
+      -16.1
+     ]
+    },
+    {
+     "at": [
+      54.6,
+      -17.4
+     ]
+    },
+    {
+     "at": [
+      55.6,
+      -18.3
+     ]
+    },
+    {
+     "at": [
+      51.5,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      53.7,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      56.9,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      58.8,
+      -21.0
+     ]
+    },
+    {
+     "at": [
+      50.5,
+      -25.1
+     ]
+    },
+    {
+     "at": [
+      59.9,
+      -25.1
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "One wide front gable shared by both halves, its peak at s 55.2; taupe-grey shingles; flat reddish-brown roof behind; flat porch roof across the whole front with white fascia.",
+   "source": "seen"
+  },
+  {
+   "address": "319",
+   "regions": [
+    {
+     "outline": [
+      [
+       62.2,
+       -15.2
+      ],
+      [
+       67.4,
+       -15.2
+      ],
+      [
+       67.4,
+       -20.6
+      ],
+      [
+       62.0,
+       -20.6
+      ]
+     ],
+     "colour": "#8c847b",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       67.4,
+       -15.2
+      ],
+      [
+       72.6,
+       -15.2
+      ],
+      [
+       72.6,
+       -21.6
+      ],
+      [
+       67.4,
+       -21.6
+      ]
+     ],
+     "colour": "#7f7f72",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       62.0,
+       -20.6
+      ],
+      [
+       67.4,
+       -20.6
+      ],
+      [
+       67.4,
+       -21.7
+      ],
+      [
+       62.0,
+       -21.8
+      ]
+     ],
+     "colour": "#a0978b",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       62.2,
+       -21.8
+      ],
+      [
+       67.4,
+       -21.7
+      ],
+      [
+       67.3,
+       -30.8
+      ],
+      [
+       64.6,
+       -30.8
+      ],
+      [
+       64.5,
+       -28.3
+      ],
+      [
+       62.2,
+       -28.3
+      ]
+     ],
+     "colour": "#806b65",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       67.4,
+       -21.7
+      ],
+      [
+       72.8,
+       -21.7
+      ],
+      [
+       72.8,
+       -28.3
+      ],
+      [
+       70.4,
+       -28.3
+      ],
+      [
+       70.3,
+       -30.9
+      ],
+      [
+       67.3,
+       -30.8
+      ]
+     ],
+     "colour": "#928a83",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      67.4,
+      -26.4
+     ],
+     "size": [
+      0.7,
+      0.8
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      62.8,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      64.2,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      66.2,
+      -20.9
+     ]
+    },
+    {
+     "at": [
+      62.8,
+      -25.1
+     ]
+    },
+    {
+     "at": [
+      71.2,
+      -20.0
+     ]
+    },
+    {
+     "at": [
+      72.1,
+      -25.0
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Same type as 313-315: wide shared front gable, flat roof behind. West half taupe-grey shingles with a brown flat roof, east half greenish-grey shingles with a light grey flat roof.",
+   "source": "seen"
+  }
+ ],
+ "road": [
+  {
+   "kind": "stain",
+   "at": [
+    34.4,
+    -3.6
+   ],
+   "radius": 0.6,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "patch",
+   "outline": [
+    [
+     50.9,
+     3.55
+    ],
+    [
+     54.7,
+     3.55
+    ],
+    [
+     54.7,
+     -4.85
+    ],
+    [
+     50.9,
+     -4.85
+    ]
+   ],
+   "colour": "lighter",
+   "source": "seen",
+   "note": "west side of a full-width joint; pinkish older surface, probably the ramp of a speed hump"
+  },
+  {
+   "kind": "line",
+   "outline": [
+    [
+     52.9,
+     1.55
+    ],
+    [
+     54.4,
+     1.9
+    ],
+    [
+     54.4,
+     1.2
+    ]
+   ],
+   "colour": "white",
+   "source": "seen",
+   "note": "solid triangle pointing west, speed hump marking"
+  },
+  {
+   "kind": "line",
+   "outline": [
+    [
+     51.0,
+     -2.0
+    ],
+    [
+     49.5,
+     -1.65
+    ],
+    [
+     49.5,
+     -2.35
+    ]
+   ],
+   "colour": "white",
+   "source": "guess",
+   "note": "matching triangle pointing east, hidden in the tree shadow"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     54.75,
+     3.55
+    ],
+    [
+     54.75,
+     0.5
+    ],
+    [
+     54.7,
+     -3.4
+    ],
+    [
+     54.7,
+     -4.85
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "full-width joint between two surfaces"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     61.7,
+     -4.6
+    ],
+    [
+     62.4,
+     -4.05
+    ],
+    [
+     63.3,
+     -3.75
+    ],
+    [
+     64.0,
+     -3.6
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     55.3,
+     -3.1
+    ],
+    [
+     58.0,
+     -3.2
+    ],
+    [
+     61.5,
+     -3.1
+    ],
+    [
+     65.0,
+     -3.05
+    ],
+    [
+     68.0,
+     -3.0
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     55.6,
+     -1.1
+    ],
+    [
+     58.5,
+     -1.0
+    ],
+    [
+     62.0,
+     -1.05
+    ],
+    [
+     67.0,
+     -0.95
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     56.9,
+     -0.4
+    ],
+    [
+     57.0,
+     -2.0
+    ],
+    [
+     57.0,
+     -3.6
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     63.0,
+     2.1
+    ],
+    [
+     65.5,
+     2.2
+    ],
+    [
+     68.0,
+     2.1
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     61.55,
+     -1.3
+    ],
+    [
+     61.6,
+     -3.0
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "path": [
+    [
+     36.5,
+     -0.8
+    ],
+    [
+     40.0,
+     -0.6
+    ],
+    [
+     43.5,
+     -0.9
+    ],
+    [
+     47.5,
+     -0.7
+    ],
+    [
+     50.5,
+     -0.9
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     38.2,
+     1.6
+    ],
+    [
+     38.6,
+     0.2
+    ],
+    [
+     38.3,
+     -1.5
+    ],
+    [
+     38.9,
+     -3.4
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    63.6,
+    0.4
+   ],
+   "radius": 0.15,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    68.0,
+    2.3
+   ],
+   "radius": 0.12,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "manhole",
+   "at": [
+    42.3,
+    -1.6
+   ],
+   "radius": 0.35,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    61.15,
+    2.05
+   ],
+   "radius": 0.12,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    62.15,
+    2.1
+   ],
+   "radius": 0.14,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    56.3,
+    -4.0
+   ],
+   "radius": 0.35,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    66.2,
+    -3.9
+   ],
+   "radius": 0.55,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    64.15,
+    -4.65
+   ],
+   "radius": 0.12,
+   "colour": "lighter",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    45.0,
+    2.4
+   ],
+   "radius": 0.9,
+   "colour": "darker",
+   "source": "guess",
+   "note": "leaf and sap stains below the trees"
+  },
+  {
+   "kind": "rough_edge",
+   "path": [
+    [
+     55.6,
+     -4.55
+    ],
+    [
+     59.0,
+     -4.6
+    ],
+    [
+     63.0,
+     -4.65
+    ],
+    [
+     68.0,
+     -4.6
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "broken asphalt lip along the south curb"
+  },
+  {
+   "kind": "patch",
+   "outline": [
+    [
+     55.0,
+     3.55
+    ],
+    [
+     68.0,
+     3.55
+    ],
+    [
+     68.0,
+     2.75
+    ],
+    [
+     55.0,
+     2.9
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "band of darker gutter asphalt along the north curb"
+  },
+  {
+   "kind": "catch_basin",
+   "at": [
+    55.3,
+    -4.6
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "catch_basin",
+   "at": [
+    60.9,
+    3.3
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     59.7,
+     5.2
+    ],
+    [
+     61.4,
+     5.2
+    ],
+    [
+     61.2,
+     3.65
+    ],
+    [
+     59.7,
+     3.65
+    ]
+   ],
+   "colour": "lighter",
+   "source": "seen"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     46.3,
+     -5.0
+    ],
+    [
+     48.0,
+     -5.0
+    ],
+    [
+     48.0,
+     -6.85
+    ],
+    [
+     46.3,
+     -6.85
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess",
+   "note": "lifted, patched slab by the maple roots"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     59.05,
+     -5.0
+    ],
+    [
+     59.1,
+     -5.9
+    ],
+    [
+     59.0,
+     -6.85
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "sidewalk joint opened up"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     51.0,
+     3.7
+    ],
+    [
+     51.4,
+     4.4
+    ],
+    [
+     51.2,
+     5.2
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess",
+   "note": "crack in the sidewalk above tree roots"
+  }
+ ],
+ "notes": [
+  {
+   "address": "260",
+   "text": "Detached two-storey house with a front gable, cream side chimney and a deep porch on the east side; flagstone landing before the porch. The front is almost hidden below two joined street trees, garden in deep shade."
+  },
+  {
+   "address": "262",
+   "text": "Detached, long and hipped, small covered entrance on the west side with two white chairs; east half of the front is hidden by large shrubs up to the eaves."
+  },
+  {
+   "address": "264",
+   "text": "West half of a semi; projecting front bay with its own hipped roof, entrance recessed next to it. Pink interlock parking pad instead of lawn; purple Japanese maple at the sidewalk; tall loose hedge toward 266."
+  },
+  {
+   "address": "266",
+   "text": "East half of a semi; projecting bay on the east side, side steps with white railing up to the recessed front door. Tidy paved garden with one big white hydrangea globe in a purple-leaved bed. No lawn."
+  },
+  {
+   "address": "309",
+   "text": "West half of a low semi with one shared porch across both fronts, red-brown roof; rough grass and a tall green screen toward the lane."
+  },
+  {
+   "address": "311",
+   "text": "East half; own narrow concrete walk directly beside the walk of 309, divided by a low hedge strip. Front in deep shade of a Norway maple."
+  },
+  {
+   "address": "313",
+   "text": "West half of a wide gabled semi with a full-width porch with white fascia; front garden hidden below a very large linden."
+  },
+  {
+   "address": "315",
+   "text": "East half; the front yard is a paved parking pad next to a mutual driveway to the rear parking."
+  },
+  {
+   "address": "319",
+   "text": "West half: front yard entirely paved, asphalt beside pink interlock, with two round clipped shrubs in a mulch strip as the divider to the next half."
+  },
+  {
+   "address": "305-309 lane",
+   "text": "Asphalt lane from the street to a rear parking lot; blue dumpster and black bins at the corner of the shop building."
+  }
+ ]
+}

@@ -1,0 +1,7938 @@
+{
+ "about": "What open street photos and City records show about particular buildings. Listed features are used as seen; anything not listed is still a best guess. Units run left to right as seen from the street. Each building has a list of versions, one for each look it had, with the year; the one with the most features seen is shown unless somebody chooses another, and later repainting does not show. places/PHOTO_DESCRIPTIONS.md explains the fields. For shops, offices and apartments, one unit stands for any after it. Fronts marked only_for_testing are drawn like the others, but no guess may ever be fitted to them: they are not in the counts in facade_styles.json, so that compare_with_reality.py can tell whether the guesses are right. \"lots\" holds what the 2025 aerial photo tells about fronts (doors and garages at street distance s) together with best guesses made by eye for variety.",
+ "photos": {
+  "osm-way-135350080": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130678483"
+    ],
+    "numbers": "264, 266",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "ornamental_gables": true,
+    "roof_colour": "#56524f",
+    "units": [
+     {
+      "lower": [
+       "siding",
+       "#e2dfd6"
+      ],
+      "upper": [
+       "shingle",
+       "#2f2e30"
+      ],
+      "trim": "#eeece6",
+      "shutters": "#dcdcd8",
+      "ground_window": "triple",
+      "upper_window": "two_singles",
+      "posts": "square",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ]
+     },
+     {
+      "lower": [
+       "siding",
+       "#dcd8cc"
+      ],
+      "upper": [
+       "shingle",
+       "#4c4038"
+      ],
+      "trim": "#eeece6",
+      "shutters": null,
+      "ground_window": "triple",
+      "upper_window": "two_singles"
+     }
+    ]
+   }
+  ],
+  "osm-way-135350079": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130678483"
+    ],
+    "numbers": "274, 276",
+    "confidence": "likely; matched by order along the street and roof colour",
+    "style": "dormer_over_brick",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "upper": [
+       "shingle",
+       "#3a3a3c"
+      ],
+      "trim": "#eeece6"
+     },
+     {
+      "lower": [
+       "brick",
+       "#c2b19b"
+      ],
+      "upper": [
+       "shingle",
+       "#3a3a3c"
+      ],
+      "trim": "#eeece6",
+      "ground_window": "triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-135350083": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130678483"
+    ],
+    "numbers": "278, 280",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "ornamental_gables": false,
+    "roof_colour": "#6e4038",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#9e644b"
+      ],
+      "upper": [
+       "shingle",
+       "#6e4038"
+      ],
+      "upper_window": "two_singles"
+     },
+     {
+      "lower": [
+       "brick",
+       "#9e644b"
+      ],
+      "upper": [
+       "shingle",
+       "#6e4038"
+      ],
+      "trim": "#eeece6",
+      "upper_window": "two_singles"
+     }
+    ]
+   }
+  ],
+  "osm-way-135349944": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130678493"
+    ],
+    "numbers": "288, 290",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "ornamental_gables": false,
+    "roof_colour": "#7a5546",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a26243"
+      ],
+      "side_upper": [
+       "siding",
+       "#e4e3de"
+      ],
+      "upper": [
+       "shingle",
+       "#5a4034"
+      ],
+      "trim": "#eeece6",
+      "ground_window": "single",
+      "upper_window": "single_wide",
+      "posts": "brick",
+      "shutters": null
+     },
+     {
+      "lower": [
+       "brick",
+       "#a26243"
+      ],
+      "upper": [
+       "shingle",
+       "#80604b"
+      ],
+      "trim": "#eeece6",
+      "door": "#a3201f",
+      "ground_window": "triple",
+      "upper_window": "single_wide",
+      "posts": "brick",
+      "shutters": null,
+      "railing": [
+       "iron",
+       "#222325"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-135349940": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130678487"
+    ],
+    "numbers": "292, 294",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "ornamental_gables": true,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#935e42"
+      ],
+      "upper": [
+       "siding",
+       "#a99a86"
+      ],
+      "trim": "#eeece6",
+      "upper_window": "two_singles",
+      "posts": "brick",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ],
+      "shutters": null
+     },
+     {
+      "lower": [
+       "brick",
+       "#935e42"
+      ],
+      "trim": "#eeece6",
+      "posts": "brick"
+     }
+    ]
+   }
+  ],
+  "osm-way-785228236": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:135410091"
+    ],
+    "numbers": "323, 325",
+    "confidence": "good",
+    "style": "square_brick",
+    "arched": true,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8c5743"
+      ],
+      "side_lower": [
+       "brick",
+       "#b0755a"
+      ],
+      "trim": "#eeece6",
+      "upper_window": "bay",
+      "posts": "square",
+      "railing": [
+       "wood",
+       "#8a7a66"
+      ]
+     },
+     {
+      "lower": [
+       "brick",
+       "#8c5743"
+      ],
+      "trim": "#eeece6",
+      "upper_window": "bay",
+      "posts": "square"
+     }
+    ],
+    "chimneys": [
+     {
+      "side": "left",
+      "behind_front": 3.4,
+      "width": 1.0,
+      "depth": 0.6,
+      "above_eave": 3.3,
+      "colour": "#a5523d"
+     }
+    ]
+   }
+  ],
+  "osm-way-785229024": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:135410089"
+    ],
+    "numbers": "329, 331",
+    "confidence": "good",
+    "style": "square_brick",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#c2ab8e"
+      ],
+      "trim": "#eeece6",
+      "door": "#6a3322",
+      "middle_posts": false,
+      "ground_window": "tall_single",
+      "upper_window": "bay",
+      "door_side": "party",
+      "grilles": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#c0b29d"
+      ],
+      "trim": "#eeece6",
+      "ground_window": "tall_triple",
+      "garage": true,
+      "grilles": true,
+      "garage_gable": true
+     }
+    ]
+   }
+  ],
+  "osm-way-785229034": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:135410089"
+    ],
+    "numbers": "335",
+    "confidence": "good; the number plate is readable",
+    "style": "refaced_stucco",
+    "ornamental_gables": true,
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#a8a08a"
+      ],
+      "trim": "#e9e7e0",
+      "door": "#dcdcd8",
+      "grilles": true,
+      "ground_window": "pair",
+      "upper_window": "two_singles",
+      "railing": [
+       "iron",
+       "#222325"
+      ],
+      "shutters": null
+     }
+    ],
+    "downspouts": [
+     0.5
+    ],
+    "gables_s": [
+     112.3,
+     115.0
+    ]
+   }
+  ],
+  "osm-way-785228232": [
+   {
+    "year": 2018,
+    "photos": [
+     "kartaview:277898333"
+    ],
+    "numbers": "371, 373",
+    "confidence": "good",
+    "style": "square_brick",
+    "arched": true,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#aa6a4a"
+      ],
+      "side_lower": [
+       "brick",
+       "#c88152"
+      ],
+      "trim": "#e9e7e0",
+      "door": "#d9d6cc",
+      "door_side": "party",
+      "grilles": true,
+      "ground_window": "pair",
+      "upper_window": "pair",
+      "posts": "brick",
+      "railing": [
+       "wood",
+       "#8a6a4c"
+      ]
+     },
+     {
+      "lower": [
+       "brick",
+       "#aa6a4a"
+      ],
+      "trim": "#e9e7e0",
+      "door": "#d9d6cc",
+      "door_side": "party",
+      "grilles": true,
+      "ground_window": "pair",
+      "upper_window": "pair",
+      "posts": "brick",
+      "railing": [
+       "wood",
+       "#dedbd2"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-785228239": [
+   {
+    "year": 2018,
+    "photos": [
+     "kartaview:277898333"
+    ],
+    "numbers": "377",
+    "confidence": "good; the number plate is readable",
+    "style": "clapboard",
+    "ornamental_gables": true,
+    "units": [
+     {
+      "lower": [
+       "siding",
+       "#e9e8e2"
+      ],
+      "trim": "#eeece6",
+      "door": "#26272b",
+      "door_side": "right",
+      "grilles": true,
+      "ground_window": "pair",
+      "upper_window": "triple",
+      "posts": "painted_brick",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ],
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-785228235": [
+   {
+    "year": 2018,
+    "photos": [
+     "kartaview:277898327"
+    ],
+    "numbers": "381",
+    "confidence": "good",
+    "style": "half_timbered",
+    "ornamental_gables": true,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#ebebeb"
+      ],
+      "upper": [
+       "stucco",
+       "#e8e5dc"
+      ],
+      "trim": "#3f2f28",
+      "door": "#4a3a30",
+      "door_side": "right",
+      "ground_window": "large",
+      "upper_window": "two_singles",
+      "posts": "painted_brick"
+     }
+    ]
+   }
+  ],
+  "osm-way-785228522": [
+   {
+    "year": 2018,
+    "photos": [
+     "kartaview:277898327"
+    ],
+    "numbers": "385",
+    "confidence": "good",
+    "style": "modern_box",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6c625a"
+      ],
+      "upper": [
+       "stucco",
+       "#7b7063"
+      ],
+      "side_lower": [
+       "stucco",
+       "#cfc3ab"
+      ],
+      "side_upper": [
+       "stucco",
+       "#cfc3ab"
+      ],
+      "trim": "#1f2123",
+      "upper_window": "wide_low",
+      "ground_window": "large",
+      "garage": false
+     }
+    ]
+   }
+  ],
+  "osm-way-1061787938": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818135"
+    ],
+    "numbers": "123",
+    "confidence": "good: the number shows",
+    "style": "dormer_over_brick",
+    "roof_colour": "#4a4240",
+    "units": [
+     {
+      "lower": [
+       "siding",
+       "#d9cfb8"
+      ],
+      "upper": [
+       "siding",
+       "#d9cfb8"
+      ],
+      "trim": "#d9cfb8",
+      "door": "#8c2a26",
+      "ground_window": "pair",
+      "upper_window": "triple",
+      "posts": "brick",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-1061787939": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818135"
+    ],
+    "numbers": "121",
+    "confidence": "good: next to 123",
+    "style": "dormer_over_brick",
+    "roof_colour": "#3a3636",
+    "units": [
+     {
+      "lower": [
+       "shingle",
+       "#4a372d"
+      ],
+      "upper": [
+       "shingle",
+       "#4a372d"
+      ],
+      "trim": "#3b2d26",
+      "ground_window": "triple",
+      "upper_window": "triple",
+      "posts": "brick",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789218": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818135"
+    ],
+    "numbers": "119",
+    "confidence": "good: the tallest roof here",
+    "only_for_testing": true,
+    "style": "refaced_stucco",
+    "roof_colour": "#2f3033",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#a19d96"
+      ],
+      "trim": "#cfcac0",
+      "ground_window": "tall_single",
+      "upper_window": "two_singles",
+      "posts": "stucco",
+      "railing": [
+       "iron",
+       "#26282a"
+      ],
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789199": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818135"
+    ],
+    "numbers": "117",
+    "confidence": "fair: partly behind branches",
+    "style": "refaced_stucco",
+    "roof_colour": "#3f4d5e",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#cdc5b7"
+      ],
+      "trim": "#e9e7e0",
+      "ground_window": "pair",
+      "upper_window": "tall_single",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789216": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818141"
+    ],
+    "numbers": "101, 103",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "roof_colour": "#4b4c4f",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#5f6167"
+      ],
+      "upper": [
+       "siding",
+       "#5f6167"
+      ],
+      "trim": "#4b4d52",
+      "door": "#c9552e",
+      "ground_window": "large",
+      "upper_window": "single_wide",
+      "posts": "square",
+      "shutters": null
+     },
+     {
+      "lower": [
+       "brick",
+       "#6d4438"
+      ],
+      "upper": [
+       "siding",
+       "#e6e5e0"
+      ],
+      "trim": "#e9e7e0",
+      "ground_window": "pair",
+      "upper_window": "triple",
+      "posts": "square",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789200": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818143"
+    ],
+    "numbers": "99",
+    "confidence": "good",
+    "only_for_testing": true,
+    "style": "square_brick",
+    "roof_colour": "#6b5648",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8d4b37"
+      ],
+      "trim": "#e4dfd3",
+      "ground_window": "pair",
+      "upper_window": "two_singles",
+      "posts": "square",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ],
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789249": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818145"
+    ],
+    "numbers": "97",
+    "confidence": "good",
+    "style": "square_brick",
+    "roof_colour": "#4d3c35",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#87452f"
+      ],
+      "trim": "#4a3a33",
+      "ground_window": "pair",
+      "upper_window": "two_singles",
+      "posts": "square",
+      "railing": [
+       "wood",
+       "#b8a68e"
+      ],
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789245": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818145"
+    ],
+    "numbers": "95",
+    "confidence": "good",
+    "style": "square_brick",
+    "roof_colour": "#654e41",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8d4f3b"
+      ],
+      "trim": "#e4dfd3",
+      "upper_window": "two_singles",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789242": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818147"
+    ],
+    "numbers": "93",
+    "confidence": "good",
+    "only_for_testing": true,
+    "style": "square_brick",
+    "roof_colour": "#4d3d37",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8b4735"
+      ],
+      "trim": "#e9e7e0",
+      "ground_window": "bay",
+      "upper_window": "bay",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789243": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818147"
+    ],
+    "numbers": "91",
+    "confidence": "good",
+    "style": "dormer_over_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7c4334"
+      ],
+      "upper": [
+       "shingle",
+       "#50392d"
+      ],
+      "trim": "#4a372c",
+      "upper_window": "triple",
+      "posts": "brick",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789240": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818149"
+    ],
+    "numbers": "89",
+    "confidence": "good",
+    "style": "refaced_stucco",
+    "roof_colour": "#6d7270",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#8f877a"
+      ],
+      "side_upper": [
+       "shingle",
+       "#5e666b"
+      ],
+      "trim": "#d8d3c8",
+      "upper_window": "two_singles",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789248": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818149"
+    ],
+    "numbers": "87",
+    "confidence": "fair: behind evergreens downstairs",
+    "only_for_testing": true,
+    "style": "square_brick",
+    "roof_colour": "#5b3f38",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7d3f36"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "two_singles",
+      "shutters": "#e9e7e0"
+     }
+    ]
+   }
+  ],
+  "osm-way-116789244": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818151"
+    ],
+    "numbers": "85",
+    "confidence": "good",
+    "style": "square_brick",
+    "roof_colour": "#4f5052",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#5e463c"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "two_singles",
+      "posts": "square",
+      "shutters": "#33353b"
+     }
+    ]
+   }
+  ],
+  "osm-way-116789238": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818151"
+    ],
+    "numbers": "81",
+    "confidence": "good",
+    "style": "square_brick",
+    "roof_colour": "#47484a",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6a5748"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "two_singles",
+      "shutters": "#e9e7e0"
+     }
+    ]
+   }
+  ],
+  "osm-way-116789239": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818151"
+    ],
+    "numbers": "77",
+    "confidence": "good",
+    "only_for_testing": true,
+    "style": "square_brick",
+    "roof_colour": "#4a4b4d",
+    "arched": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7b4335"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "two_singles",
+      "posts": "square",
+      "railing": [
+       "wood",
+       "#8b8d8f"
+      ],
+      "shutters": "#e9e7e0"
+     }
+    ]
+   }
+  ],
+  "osm-way-116789250": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818153"
+    ],
+    "numbers": "73, 75",
+    "confidence": "good",
+    "style": "refaced_stucco",
+    "roof_colour": "#30343a",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#c2b9a8"
+      ],
+      "trim": "#1f2123",
+      "upper_window": "single_wide",
+      "shutters": null
+     },
+     {
+      "lower": [
+       "stone",
+       "#c2b9a8"
+      ],
+      "trim": "#1f2123",
+      "upper_window": "single_wide",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789236": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818153"
+    ],
+    "numbers": "71",
+    "confidence": "good",
+    "style": "refaced_stucco",
+    "roof_colour": "#55595a",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#c0bbb1"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "single_wide",
+      "posts": "stucco",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789237": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818153"
+    ],
+    "numbers": "69",
+    "confidence": "good",
+    "only_for_testing": true,
+    "style": "refaced_stucco",
+    "roof_colour": "#55595a",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#c0bbb1"
+      ],
+      "trim": "#e9e7e0",
+      "upper_window": "single_wide",
+      "posts": "stucco",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789247": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818157"
+    ],
+    "numbers": "65",
+    "confidence": "good",
+    "style": "refaced_stucco",
+    "roof_colour": "#5a453b",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#8a6a43"
+      ],
+      "trim": "#3b302b",
+      "door": "#2c2c2e",
+      "ground_window": "triple",
+      "upper_window": "triple",
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-116789241": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:178818157"
+    ],
+    "numbers": "61, 63",
+    "confidence": "fair: half behind a tree",
+    "style": "refaced_stucco",
+    "roof_colour": "#5d5550",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#d3c7ac"
+      ],
+      "trim": "#e9e7e0",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ],
+      "shutters": null
+     },
+     {
+      "lower": [
+       "stucco",
+       "#d3c7ac"
+      ],
+      "trim": "#e9e7e0",
+      "railing": [
+       "wood",
+       "#e9e7e0"
+      ],
+      "shutters": null
+     }
+    ]
+   }
+  ],
+  "osm-way-104060658": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662527"
+    ],
+    "numbers": "1970-1976",
+    "confidence": "good: Ritchie Frame",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#e3e3df"
+      ]
+     }
+    ]
+   },
+   {
+    "numbers": "1970-1976",
+    "year": 2025,
+    "photos": [
+     "panoramax:d4ea100b-0529-4bd4-9c54-fbe9bdda39da"
+    ],
+    "confidence": "good; frame shop and restaurant as in 2017",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#e3e3df"
+      ],
+      "sign": "#24408f",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#9a4a35"
+      ],
+      "sign": "#1c1a1c",
+      "awning": false,
+      "door": "#26282a",
+      "upper_window": "large",
+      "trim": "#2a2a2a"
+     }
+    ]
+   }
+  ],
+  "osm-way-104060657": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662527"
+    ],
+    "numbers": "1978",
+    "confidence": "good: next to Ritchie Frame",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8e4a38"
+      ]
+     }
+    ]
+   },
+   {
+    "numbers": "1978",
+    "year": 2025,
+    "photos": [
+     "panoramax:a30ad5f4-24f3-4fda-b4c8-c3dcd8715e0a"
+    ],
+    "confidence": "good; between 1976 and 1980",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#9b5539"
+      ],
+      "sign": "#87878a",
+      "awning": false,
+      "door": "#3a3a3c",
+      "upper_window": "large",
+      "trim": "#3a3a3c"
+     }
+    ]
+   }
+  ],
+  "osm-way-60168709": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662529"
+    ],
+    "numbers": "1992",
+    "confidence": "good: Amnesty International",
+    "only_for_testing": true,
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f8674"
+      ]
+     }
+    ]
+   },
+   {
+    "numbers": "1992",
+    "year": 2025,
+    "photos": [
+     "panoramax:7b2c4e5a-8a5b-487b-8562-82433c621cdf"
+    ],
+    "confidence": "good; number on the front",
+    "only_for_testing": true,
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8c8678"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-167200942": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662531"
+    ],
+    "numbers": "1996-2008",
+    "confidence": "good: 2000 Yonge Dental",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#c9bfa9"
+      ],
+      "upper": [
+       "brick",
+       "#7a4033"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060260": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662537"
+    ],
+    "numbers": "2010",
+    "confidence": "good: the number shows",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f6540"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060263": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662537"
+    ],
+    "numbers": "2026-2040",
+    "confidence": "good: next to 2010",
+    "only_for_testing": true,
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7f4637"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060162": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662545"
+    ],
+    "numbers": "2066",
+    "confidence": "good: Jaipur Grill",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#8b8f8a"
+      ],
+      "upper": [
+       "brick",
+       "#e2dfd8"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060185": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662545"
+    ],
+    "numbers": "2076",
+    "confidence": "good: Punto Gelato",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#77797a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060187": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662547"
+    ],
+    "numbers": "2078, 2082",
+    "confidence": "good: next to Punto Gelato",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "siding",
+       "#2f62ab"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060189": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662549"
+    ],
+    "numbers": "2088",
+    "confidence": "good: the number shows",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#c6c4bd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060181": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662549"
+    ],
+    "numbers": "2090",
+    "confidence": "good: Poor Little Rich Girl",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6a4231"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060160": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662549"
+    ],
+    "numbers": "2092-2098",
+    "confidence": "good: Peppermills. The top floor is white stucco",
+    "only_for_testing": true,
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6e4230"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060345": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662563"
+    ],
+    "numbers": "2128",
+    "confidence": "good: Firestone",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#e3e1da"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060346": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662563"
+    ],
+    "numbers": "2140-2146",
+    "confidence": "good: next to Firestone",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a05a4e"
+      ]
+     },
+     {
+      "lower": [
+       "brick",
+       "#2f2d2d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060347": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662563"
+    ],
+    "numbers": "2148, 2150",
+    "confidence": "fair: seen from far off",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#dedcd6"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060351": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662563"
+    ],
+    "numbers": "2160",
+    "confidence": "good: Hansa",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8d6a4f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060517": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662531"
+    ],
+    "numbers": "1987-1991",
+    "confidence": "good: Rogers",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#55585c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060167": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662539"
+    ],
+    "numbers": "2019, 2021",
+    "confidence": "good: La Salumeria",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4f3029"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060186": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662539"
+    ],
+    "numbers": "2023, 2025",
+    "confidence": "good: Fanfare Flowers",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4f3029"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060173": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662539"
+    ],
+    "numbers": "2027, 2029",
+    "confidence": "fair: partly behind a tree",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a58f6c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060174": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662543"
+    ],
+    "numbers": "2039",
+    "confidence": "good: next to 2045",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#ad6051"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060179": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662543"
+    ],
+    "numbers": "2045",
+    "confidence": "good: The Chesterfield Shop",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#918f8a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060177": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662545"
+    ],
+    "numbers": "2049",
+    "confidence": "fair: partly behind trees",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#5f6163"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060184": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662549"
+    ],
+    "numbers": "2069-2073",
+    "confidence": "good: Potato Skins",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#58433a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060170": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662553"
+    ],
+    "numbers": "2075, 2077",
+    "confidence": "good: on the corner of Manor Road. The top floor is white stucco",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#543f38"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060156": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662557"
+    ],
+    "numbers": "2079-2085",
+    "confidence": "good: next to the corner",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#50382f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060168": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662559"
+    ],
+    "numbers": "2093, 2095",
+    "confidence": "good: start of the higher row",
+    "only_for_testing": true,
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4f3a30"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060165": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662559"
+    ],
+    "numbers": "2097, 2099",
+    "confidence": "good: same row",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4f3a30"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060161": [
+   {
+    "year": 2017,
+    "photos": [
+     "kartaview:130662559"
+    ],
+    "numbers": "2101-2105",
+    "confidence": "fair: same row, partly behind trees",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4f3a30"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-42890418": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:bd11ae26-a8bf-4379-b093-2d8447284c60"
+    ],
+    "numbers": "1443, 1451, 1479, 1481",
+    "confidence": "good; white corner tower with its glazed base, at the street corner",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#b9d2d1"
+      ],
+      "upper": [
+       "metal",
+       "#e4e3de"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-60510558": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0af6c721-dba6-43a4-9cb5-9c6a454b58a4"
+    ],
+    "numbers": "1519, 1521, 1523",
+    "confidence": "good; order along the street and width; two floors of offices in window rows between concrete columns, above six shops",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "sign": "#7fc04a",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "sign": "#d5d6d3",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "sign": "#d2512a",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "sign": "#c3222c",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a4c3d"
+      ],
+      "upper": [
+       "metal",
+       "#a6abae"
+      ],
+      "trim": "#8f9496",
+      "door": "#a3a7a8",
+      "upper_window": "wide_low",
+      "sign": "#5a2a2e",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-61011728": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f5542981-fc07-4f69-a67f-cc77ae45fddc"
+    ],
+    "numbers": "1560",
+    "confidence": "good; the side street front of the corner building; its bank sign is on a blue panel at the right end",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a0664c"
+      ],
+      "upper": [
+       "brick",
+       "#a0664c"
+      ],
+      "door": "#b3b5b3",
+      "upper_window": "large",
+      "trim": "#3a3836"
+     },
+     {
+      "lower": [
+       "brick",
+       "#a0664c"
+      ],
+      "upper": [
+       "brick",
+       "#a0664c"
+      ],
+      "door": "#b3b5b3",
+      "upper_window": "large",
+      "trim": "#3a3836"
+     },
+     {
+      "lower": [
+       "brick",
+       "#a0664c"
+      ],
+      "upper": [
+       "brick",
+       "#a0664c"
+      ],
+      "door": "#b3b5b3",
+      "upper_window": "large",
+      "trim": "#3a3836",
+      "sign": "#1546c0",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-111048727": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f5542981-fc07-4f69-a67f-cc77ae45fddc"
+    ],
+    "numbers": "1495, 1497",
+    "confidence": "good; number on the front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#8a8b89"
+      ],
+      "upper": [
+       "stone",
+       "#8d8e8b"
+      ],
+      "trim": "#25272a",
+      "upper_window": "wide_low",
+      "awning": false,
+      "sign": "#d9502a",
+      "door": "#292a2c"
+     },
+     {
+      "lower": [
+       "stone",
+       "#8a8b89"
+      ],
+      "upper": [
+       "stone",
+       "#8d8e8b"
+      ],
+      "trim": "#25272a",
+      "upper_window": "wide_low",
+      "awning": false,
+      "sign": "#565b5d",
+      "door": "#a0a2a1"
+     }
+    ]
+   }
+  ],
+  "osm-way-156749368": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a7fd2c03-633c-4ffb-bdeb-f73c22003248"
+    ],
+    "numbers": "1507",
+    "confidence": "good; one storey, order along the street and height",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#b8a698"
+      ],
+      "sign": "#c9262e",
+      "door": "#b3242b",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-237575940": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e37714bf-bac3-4875-8ac9-3e1a0395719c",
+     "panoramax:f5542981-fc07-4f69-a67f-cc77ae45fddc"
+    ],
+    "numbers": "1499",
+    "confidence": "good; order along the street; pale panels around a large dark display board instead of windows upstairs",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#c4c9cb"
+      ],
+      "upper": [
+       "metal",
+       "#c4c9cb"
+      ],
+      "door": "#8d918f",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-237575941": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:475fc3fe-99b4-423b-897e-397bb07f89fe"
+    ],
+    "numbers": "1485, 1491, 1493",
+    "confidence": "good; number 1491 on the front; shops on the ground floor",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#96897a"
+      ],
+      "upper": [
+       "brick",
+       "#857b6e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-244741377": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:7f9101be-60fa-4c54-b5bf-ba074fb1855b"
+    ],
+    "numbers": "1564, 1566, 1568",
+    "confidence": "good; number 1564 on the awning",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#dcdedf"
+      ],
+      "sign": "#5f6d7d",
+      "door": "#1f2022",
+      "upper": [
+       "brick",
+       "#6e604e"
+      ],
+      "trim": "#8f9290",
+      "upper_window": "single",
+      "awning": true
+     },
+     {
+      "lower": [
+       "wood",
+       "#26282b"
+      ],
+      "sign": "#38414b",
+      "door": "#26282b",
+      "upper": [
+       "brick",
+       "#6e604e"
+      ],
+      "trim": "#8f9290",
+      "upper_window": "single",
+      "awning": true
+     }
+    ]
+   }
+  ],
+  "osm-way-469737354": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e79d5d41-86f8-474d-beb6-38e7d11c5038"
+    ],
+    "numbers": "1525",
+    "confidence": "good; order along the street; one tall storey with two arched shop windows",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#a0988c"
+      ],
+      "door": "#2c2d2c",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-35491452": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2d251ec3-311f-469f-9a5c-0c7b421a5f0b"
+    ],
+    "numbers": "1470",
+    "confidence": "likely; only the lowest floors of the tower are visible, so no style; black metal, pale narrow pillars around the entrances",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#2c2f32"
+      ],
+      "upper": [
+       "metal",
+       "#33373a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-65592644": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:58f414f9-faa9-497c-9d8e-a445ada9c359",
+     "panoramax:cbf311f6-9b0f-4d99-8ccf-b4565a721e96"
+    ],
+    "confidence": "good; glazed base at the street corner with the tower of concrete bands above it",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#a4abac"
+      ],
+      "upper": [
+       "concrete",
+       "#878179"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-115222389": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f262c204-21f5-4bba-ba32-ebc31c4a012c",
+     "panoramax:80579eaf-0ed3-410d-a9d5-e659a8bf37e1"
+    ],
+    "numbers": "1440, 1442, 1442A, 1446, 1450, 1452, 1454, 1456",
+    "confidence": "good; numbers 1452 and 1454 on the doors; the left end is partly behind a tree",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "upper": [
+       "stucco",
+       "#c9b09d"
+      ],
+      "trim": "#2b2c2e",
+      "upper_window": "pair",
+      "sign": "#1e1d1f",
+      "awning": false
+     },
+     {
+      "upper": [
+       "stucco",
+       "#c0a68f"
+      ],
+      "trim": "#4a3d35",
+      "upper_window": "pair",
+      "lower": [
+       "wood",
+       "#29282b"
+      ],
+      "sign": "#29282b",
+      "door": "#8d8e8c",
+      "awning": false
+     },
+     {
+      "upper": [
+       "stucco",
+       "#c0a68f"
+      ],
+      "trim": "#4a3d35",
+      "upper_window": "pair",
+      "lower": [
+       "stucco",
+       "#e0e0e0"
+      ],
+      "sign": "#e2e3e6",
+      "door": "#8d8e8c",
+      "awning": false
+     },
+     {
+      "upper": [
+       "stucco",
+       "#d0b299"
+      ],
+      "trim": "#eae7e0",
+      "upper_window": "single",
+      "lower": [
+       "wood",
+       "#3b2d2a"
+      ],
+      "sign": "#3b2d2a",
+      "door": "#dcdcd8",
+      "awning": false
+     },
+     {
+      "upper": [
+       "stucco",
+       "#d0b299"
+      ],
+      "trim": "#eae7e0",
+      "upper_window": "single",
+      "lower": [
+       "stucco",
+       "#d8c598"
+      ],
+      "door": "#dccfa9"
+     },
+     {
+      "upper": [
+       "stucco",
+       "#d0b299"
+      ],
+      "trim": "#2c2e2d",
+      "upper_window": "single",
+      "lower": [
+       "stone",
+       "#7c857c"
+      ],
+      "sign": "#37393c",
+      "door": "#8b8a80",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-124672686": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:fb440e7d-ae37-4d3b-a693-4ada377fa1c3",
+     "panoramax:f262c204-21f5-4bba-ba32-ebc31c4a012c"
+    ],
+    "numbers": "1427",
+    "confidence": "good; order along the street, between numbers 1429 and 1425; ground floor boarded up, so its walls are left out",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "upper": [
+       "brick",
+       "#7d463e"
+      ],
+      "sign": "#d3d1d3",
+      "trim": "#d5d5d2",
+      "upper_window": "triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672687": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:fb440e7d-ae37-4d3b-a693-4ada377fa1c3",
+     "panoramax:f262c204-21f5-4bba-ba32-ebc31c4a012c"
+    ],
+    "numbers": "1429",
+    "confidence": "good; number 1429 on the sign; ground floor boarded up, so its walls are left out",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "upper": [
+       "brick",
+       "#c4bcae"
+      ],
+      "sign": "#2546a0",
+      "trim": "#e4e4e6",
+      "upper_window": "single_wide"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672688": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f262c204-21f5-4bba-ba32-ebc31c4a012c",
+     "panoramax:dd827c88-aede-4ac3-8064-d977fd7bc059"
+    ],
+    "numbers": "1421, 1423, 1423A, 1425",
+    "confidence": "good; number 1423 on the front; three storeys",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "upper": [
+       "stucco",
+       "#a08d79"
+      ],
+      "trim": "#46352e",
+      "upper_window": "single_wide",
+      "lower": [
+       "stucco",
+       "#b9ac9b"
+      ],
+      "sign": "#df5a35",
+      "awning": true,
+      "door": "#b9bab6"
+     },
+     {
+      "upper": [
+       "stucco",
+       "#a08d79"
+      ],
+      "trim": "#46352e",
+      "upper_window": "single_wide",
+      "lower": [
+       "stone",
+       "#252528"
+      ],
+      "sign": "#cf262c",
+      "awning": false,
+      "door": "#2a2b2d"
+     },
+     {
+      "upper": [
+       "stucco",
+       "#a08d79"
+      ],
+      "trim": "#46352e",
+      "upper_window": "single_wide",
+      "lower": [
+       "stone",
+       "#a3968d"
+      ],
+      "sign": "#3b2a78",
+      "awning": false,
+      "door": "#b0b0aa"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672690": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:fb440e7d-ae37-4d3b-a693-4ada377fa1c3"
+    ],
+    "numbers": "1431",
+    "confidence": "good; number on the board beside the door",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#9fa5a8"
+      ],
+      "upper": [
+       "metal",
+       "#9fa5a8"
+      ],
+      "sign": "#1f1a1b",
+      "awning": false,
+      "door": "#a9adae",
+      "trim": "#3a3f42",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672692": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0c82e3d2-4df3-422a-9e0d-96ffc60f318b",
+     "panoramax:a7c27892-a59b-4a44-8d8c-4aea3f3b45d5"
+    ],
+    "numbers": "1409, 1415",
+    "confidence": "likely; order along the street, between numbers 1417 and 1407; vacant, partly behind a tree; stucco under a green tiled eave",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#7c2f2b"
+      ],
+      "upper": [
+       "brick",
+       "#76685a"
+      ],
+      "sign": "#d6d4d5",
+      "awning": false,
+      "door": "#7c2f2b",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672693": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0c82e3d2-4df3-422a-9e0d-96ffc60f318b"
+    ],
+    "numbers": "1417",
+    "confidence": "good; order along the street, between numbers 1421 and 1409; black slabs without windows upstairs",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#3b3d3d"
+      ],
+      "upper": [
+       "stone",
+       "#3b3d3d"
+      ],
+      "awning": false,
+      "door": "#b5b5b0"
+     }
+    ]
+   }
+  ],
+  "osm-way-115222337": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:9961056c-d4e7-4435-8aa4-cb0e55c558bc"
+    ],
+    "numbers": "1430",
+    "confidence": "good; number on the front; balconies between concrete pillars",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b9b5ae"
+      ],
+      "upper": [
+       "concrete",
+       "#b9b5ae"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-115222408": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1df9811f-f384-4f74-9ad4-874eacad3b29",
+     "panoramax:9961056c-d4e7-4435-8aa4-cb0e55c558bc"
+    ],
+    "numbers": "1418, 1420, 1422, 1424, 1426, 1428",
+    "confidence": "likely; a two-storey brick building with stone around the shop windows, not yet replaced when the photo was taken; vacant, and upstairs only its right end is visible",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#aaa294"
+      ],
+      "upper": [
+       "brick",
+       "#73583f"
+      ],
+      "trim": "#e2e0da",
+      "door": "#1f2125",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-124560653": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:23c5237d-7425-4145-9e70-71979e77abd0"
+    ],
+    "confidence": "likely; matched by position; house used as offices, partly behind trees; two dormers in the roof",
+    "style": "refaced_stucco",
+    "roof_colour": "#7f8181",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#c3b68f"
+      ],
+      "upper": [
+       "stucco",
+       "#c3b68f"
+      ],
+      "trim": "#ddd7c6",
+      "door": "#b9bbbc",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-124672691": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a7c27892-a59b-4a44-8d8c-4aea3f3b45d5"
+    ],
+    "numbers": "1407",
+    "confidence": "good; number above the door; shops beside the entrance",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#36383a"
+      ],
+      "upper": [
+       "brick",
+       "#b9ab92"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-466265176": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:80579eaf-0ed3-410d-a9d5-e659a8bf37e1"
+    ],
+    "numbers": "1438, 1438B",
+    "confidence": "good; next to number 1430, which is on that front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#242428"
+      ],
+      "upper": [
+       "brick",
+       "#58433b"
+      ],
+      "sign": "#5a4138",
+      "awning": false,
+      "trim": "#f0f0ed",
+      "door": "#dcdcd8",
+      "upper_window": "tall_triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-810896203": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2622b5e8-7d6a-4dfc-b2a4-04c3320f9164"
+    ],
+    "numbers": "1376, 1378, 1380, 1382, 1384, 1386, 1386A, 1388, 1388A, 1390, 1392, 1394, 1396, 1396A, 1398, 1398A, 1402, 1402A, 1404, 1404A, 1406, 1408",
+    "confidence": "good; number 1392 on a door; left half pale stone with more floors set back above, right half an old three-storey brick row; its last two shops are behind trees",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "upper": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "trim": "#24272b",
+      "upper_window": "large",
+      "sign": "#17474a",
+      "door": "#2b2d2f"
+     },
+     {
+      "lower": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "upper": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "trim": "#24272b",
+      "upper_window": "large",
+      "sign": "#35414d"
+     },
+     {
+      "lower": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "upper": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "trim": "#24272b",
+      "upper_window": "large",
+      "sign": "#25282c",
+      "door": "#c9cbc9"
+     },
+     {
+      "lower": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "upper": [
+       "stone",
+       "#c2bcb4"
+      ],
+      "trim": "#24272b",
+      "upper_window": "large",
+      "sign": "#1a1c1f",
+      "door": "#2b2d2f"
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single",
+      "sign": "#8c222b",
+      "door": "#1e1e20"
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single",
+      "sign": "#2c3079"
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single",
+      "sign": "#1ba3b0"
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single",
+      "sign": "#1f1d20",
+      "door": "#b9bbb9",
+      "awning": false
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single",
+      "sign": "#e5e8e9",
+      "door": "#b9bbb9",
+      "awning": false
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single"
+     },
+     {
+      "upper": [
+       "brick",
+       "#6d5b40"
+      ],
+      "trim": "#e2e2df",
+      "upper_window": "single"
+     }
+    ]
+   }
+  ],
+  "osm-way-810897097": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:56a16140-d2b0-47e7-9406-079dfdf7ce77",
+     "panoramax:e8594ea8-449c-4a8b-a9a5-4ed4477457a8"
+    ],
+    "numbers": "1395, 1397",
+    "confidence": "good; at the street corner, next to number 1393, which is on that front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#b5402c"
+      ],
+      "upper": [
+       "stone",
+       "#80858a"
+      ],
+      "sign": "#4a5661",
+      "awning": false,
+      "door": "#3a3b3d",
+      "trim": "#c9cbca",
+      "upper_window": "large"
+     },
+     {
+      "lower": [
+       "brick",
+       "#7a5a49"
+      ],
+      "upper": [
+       "brick",
+       "#7a5a49"
+      ],
+      "sign": "#d4d5d9",
+      "awning": false,
+      "door": "#28282a",
+      "trim": "#2f3032",
+      "upper_window": "single"
+     }
+    ]
+   }
+  ],
+  "osm-way-921711465": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e8594ea8-449c-4a8b-a9a5-4ed4477457a8"
+    ],
+    "numbers": "1391, 1393",
+    "confidence": "good; number 1393 on the front; whether the last shop on the right belongs to it is only likely",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#cdd0d2"
+      ],
+      "upper": [
+       "brick",
+       "#74523f"
+      ],
+      "door": "#25262a",
+      "trim": "#2f3032",
+      "upper_window": "single"
+     },
+     {
+      "upper": [
+       "brick",
+       "#74523f"
+      ],
+      "sign": "#cfd1d3",
+      "awning": true,
+      "trim": "#33363a",
+      "upper_window": "large"
+     },
+     {
+      "upper": [
+       "brick",
+       "#74523f"
+      ],
+      "awning": true,
+      "trim": "#33363a",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-42966955": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:c7bc8dc3-034e-4035-8f46-1842ec4f4422"
+    ],
+    "numbers": "1341, 1343, 1345, 1349, 1351, 1355",
+    "confidence": "good; street name on the front, at the corner; brick bands with recessed balconies",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b5aaa3"
+      ],
+      "upper": [
+       "brick",
+       "#a9806d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-44660667": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:9dcc9e34-4f85-4370-8f28-74b3a34743fb"
+    ],
+    "numbers": "1300, 1348, 1360",
+    "confidence": "likely; matched by position at the corner; separate windows and small balconies in smooth beige walls, not brick",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#ab9e93"
+      ],
+      "upper": [
+       "concrete",
+       "#b7aa9e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-60012648": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c22c89ca-c10c-44cc-8c72-7888a6cb1ddd"
+    ],
+    "numbers": "1299, 1303, 1311",
+    "confidence": "good; number 1303 on the front",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b3aca2"
+      ],
+      "upper": [
+       "brick",
+       "#80594d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-67923132": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5e8643e4-2364-4424-ae63-8f86141cad25"
+    ],
+    "numbers": "1315, 1325, 1331",
+    "confidence": "good; street sign at the corner, and order along the street; white frames above an orange-brown base",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#a5694a"
+      ],
+      "upper": [
+       "stone",
+       "#ebe9e4"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-67923135": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:10d603ab-1f93-431f-b3b7-5e30086ba234"
+    ],
+    "confidence": "good; the fire station; stepped gable and stone trim",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#79594f"
+      ],
+      "upper": [
+       "brick",
+       "#79594f"
+      ],
+      "trim": "#dad5c8",
+      "door": "#9c2a24"
+     }
+    ]
+   }
+  ],
+  "osm-way-67923146": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:b6257454-0181-4c60-87a9-cc438aa2788a"
+    ],
+    "numbers": "1366",
+    "confidence": "good; number on the front; shops on the ground floor",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#c0b7a9"
+      ],
+      "upper": [
+       "stone",
+       "#bcb6ab"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-124935042": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c",
+     "panoramax:10d603ab-1f93-431f-b3b7-5e30086ba234"
+    ],
+    "confidence": "likely; order along the street, between the fire station and the red brick apartments; dark mansard roof",
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#b09a84"
+      ],
+      "upper": [
+       "brick",
+       "#b09a84"
+      ],
+      "trim": "#4a4a4a",
+      "door": "#2b2b2c",
+      "upper_window": "single"
+     }
+    ]
+   }
+  ],
+  "osm-way-321568069": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:f7528157-55ce-43fb-8542-87774964e6e7",
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c"
+    ],
+    "confidence": "likely; matched by order along the street, the right one of two alike; white arches",
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7d4d3f"
+      ],
+      "upper": [
+       "brick",
+       "#7d4d3f"
+      ],
+      "trim": "#e4e2de",
+      "door": "#6a4026",
+      "upper_window": "pair"
+     }
+    ]
+   }
+  ],
+  "osm-way-321568076": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:10d603ab-1f93-431f-b3b7-5e30086ba234",
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c"
+    ],
+    "confidence": "good; number 7 on the front; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "tall_triple",
+      "upper_window": "tall_triple",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ],
+      "door": "#1e1f21"
+     }
+    ]
+   }
+  ],
+  "osm-way-321568077": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:f7528157-55ce-43fb-8542-87774964e6e7",
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c"
+    ],
+    "confidence": "likely; number 15 on the front, matched by order in the row and the side of the entrance; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "bay",
+      "upper_window": "tall_single",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-321568079": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:a8c9f269-f6cd-4ea1-83c2-3e87b3a84eda"
+    ],
+    "confidence": "likely; next to number 9, matched by order in the row and the side of the entrance; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "bay",
+      "upper_window": "tall_single",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1431627735": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:a8c9f269-f6cd-4ea1-83c2-3e87b3a84eda",
+     "panoramax:10d603ab-1f93-431f-b3b7-5e30086ba234"
+    ],
+    "confidence": "good; number 5 on the front; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "tall_triple",
+      "upper_window": "tall_triple",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ],
+      "door": "#1e1f21"
+     }
+    ]
+   }
+  ],
+  "osm-way-1431627736": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c",
+     "panoramax:a8c9f269-f6cd-4ea1-83c2-3e87b3a84eda"
+    ],
+    "confidence": "good; number 9 on the front; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "tall_triple",
+      "upper_window": "tall_triple",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ],
+      "door": "#231f1e"
+     }
+    ]
+   }
+  ],
+  "osm-way-1431627737": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:47ea6fe2-008c-4e0a-a8fd-ad3d482f220c"
+    ],
+    "confidence": "likely; left of number 15, matched by order in the row and the side of the entrance; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "tall_triple",
+      "upper_window": "tall_triple",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1431627738": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:a483cfe3-e981-443c-a9f3-0308d8a4c5eb",
+     "panoramax:f7528157-55ce-43fb-8542-87774964e6e7"
+    ],
+    "confidence": "likely; number 17 on the front, matched by order in the row and the side of the entrance; three-storey buff brick row house with a slate mansard and a garage below, a kind for which no house style quite fits",
+    "style": "square_brick",
+    "roof_colour": "#666d75",
+    "ornamental_gables": false,
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a99b85"
+      ],
+      "trim": "#ddd7ca",
+      "ground_window": "bay",
+      "upper_window": "tall_single",
+      "shutters": null,
+      "grilles": true,
+      "railing": [
+       "iron",
+       "#1f2022"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35042803": [
+   {
+    "year": 2025,
+    "numbers": "1233",
+    "photos": [
+     "panoramax:75fdc4ff-0466-41a5-ab1e-2eb9dd7e7db2"
+    ],
+    "confidence": "good; three storeys around an entrance court, small round windows between the others",
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#84574c"
+      ],
+      "trim": "#cfd0c6",
+      "upper_window": "single"
+     }
+    ]
+   }
+  ],
+  "osm-way-35042804": [
+   {
+    "year": 2025,
+    "numbers": "1300",
+    "photos": [
+     "panoramax:b77daa0d-cf15-4e7d-bd6b-41befacf2bcc"
+    ],
+    "confidence": "good; deep concrete frames around separate windows, dark glass behind columns on the ground floor",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#aaa69d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-60012641": [
+   {
+    "year": 2025,
+    "numbers": "1255, 1255A, 1257",
+    "photos": [
+     "panoramax:4325a7d8-f4e5-47dc-964d-12cd9c71c179",
+     "panoramax:23e4b060-52d5-40c8-9131-3038689109c4"
+    ],
+    "confidence": "good; matched by order along the street and height; long rows of windows, black polished stone around the ground floor",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#1e2021"
+      ],
+      "upper": [
+       "brick",
+       "#9a8f73"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-67923140": [
+   {
+    "year": 2025,
+    "numbers": "1310, 1320",
+    "photos": [
+     "panoramax:17720a8a-2798-436a-b123-3371fd686c5d"
+    ],
+    "confidence": "good; the brick building stands behind a one-storey addition of frosted white glass over a pale stone base, which the fields cannot say",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#714a3a"
+      ],
+      "trim": "#8d7f6e"
+     }
+    ]
+   }
+  ],
+  "osm-way-67923902": [
+   {
+    "year": 2025,
+    "numbers": "1219, 1221, 1223, 1225, 1227, 1231",
+    "photos": [
+     "panoramax:8203c9d3-c1e2-4d5b-abdd-815f790776ec"
+    ],
+    "confidence": "good; number 1231 on the front; shops with black awnings on the ground floor",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#c2beb8"
+      ],
+      "upper": [
+       "concrete",
+       "#b0a498"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-124941687": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:b8652587-bb85-4d1f-949b-fe0b6f862889"
+    ],
+    "confidence": "likely; the only house at this place, no number read; two front doors side by side, upstairs a triple window on the left and a pair on the right",
+    "style": "square_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7a4f43"
+      ],
+      "trim": "#cbbfab",
+      "door": "#22262b",
+      "ground_window": "single_wide",
+      "upper_window": "pair",
+      "shutters": null,
+      "railing": [
+       "iron",
+       "#dcdee1"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-239505795": [
+   {
+    "year": 2025,
+    "numbers": "1282, 1284",
+    "photos": [
+     "panoramax:046a64da-67f6-4a19-9d22-f00b048cbae2"
+    ],
+    "confidence": "likely; corner building, matched by order along the street; the left end of the front is hidden",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4c4f53"
+      ],
+      "sign": "#0f529c",
+      "awning": true,
+      "door": "#3b3d41"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497391": [
+   {
+    "year": 2025,
+    "numbers": "1276",
+    "photos": [
+     "panoramax:75f8ff11-c2ed-4c21-bbba-159130c550c7",
+     "panoramax:0a5998de-ccdd-49c3-bf1a-fa134168410c"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the name is a neon sign without a board",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#6f6a62"
+      ],
+      "upper": [
+       "brick",
+       "#e4e4e1"
+      ],
+      "awning": false,
+      "door": "#1c1c1c",
+      "trim": "#1f2123",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497392": [
+   {
+    "year": 2026,
+    "numbers": "1266, 1268",
+    "photos": [
+     "panoramax:0f2a6478-b2e9-4bc6-bf71-da2bac28b862",
+     "panoramax:a7a5b75d-6875-441b-bd18-316d4a868493"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1f2c38"
+      ],
+      "upper": [
+       "brick",
+       "#6b6050"
+      ],
+      "sign": "#1d2b38",
+      "door": "#c4b083",
+      "trim": "#4a322b",
+      "upper_window": "single_wide"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497393": [
+   {
+    "year": 2026,
+    "numbers": "1270, 1272",
+    "photos": [
+     "panoramax:a7a5b75d-6875-441b-bd18-316d4a868493",
+     "panoramax:75f8ff11-c2ed-4c21-bbba-159130c550c7"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#9c8874"
+      ],
+      "upper": [
+       "stucco",
+       "#988980"
+      ],
+      "sign": "#134f94",
+      "awning": false,
+      "door": "#1f1d1d",
+      "trim": "#d8d4cd",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497394": [
+   {
+    "year": 2025,
+    "numbers": "1262",
+    "photos": [
+     "panoramax:49ba45c8-27f0-4074-8706-3970f5a42794",
+     "panoramax:0f2a6478-b2e9-4bc6-bf71-da2bac28b862"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#3a3632"
+      ],
+      "upper": [
+       "brick",
+       "#8a5d45"
+      ],
+      "sign": "#14504f",
+      "awning": true,
+      "door": "#2a2623",
+      "trim": "#4b3833",
+      "upper_window": "triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497422": [
+   {
+    "year": 2025,
+    "numbers": "1260",
+    "photos": [
+     "panoramax:64a6b9a9-c0b2-4146-8832-4ec7ebd2487a",
+     "panoramax:49ba45c8-27f0-4074-8706-3970f5a42794"
+    ],
+    "confidence": "good; number 1260 on the front; glass bay over both floors; a second, smaller awning on the left is purple",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#40454c"
+      ],
+      "sign": "#1d2630",
+      "awning": true,
+      "door": "#d3d0c7",
+      "trim": "#bfcac5",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497589": [
+   {
+    "year": 2025,
+    "numbers": "1278",
+    "photos": [
+     "panoramax:0a5998de-ccdd-49c3-bf1a-fa134168410c"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the upstairs window has an arched top",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#cdccc7"
+      ],
+      "sign": "#1b7349",
+      "awning": false,
+      "door": "#1f1f1f",
+      "trim": "#66737a",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-1436050390": [
+   {
+    "year": 2025,
+    "numbers": "1251, 1253",
+    "photos": [
+     "panoramax:23e4b060-52d5-40c8-9131-3038689109c4"
+    ],
+    "confidence": "good; matched by order along the street and height; one long row of windows upstairs, the awning is a sloping glass canopy",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#7f8180"
+      ],
+      "sign": "#17181a",
+      "awning": true,
+      "door": "#26282a",
+      "trim": "#232526",
+      "upper_window": "wide_low"
+     }
+    ]
+   }
+  ],
+  "osm-way-1436076012": [
+   {
+    "year": 2026,
+    "numbers": "1280",
+    "photos": [
+     "panoramax:b086b741-dafb-4b44-908f-c520e608ed70"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the bay itself is dark brown",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#cdc8c5"
+      ],
+      "upper": [
+       "stucco",
+       "#999490"
+      ],
+      "sign": "#d3d3ce",
+      "awning": false,
+      "door": "#c4c1bb",
+      "trim": "#e2e2de",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-56106379": [
+   {
+    "year": 2025,
+    "numbers": "1155",
+    "photos": [
+     "panoramax:b10798a5-22b6-48f4-9b7e-a5ab60132b4a"
+    ],
+    "confidence": "good; tan brick with rounded corners and separate wide windows",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a08f7c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-67923901": [
+   {
+    "year": 2025,
+    "numbers": "1177, 1199",
+    "photos": [
+     "panoramax:311f5a5a-d9cf-45de-a5c2-7b0e08c564ba"
+    ],
+    "confidence": "good; tan brick with rounded corners, terraces stepping back, shops with cream awnings on the ground floor",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a08f7c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-804497395": [
+   {
+    "year": 2025,
+    "numbers": "1232, 1234",
+    "photos": [
+     "panoramax:e004e26a-8788-4805-81bb-0b02241838a5",
+     "panoramax:b9f2ed2a-1fda-47c3-a293-3827401dcbf9"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1b1d1f"
+      ],
+      "upper": [
+       "brick",
+       "#262a2d"
+      ],
+      "sign": "#191b1d",
+      "awning": false,
+      "door": "#1b1d1f",
+      "upper_window": "single"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497396": [
+   {
+    "year": 2025,
+    "numbers": "1222",
+    "photos": [
+     "panoramax:58509412-b323-415a-8162-25299a3b5afb",
+     "panoramax:b10798a5-22b6-48f4-9b7e-a5ab60132b4a"
+    ],
+    "confidence": "likely; corner building, matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1b1c1e"
+      ],
+      "upper": [
+       "brick",
+       "#46494d"
+      ],
+      "sign": "#17181a",
+      "awning": false,
+      "door": "#17181a",
+      "trim": "#1b1c1e",
+      "upper_window": "triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497397": [
+   {
+    "year": 2025,
+    "numbers": "1224A",
+    "photos": [
+     "panoramax:6cb627b3-a5b3-479d-8d32-5923b2c77656"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1f2224"
+      ],
+      "upper": [
+       "brick",
+       "#262b30"
+      ],
+      "sign": "#cbc3b4",
+      "awning": false,
+      "door": "#cbc6ba",
+      "trim": "#212528",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497398": [
+   {
+    "year": 2025,
+    "numbers": "1226",
+    "photos": [
+     "panoramax:74a11d67-fe31-4bbc-b5e4-0618f8facfb4",
+     "panoramax:6cb627b3-a5b3-479d-8d32-5923b2c77656"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#212528"
+      ],
+      "upper": [
+       "brick",
+       "#262b30"
+      ],
+      "sign": "#23272a",
+      "awning": false,
+      "door": "#212528",
+      "trim": "#dfe1e1",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497399": [
+   {
+    "year": 2025,
+    "numbers": "1230, 1230A",
+    "photos": [
+     "panoramax:e004e26a-8788-4805-81bb-0b02241838a5",
+     "panoramax:349f2861-3c49-4dda-a747-8f54484eba9a"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the left shop has only hanging signs",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#353940"
+      ],
+      "awning": false,
+      "door": "#292c30",
+      "trim": "#1e2023",
+      "upper_window": "large"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#353940"
+      ],
+      "awning": false,
+      "door": "#292c30",
+      "trim": "#1e2023",
+      "upper_window": "large",
+      "sign": "#1e2022"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497401": [
+   {
+    "year": 2025,
+    "numbers": "1222, 1224",
+    "photos": [
+     "panoramax:58509412-b323-415a-8162-25299a3b5afb",
+     "panoramax:b10798a5-22b6-48f4-9b7e-a5ab60132b4a"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the awning is striped black and white",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1b1c1e"
+      ],
+      "upper": [
+       "brick",
+       "#46494d"
+      ],
+      "sign": "#1e1f21",
+      "awning": true,
+      "door": "#17181a",
+      "trim": "#1b1c1e",
+      "upper_window": "tall_pair"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497402": [
+   {
+    "year": 2025,
+    "numbers": "1234, 1234A",
+    "photos": [
+     "panoramax:b9f2ed2a-1fda-47c3-a293-3827401dcbf9"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; a single storey, all black",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1c1c1e"
+      ],
+      "sign": "#19191b",
+      "awning": false,
+      "door": "#1c1c1e"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497591": [
+   {
+    "year": 2025,
+    "numbers": "1240, 1242, 1244, 1244A, 1244B, 1246, 1248, 1250A, 1250B, 1252",
+    "photos": [
+     "panoramax:cf282007-9336-4191-bd2f-8f7e4f0ac7b6"
+    ],
+    "confidence": "good; number 1246 on the entrance; brick piers with wide groups of windows between them, shops with blue-grey awnings on the ground floor",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#85523f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-804497593": [
+   {
+    "year": 2025,
+    "numbers": "1256, 1258",
+    "photos": [
+     "panoramax:64a6b9a9-c0b2-4146-8832-4ec7ebd2487a"
+    ],
+    "confidence": "good; number 1256 on the front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6a4b3e"
+      ],
+      "upper": [
+       "stucco",
+       "#484d55"
+      ],
+      "sign": "#17181a",
+      "awning": true,
+      "door": "#1b1c1d",
+      "trim": "#222325",
+      "upper_window": "large"
+     },
+     {
+      "lower": [
+       "brick",
+       "#6a4b3e"
+      ],
+      "upper": [
+       "stucco",
+       "#484d55"
+      ],
+      "sign": "#17181a",
+      "awning": true,
+      "door": "#1b1c1d",
+      "trim": "#222325",
+      "upper_window": "single_wide"
+     }
+    ]
+   }
+  ],
+  "osm-way-804497765": [
+   {
+    "year": 2025,
+    "numbers": "1236, 1238",
+    "photos": [
+     "panoramax:b9f2ed2a-1fda-47c3-a293-3827401dcbf9"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; the right shop is cut off by the edge of the picture",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#6a6c68"
+      ],
+      "upper": [
+       "brick",
+       "#8d897b"
+      ],
+      "sign": "#7d8086",
+      "awning": false,
+      "door": "#5f615e",
+      "trim": "#a9a392",
+      "upper_window": "bay"
+     },
+     {
+      "lower": [
+       "wood",
+       "#435a3e"
+      ],
+      "upper": [
+       "brick",
+       "#24282a"
+      ],
+      "sign": "#435e3d",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-810891787": [
+   {
+    "year": 2025,
+    "numbers": "1228",
+    "photos": [
+     "panoramax:74a11d67-fe31-4bbc-b5e4-0618f8facfb4",
+     "panoramax:349f2861-3c49-4dda-a747-8f54484eba9a"
+    ],
+    "confidence": "likely; matched by order along the street, and by the heights and widths of its neighbours; three storeys",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#674f42"
+      ],
+      "trim": "#d9d7cf",
+      "upper_window": "pair",
+      "sign": "#1f4543",
+      "awning": false,
+      "door": "#1f4543"
+     },
+     {
+      "lower": [
+       "brick",
+       "#674f42"
+      ],
+      "trim": "#d9d7cf",
+      "upper_window": "pair",
+      "sign": "#d48a33",
+      "door": "#979997"
+     }
+    ]
+   }
+  ],
+  "osm-way-55029513": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e9d5744f-c26c-44cb-ba38-d5a1bb4bffe6"
+    ],
+    "numbers": "555",
+    "confidence": "good; corner tower at Yonge Street with its many floors, on the corner where the order puts it; only the lower floors are in the picture",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8f8474"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-55880159": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:9094eb89-4380-47d0-a7ae-12c6dac17390",
+     "panoramax:30e3bf71-4ca3-4eb3-94f8-ff0855801cf4",
+     "panoramax:02fbfdb7-cec2-46f0-b6b9-76ff378c9ce7"
+    ],
+    "confidence": "medium; the only tall building behind the low black one, with the number 25 on the canopy leading to it; its lower floors are hidden",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a5806b"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-989753693": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:30e3bf71-4ca3-4eb3-94f8-ff0855801cf4",
+     "panoramax:02fbfdb7-cec2-46f0-b6b9-76ff378c9ce7"
+    ],
+    "confidence": "good; low and narrow, in front of the tall brick building and beside the drive; the ground floor is mostly behind a wooden patio screen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#26272b"
+      ],
+      "trim": "#26272b",
+      "upper_window": "large",
+      "sign": "#1c1c1f",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-105497055": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:9094eb89-4380-47d0-a7ae-12c6dac17390",
+     "panoramax:30e3bf71-4ca3-4eb3-94f8-ff0855801cf4"
+    ],
+    "confidence": "medium; left of the low black building, and the two parts fit the width and heights: a grey house and a higher yellow brick one with two gables",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#9c9b94"
+      ],
+      "trim": "#2b2826",
+      "upper_window": "tall_single"
+     },
+     {
+      "lower": [
+       "brick",
+       "#bfa477"
+      ],
+      "trim": "#2b2826",
+      "upper_window": "tall_single",
+      "door": "#2a2725",
+      "sign": "#25339c",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-103953721": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:40754c2d-0725-428d-ac9e-72fe1332fece",
+     "panoramax:c01afcba-c0bd-4c7c-9670-26afbebdfd22"
+    ],
+    "numbers": "565",
+    "confidence": "good; order, width and height: the right half of the black brick row, beside the tall building",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1d1d1f"
+      ],
+      "upper": [
+       "brick",
+       "#30302e"
+      ],
+      "trim": "#d8d6cf",
+      "door": "#232325",
+      "upper_window": "tall_single",
+      "sign": "#161618",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stucco",
+       "#bb975c"
+      ],
+      "upper": [
+       "brick",
+       "#30302e"
+      ],
+      "trim": "#d8d6cf",
+      "door": "#d9d6cf",
+      "upper_window": "tall_single",
+      "sign": "#4f3428",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-103953731": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c01afcba-c0bd-4c7c-9670-26afbebdfd22",
+     "panoramax:26d2f166-0593-4405-9cfd-3a437d2644e7"
+    ],
+    "numbers": "569, 571",
+    "confidence": "good; order, width and height: the left half of the black brick row, beside the low building",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#3a3d3c"
+      ],
+      "upper": [
+       "brick",
+       "#30302e"
+      ],
+      "trim": "#b7a78c",
+      "door": "#8f8d88",
+      "upper_window": "tall_single",
+      "sign": "#545557",
+      "awning": false
+     },
+     {
+      "lower": [
+       "wood",
+       "#232324"
+      ],
+      "upper": [
+       "brick",
+       "#30302e"
+      ],
+      "trim": "#3a332d",
+      "door": "#232324",
+      "upper_window": "tall_triple",
+      "sign": "#19191b",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-103953722": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:29dd70ac-9daf-4fa1-b5cf-9c1e132cc126",
+     "panoramax:c939356a-f2e0-40a5-ab65-a4b9cc86baa5"
+    ],
+    "numbers": "573, 575",
+    "confidence": "good; order, width and height: the low building of two shops between the black row and number 577",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#666d72"
+      ],
+      "upper": [
+       "brick",
+       "#a09b91"
+      ],
+      "trim": "#3b312c",
+      "door": "#6d7274",
+      "upper_window": "single_wide",
+      "sign": "#646b70",
+      "awning": false
+     },
+     {
+      "lower": [
+       "metal",
+       "#a9b765"
+      ],
+      "upper": [
+       "brick",
+       "#a09b91"
+      ],
+      "trim": "#3b312c",
+      "door": "#a9b765",
+      "upper_window": "single_wide",
+      "sign": "#c4222a",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-103953726": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a8c425cd-4340-4102-92fc-6e13e3d30459",
+     "panoramax:81227d3f-be42-4206-8813-c79ae95f58d3"
+    ],
+    "numbers": "577",
+    "confidence": "good; number 577 on the front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#66463a"
+      ],
+      "trim": "#33363a",
+      "door": "#8c8e90",
+      "upper_window": "bay"
+     },
+     {
+      "lower": [
+       "brick",
+       "#66463a"
+      ],
+      "trim": "#33363a",
+      "door": "#8c8e90",
+      "upper_window": "large",
+      "sign": "#2a2a2c",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#66463a"
+      ],
+      "trim": "#33363a",
+      "door": "#2a2b2d",
+      "upper_window": "bay",
+      "sign": "#151516",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-103953728": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:470260c1-7d55-4201-b727-ea72bae17afd",
+     "panoramax:205cf5e9-f0ae-4815-b106-d85a9687158d"
+    ],
+    "numbers": "579, 585",
+    "confidence": "good; order, width and height: the low corner building left of number 577; its left corner is rounded",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#232224"
+      ],
+      "upper": [
+       "brick",
+       "#787b80"
+      ],
+      "trim": "#a9a59a",
+      "door": "#97928a",
+      "upper_window": "wide_low",
+      "sign": "#d3d3d1",
+      "awning": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#232224"
+      ],
+      "upper": [
+       "brick",
+       "#787b80"
+      ],
+      "trim": "#a9a59a",
+      "door": "#2a292b",
+      "upper_window": "wide_low",
+      "sign": "#25273f",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-204338143": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:ac90b278-c17c-4a9f-aaa9-d68277030d9e"
+    ],
+    "numbers": "614, 616, 618",
+    "confidence": "good; the front on St Joseph Street, across it from number 622, with the street's sign; seen at an angle, its right end is hidden",
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a66c52"
+      ],
+      "trim": "#24443a",
+      "upper_window": "tall_single"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954347": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:ac90b278-c17c-4a9f-aaa9-d68277030d9e",
+     "panoramax:27b5d30d-fbdb-498a-b8e2-e7df3b27aa3b"
+    ],
+    "numbers": "591, 593, 595, 597, 599",
+    "confidence": "good; fills the whole block, right width, across the side street from the low corner building in the list; the tower is only seen from below",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#bdb09c"
+      ],
+      "upper": [
+       "concrete",
+       "#c6c8c8"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-147496461": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8a00a378-89fc-471c-a8e4-d9c00c7f961f",
+     "panoramax:9e0e50d9-b191-4182-b579-c444103b1c9c"
+    ],
+    "numbers": "615, 617",
+    "confidence": "good; number 615 on the front",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#b5a586"
+      ],
+      "upper": [
+       "brick",
+       "#a98359"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-122082976": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5d44437d-9c5c-4348-9339-e1fa3680a2a5",
+     "panoramax:6fe6b927-e12a-4070-b55f-b93278f5158a"
+    ],
+    "numbers": "639",
+    "confidence": "good; order, width and height: the corner building right of the four-storey one",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#4b4c51"
+      ],
+      "upper": [
+       "stucco",
+       "#a88a62"
+      ],
+      "upper_window": "tall_single",
+      "door": "#232326",
+      "sign": "#211e1f",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-122082974": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8f154e4f-c780-41e9-b3cd-e5dee36aee8c",
+     "panoramax:57230e38-f91b-4b72-af82-0cf51665b978"
+    ],
+    "numbers": "641, 643",
+    "confidence": "good; order, width and height: four storeys, beside the corner building",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#4c4e50"
+      ],
+      "upper": [
+       "brick",
+       "#ac8e64"
+      ],
+      "trim": "#34332f",
+      "door": "#2a2a2b",
+      "upper_window": "large",
+      "sign": "#4c4e50",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-122082970": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:41440e73-d81d-4c7a-877b-b84bcaf76f32",
+     "panoramax:567a990e-296b-4a68-baa0-7de39f8dc972"
+    ],
+    "numbers": "645, 647",
+    "confidence": "good; number 647 on the left shop, and next to the four-storey building",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#39393b"
+      ],
+      "upper": [
+       "brick",
+       "#8d724b"
+      ],
+      "trim": "#3a322b",
+      "door": "#3a3a3c",
+      "upper_window": "single",
+      "sign": "#dedcd5",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stucco",
+       "#4a4745"
+      ],
+      "upper": [
+       "brick",
+       "#c39c62"
+      ],
+      "trim": "#4a4038",
+      "door": "#3a3634",
+      "upper_window": "tall_single",
+      "sign": "#c3221f",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-122082975": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:567a990e-296b-4a68-baa0-7de39f8dc972",
+     "panoramax:7dc3840e-c810-4301-b1e0-fce029f8ec1f",
+     "panoramax:d87abe0e-bad8-42cc-bd3f-9d448be66236"
+    ],
+    "numbers": "649",
+    "confidence": "good; number 649 on the front in another picture of the same place; shares its brick front with number 647",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#4c4034"
+      ],
+      "upper": [
+       "brick",
+       "#8d724b"
+      ],
+      "trim": "#3a322b",
+      "door": "#33291f",
+      "upper_window": "single",
+      "sign": "#c9dde2",
+      "awning": false
+     },
+     {
+      "lower": [
+       "wood",
+       "#5f6164"
+      ],
+      "upper": [
+       "brick",
+       "#8d724b"
+      ],
+      "trim": "#3a322b",
+      "door": "#33302e",
+      "upper_window": "single",
+      "sign": "#d5d3cc",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "massing-5039245786": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d87abe0e-bad8-42cc-bd3f-9d448be66236",
+     "panoramax:7dc3840e-c810-4301-b1e0-fce029f8ec1f"
+    ],
+    "confidence": "medium; fills the gap between number 649 and the next row; only the low front part at the street is seen, the higher part behind is hidden by a billboard",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#a19a8d"
+      ],
+      "door": "#a5a6a5",
+      "sign": "#1f3278",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-122083093": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:ef01730a-718c-4572-98c2-843e89eee71b",
+     "panoramax:20345e4c-1844-4768-a33b-7dbd79dbb188"
+    ],
+    "numbers": "645, 655, 657, 657A, 659",
+    "confidence": "good; number 657 on the middle door, and three fronts that fit the width",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#b4b2ad"
+      ],
+      "upper": [
+       "brick",
+       "#5f3a30"
+      ],
+      "trim": "#38302c",
+      "door": "#2458a0",
+      "upper_window": "tall_single",
+      "sign": "#1f4c86",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stone",
+       "#aaa598"
+      ],
+      "upper": [
+       "brick",
+       "#5f3a30"
+      ],
+      "trim": "#4a2a2b",
+      "door": "#aeb0ac",
+      "upper_window": "tall_single",
+      "sign": "#1b1c1c",
+      "awning": false
+     },
+     {
+      "lower": [
+       "wood",
+       "#d5572a"
+      ],
+      "upper": [
+       "brick",
+       "#aba7a2"
+      ],
+      "trim": "#5a605c",
+      "door": "#c23a22",
+      "upper_window": "tall_single",
+      "sign": "#ecbc1c",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-122083090": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f12a3fd2-431d-4722-b1ed-c3bfe9cac1c2",
+     "panoramax:b96ac8ff-c018-43a8-aa36-97b02d7a1baf"
+    ],
+    "numbers": "661, 663",
+    "confidence": "good; number 661 above the door; the shops at the street are one storey high and the office floors stand further back",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#58595a"
+      ],
+      "upper": [
+       "stucco",
+       "#58585a"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-122083092": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:65aabb3a-b01e-4bb1-8851-4453892fd55d",
+     "panoramax:b17de639-c553-4754-be67-2ca5bb05216c"
+    ],
+    "numbers": "665",
+    "confidence": "good; order, width and height: between number 667 and the red shop of number 663",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#8e8a7e"
+      ],
+      "upper": [
+       "brick",
+       "#6f4a36"
+      ],
+      "trim": "#3a3e3e",
+      "door": "#2d302f",
+      "upper_window": "large",
+      "sign": "#1f7a42",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-122083091": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:10181d3d-b5b5-4515-86af-c881a616bb67",
+     "panoramax:15183b59-0738-43ab-a096-137dd33eaa18"
+    ],
+    "numbers": "667, 667A",
+    "confidence": "good; number 667 on the side entrance",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#a39c8f"
+      ],
+      "upper": [
+       "brick",
+       "#6f4a36"
+      ],
+      "trim": "#2f2d2e",
+      "door": "#b7b8b5",
+      "upper_window": "triple",
+      "sign": "#8f867b",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-122083094": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:13cb0194-2e1a-4827-b012-74d77dec7139",
+     "panoramax:8ec4e949-8ba8-4713-b45a-8ff23313a7c5"
+    ],
+    "numbers": "673",
+    "confidence": "good; order and width: the corner building at Charles Street, with the street's sign",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#99938a"
+      ],
+      "trim": "#b0afab",
+      "door": "#b5b6b1",
+      "upper_window": "large",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-60782173": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:36615984-6f7d-4071-8969-d2db80002725",
+     "panoramax:67af3c40-a019-4143-bfe4-2aba86fe2a8f"
+    ],
+    "numbers": "675, 681",
+    "confidence": "good; number 675 on the front, at the corner of Charles Street",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#8c877c"
+      ],
+      "upper": [
+       "stone",
+       "#ab9168"
+      ],
+      "trim": "#3a3735",
+      "door": "#3a3836",
+      "upper_window": "tall_single",
+      "sign": "#a5a6a7",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stone",
+       "#8c877c"
+      ],
+      "upper": [
+       "stone",
+       "#ab9168"
+      ],
+      "trim": "#3a3735",
+      "door": "#a6a8aa",
+      "upper_window": "tall_single",
+      "sign": "#a5a6a7",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-758562476": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:0b5d20ed-90c3-4f15-abd0-4ff30dbc6dcb",
+     "panoramax:68ddd553-8584-4b66-a49f-bca654bbc9d8"
+    ],
+    "confidence": "good; order, width and height: lower than the glass and red building on its left; its windows are covered with posters",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#aeb0b2"
+      ],
+      "upper_window": "large",
+      "door": "#c3c5c6"
+     }
+    ]
+   }
+  ],
+  "osm-way-90303141": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0891bbec-8645-4b2c-b05d-6de9bfba2caa",
+     "panoramax:6b4d9235-5589-475a-8e3b-554bc35ba2dd"
+    ],
+    "confidence": "good; order, width and height: two glass fronts with a red panel between them",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#6b6e75"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-204494331": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:63c65b02-eee7-4baf-8c9d-4867633f8cbf",
+     "panoramax:0891bbec-8645-4b2c-b05d-6de9bfba2caa"
+    ],
+    "confidence": "medium; order and width: the narrow strip between the corner tower and the glass shop front, half of it a blank ribbed wall; the bottom is behind hoarding",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#66696d"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-1384489351": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:0f51bbc5-22fa-41ff-92e1-d216aa888b91",
+     "panoramax:63c65b02-eee7-4baf-8c9d-4867633f8cbf",
+     "panoramax:0891bbec-8645-4b2c-b05d-6de9bfba2caa"
+    ],
+    "numbers": "770, 774, 776, 778, 780",
+    "confidence": "medium; order: the corner tower left of the narrow strip; the street level is behind hoarding, and only the first floors above it are seen",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#cfcdc8"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-303709935": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1874c86f-2bb3-4705-b5cb-c3f807fe3ea3",
+     "panoramax:4fb4df17-0327-4727-92c8-5848c053381d"
+    ],
+    "numbers": "709, 711, 725, 731",
+    "confidence": "good; whole width seen, across the street from the corner tower with hoarding; the tower is only seen from below",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#9fb1ac"
+      ],
+      "upper": [
+       "concrete",
+       "#c9cdce"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-42333436": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:68cd7d42-c267-4d32-a5f5-539508e399fc",
+     "panoramax:233c27d4-a848-42db-a1ab-1d8feb13f2f6",
+     "panoramax:4fb4df17-0327-4727-92c8-5848c053381d"
+    ],
+    "confidence": "good; number 33 on the front, and left of the glass tower at the corner; the floors above the black base are only seen in part",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#26282b"
+      ],
+      "upper": [
+       "concrete",
+       "#b3b7b8"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-204497156": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:56a640bd-b8cf-4dc3-9c24-ea47b11a106c",
+     "panoramax:74340b95-dccc-470b-822d-efeea4c56396"
+    ],
+    "numbers": "558, 588",
+    "confidence": "good; order, width and height: two storeys of beige blocks with a tall arched window in the middle, left of the row at Wellesley Street",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#b39c7d"
+      ],
+      "upper_window": "tall_single",
+      "trim": "#2c2a2b",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stone",
+       "#b39c7d"
+      ],
+      "upper_window": "large",
+      "trim": "#c79c74",
+      "sign": "#a5aaad",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stone",
+       "#b39c7d"
+      ],
+      "upper_window": "tall_single",
+      "trim": "#2c2a2b",
+      "door": "#2b2a2b",
+      "sign": "#a5384c",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-103954920": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:56a640bd-b8cf-4dc3-9c24-ea47b11a106c",
+     "panoramax:74340b95-dccc-470b-822d-efeea4c56396"
+    ],
+    "numbers": "564, 566, 568, 570",
+    "confidence": "good; order and width: three fronts right of the beige building, at the crossing with Wellesley Street",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#3a3a3c"
+      ],
+      "upper": [
+       "brick",
+       "#a08f79"
+      ],
+      "upper_window": "tall_single",
+      "trim": "#3a332d",
+      "door": "#2f2f30",
+      "sign": "#2f2f30",
+      "awning": false
+     },
+     {
+      "lower": [
+       "stucco",
+       "#3a3a3c"
+      ],
+      "upper": [
+       "brick",
+       "#c0b3ac"
+      ],
+      "upper_window": "large",
+      "trim": "#4a4644",
+      "sign": "#3a3a3c",
+      "awning": false
+     },
+     {
+      "lower": [
+       "wood",
+       "#3a302c"
+      ],
+      "upper": [
+       "brick",
+       "#a2845a"
+      ],
+      "upper_window": "tall_single",
+      "trim": "#6a6663",
+      "door": "#2c2b2c",
+      "sign": "#b4242e",
+      "awning": false
+     }
+    ]
+   }
+  ],
+  "osm-way-1374840671": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:95ffd64c-7054-4d1c-bfe6-cff7956a3a91",
+     "panoramax:a312c7f2-41b8-48a8-8d68-39342b41374e"
+    ],
+    "confidence": "good; numbers 16 and 12 on the brick part and 8 on the glass entrance beside it; both together have the width and the place beside the corner building; the brick row has a dark slate mansard with four white dormers and four ground floor bays, the entrance is black-framed glass",
+    "style": "apartments",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#96503c"
+      ],
+      "upper_window": "single",
+      "ground_window": "bay",
+      "trim": "#2a2d2f",
+      "door": "#2a2d2f"
+     },
+     {
+      "lower": [
+       "metal",
+       "#33373b"
+      ],
+      "door": "#26292b"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-103952540": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:515e19a6-f3aa-4961-a3a2-fadb50736112",
+     "panoramax:ea70b808-4dfb-490f-a2a1-3753340165dd"
+    ],
+    "confidence": "good; number 574 on the middle front, corner position, three fronts of the right widths",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#4e2529"
+      ],
+      "upper": [
+       "brick",
+       "#8f5243"
+      ],
+      "sign": "#161616",
+      "awning": false,
+      "upper_window": "single",
+      "trim": "#3c3835",
+      "door": "#4a2a24"
+     },
+     {
+      "lower": [
+       "stone",
+       "#61564e"
+      ],
+      "upper": [
+       "brick",
+       "#6b5548"
+      ],
+      "sign": "#1f1b17",
+      "awning": false,
+      "upper_window": "single_wide",
+      "trim": "#cfcac2"
+     },
+     {
+      "lower": [
+       "wood",
+       "#2b2625"
+      ],
+      "upper": [
+       "brick",
+       "#8390a2"
+      ],
+      "sign": "#a34a2e",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#3b3d41",
+      "door": "#2a2524"
+     }
+    ]
+   }
+  ],
+  "osm-way-55031881": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:171d9164-3021-4b43-8bc9-16afc6c3baf8",
+     "panoramax:96c46fc0-4427-440f-af5d-c691c3fd39a0"
+    ],
+    "confidence": "good; number 8 of the side street on the entrance pillar, corner position and width match; large windows between beige concrete, granite pillars below, dark red at their feet",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#75675a"
+      ],
+      "upper": [
+       "concrete",
+       "#a39a88"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-103953742": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:430ea275-4865-4dd8-bacb-3a8aa9ea8ce1",
+     "panoramax:34f76d26-4594-46ae-92c5-788e4f6014ce"
+    ],
+    "confidence": "good; number 580 beside the right-hand door, and next to the blue-grey front of 576",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#242526"
+      ],
+      "upper": [
+       "brick",
+       "#6f5847"
+      ],
+      "sign": "#ebeae6",
+      "awning": false,
+      "upper_window": "bay",
+      "trim": "#2b2b2c",
+      "door": "#2a2a2b"
+     }
+    ]
+   }
+  ],
+  "osm-way-33822529": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:73d14dcd-b0f8-4c50-874b-0619c65019ae",
+     "panoramax:1f77f610-c0a5-4886-a493-eaf95a326a8c"
+    ],
+    "confidence": "good; the station's own sign, right of the beige corner building, width matches; the upper part is a windowless ribbed wall, concrete or metal, for which no style fits, so none is given",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7a4a40"
+      ],
+      "upper": [
+       "concrete",
+       "#94705a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-103953738": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6964a333-7327-4153-a817-c58f9f9550b0",
+     "panoramax:1c1576e5-71fb-4de5-a7d9-89e16ed77989"
+    ],
+    "confidence": "good; between number 580 and number 586, width matches; two fronts, the left one of painted brick",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#d9d6d0"
+      ],
+      "upper": [
+       "brick",
+       "#b18d9f"
+      ],
+      "sign": "#cdd1d2",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#b9af9f",
+      "door": "#2b2726"
+     },
+     {
+      "lower": [
+       "wood",
+       "#1f1f20"
+      ],
+      "upper": [
+       "brick",
+       "#96543f"
+      ],
+      "sign": "#1a1a1b",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#c5bfb1",
+      "door": "#242424"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953740": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:40754c2d-0725-428d-ac9e-72fe1332fece",
+     "panoramax:1c1576e5-71fb-4de5-a7d9-89e16ed77989",
+     "panoramax:29013606-9979-416a-a27a-c420fad40277"
+    ],
+    "confidence": "good; number 586 above the door in the photo of its neighbour, width matches; the sign board is empty",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#929dad"
+      ],
+      "upper": [
+       "brick",
+       "#a65f48"
+      ],
+      "sign": "#95a1b1",
+      "awning": false,
+      "upper_window": "tall_single",
+      "trim": "#ebebe8",
+      "door": "#292a2c"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953720": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:29013606-9979-416a-a27a-c420fad40277",
+     "panoramax:c01afcba-c0bd-4c7c-9670-26afbebdfd22"
+    ],
+    "confidence": "good; number 588 on the shop window, left of number 590",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8a8379"
+      ],
+      "upper": [
+       "brick",
+       "#7c4b3b"
+      ],
+      "sign": "#18191b",
+      "awning": false,
+      "upper_window": "tall_single",
+      "trim": "#d8d3c7",
+      "door": "#b8b4ab"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953743": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c939356a-f2e0-40a5-ab65-a4b9cc86baa5",
+     "panoramax:26d2f166-0593-4405-9cfd-3a437d2644e7"
+    ],
+    "confidence": "good; number 590 above the left-hand shop, width matches two fronts",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#222121"
+      ],
+      "upper": [
+       "brick",
+       "#7d4d3b"
+      ],
+      "sign": "#1a1a1a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#dbd7cd",
+      "door": "#242323"
+     },
+     {
+      "lower": [
+       "concrete",
+       "#b8b0a2"
+      ],
+      "upper": [
+       "brick",
+       "#824f3c"
+      ],
+      "sign": "#e9692f",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#28241f",
+      "door": "#cfc9bd"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953741": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:526753e5-5dd2-476a-86fd-fda86cf95869",
+     "panoramax:bef4a296-72cd-4b20-86fe-a6e77d50ae4c"
+    ],
+    "confidence": "good; number 594 on the left-hand shop, left of number 598, width matches two fronts; the left one is of painted brick",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#2b2826"
+      ],
+      "upper": [
+       "brick",
+       "#c8c0b4"
+      ],
+      "sign": "#282521",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#4b372b",
+      "door": "#2a2725"
+     },
+     {
+      "lower": [
+       "brick",
+       "#6f4538"
+      ],
+      "upper": [
+       "brick",
+       "#7f5342"
+      ],
+      "sign": "#dedddf",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#38302b",
+      "door": "#3b3937"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953725": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:81227d3f-be42-4206-8813-c79ae95f58d3",
+     "panoramax:a8c425cd-4340-4102-92fc-6e13e3d30459"
+    ],
+    "confidence": "good; number 598 beside the door, left of number 602; two shops below one front of buff painted brick",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8f867a"
+      ],
+      "upper": [
+       "brick",
+       "#d2c09a"
+      ],
+      "sign": "#1f2123",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#3a3027",
+      "door": "#c9c8c5"
+     },
+     {
+      "lower": [
+       "concrete",
+       "#8f867a"
+      ],
+      "upper": [
+       "brick",
+       "#d2c09a"
+      ],
+      "sign": "#1b1a1a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#3a3027",
+      "door": "#2a2727"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953733": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:205cf5e9-f0ae-4815-b106-d85a9687158d",
+     "panoramax:81227d3f-be42-4206-8813-c79ae95f58d3"
+    ],
+    "confidence": "good; number 602 on the front, width matches; two shops below one front of dark brown brick",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#2b2c2f"
+      ],
+      "upper": [
+       "brick",
+       "#5a4236"
+      ],
+      "sign": "#1c1d1f",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#3c2f28",
+      "door": "#2a2a2c"
+     },
+     {
+      "lower": [
+       "wood",
+       "#d6cdbc"
+      ],
+      "upper": [
+       "brick",
+       "#5a4236"
+      ],
+      "sign": "#b2a897",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#3c2f28",
+      "door": "#d3c9b6"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953732": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:205cf5e9-f0ae-4815-b106-d85a9687158d",
+     "panoramax:1e83080b-6a30-4ec1-a4d0-f522150bdc1b"
+    ],
+    "confidence": "good; right of the dark brown front of 602 and 604, left half of a pair of equal red brick fronts, width matches",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a06a54"
+      ],
+      "upper": [
+       "brick",
+       "#a85e43"
+      ],
+      "sign": "#1c2340",
+      "awning": false,
+      "upper_window": "single",
+      "trim": "#2d3d46",
+      "door": "#5b6064"
+     }
+    ]
+   }
+  ],
+  "osm-way-103953724": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1e83080b-6a30-4ec1-a4d0-f522150bdc1b",
+     "panoramax:6a50c0b0-ffbd-4e98-8b7b-18aafc8fbe98"
+    ],
+    "confidence": "good; right half of the pair of red brick fronts that begins beside 602 and 604, width matches",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a06a54"
+      ],
+      "upper": [
+       "brick",
+       "#a85e43"
+      ],
+      "sign": "#1c2340",
+      "awning": false,
+      "upper_window": "single",
+      "trim": "#2d3d46",
+      "door": "#5b6064"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954458": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:231fe3c5-d2b7-4eb6-8539-6d72e8c19423"
+    ],
+    "confidence": "likely; no number visible, but the corner, the length of the side street front and the long row behind it match; units are those of the side street front, and the first, at its left end, is outside the photo; the two right-hand ones have a grey mansard with dormers above",
+    "style": "main_street_shops",
+    "units": [
+     {},
+     {
+      "lower": [
+       "stucco",
+       "#6a1f28"
+      ],
+      "upper": [
+       "stucco",
+       "#a08d78"
+      ],
+      "upper_window": "two_singles",
+      "trim": "#37302c"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#6a1f28"
+      ],
+      "upper": [
+       "stucco",
+       "#a08d78"
+      ],
+      "sign": "#e6e3df",
+      "awning": false,
+      "upper_window": "large",
+      "trim": "#37302c",
+      "door": "#3a2f2a"
+     },
+     {
+      "lower": [
+       "wood",
+       "#6b5648"
+      ],
+      "upper": [
+       "stucco",
+       "#a08d78"
+      ],
+      "sign": "#7c222b",
+      "awning": true,
+      "upper_window": "large",
+      "trim": "#37302c"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#a4c4e4"
+      ],
+      "upper": [
+       "stucco",
+       "#a08d78"
+      ],
+      "sign": "#a4c4e4",
+      "awning": false,
+      "upper_window": "large",
+      "trim": "#37302c"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954372": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:904d11ff-5936-46c6-a67c-0c63624e047b"
+    ],
+    "confidence": "good; number 646 on the corner sign; units are those of the side street front, the two right-hand ones below a wide gable; the wall of the fourth is a painted mural on an off-white ground",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#d6d2c9"
+      ],
+      "upper": [
+       "stucco",
+       "#94816f"
+      ],
+      "upper_window": "tall_pair",
+      "trim": "#e6e3dc"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#d6d2c9"
+      ],
+      "upper": [
+       "stucco",
+       "#94816f"
+      ],
+      "sign": "#e9e9ea",
+      "awning": false,
+      "upper_window": "tall_pair",
+      "trim": "#e6e3dc",
+      "door": "#38302b"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#d6d2c9"
+      ],
+      "upper": [
+       "stucco",
+       "#94816f"
+      ],
+      "upper_window": "tall_pair",
+      "trim": "#e6e3dc"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#d6d2c9"
+      ],
+      "upper": [
+       "stucco",
+       "#94816f"
+      ],
+      "sign": "#1f1d1c",
+      "awning": false,
+      "upper_window": "tall_single",
+      "trim": "#e6e3dc"
+     },
+     {
+      "lower": [
+       "stone",
+       "#242221"
+      ],
+      "upper": [
+       "stucco",
+       "#94816f"
+      ],
+      "sign": "#d8652b",
+      "awning": false,
+      "upper_window": "tall_single",
+      "trim": "#e6e3dc",
+      "door": "#2b2725"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-147496397": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e6be744b-f6e5-40ca-9c73-75c4717d8598",
+     "panoramax:6586643c-77c5-48e9-aafc-83be23eff83a"
+    ],
+    "confidence": "good; street sign of the side street at the corner, height and corner tower match; the ground floor is not in the photos, so only the upper wall is given; red brick with round-arched windows and a dark cornice",
+    "style": "institution",
+    "units": [
+     {
+      "upper": [
+       "brick",
+       "#a3634c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-103954369": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:117934f5-7de2-41e2-807a-0577f87987c3",
+     "panoramax:874063c1-0ca3-46b7-8414-b47f8422a2d5"
+    ],
+    "confidence": "likely; no number visible, but directly left of the front beside 664, and height, pitched roof and width match",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#373a3f"
+      ],
+      "sign": "#ecc69a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#e6e6e3",
+      "door": "#dfe2e1"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954350": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:117934f5-7de2-41e2-807a-0577f87987c3",
+     "panoramax:198cf4ef-5a61-4b54-94e8-74294caa9054"
+    ],
+    "confidence": "good; directly left of 664, lower than it, width matches",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#2a2b2d"
+      ],
+      "sign": "#ecebe7",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#232426",
+      "door": "#2a2826"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954360": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:198cf4ef-5a61-4b54-94e8-74294caa9054",
+     "panoramax:0615e597-19c8-4c6e-949a-28cffbe4671c"
+    ],
+    "confidence": "good; number 666 on the right-hand sign, width matches two fronts; reddish mansard with a wide dormer over each",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#252629"
+      ],
+      "upper": [
+       "brick",
+       "#744436"
+      ],
+      "sign": "#19191c",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#dcdcd9",
+      "door": "#8d9093"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#c4a3c1"
+      ],
+      "upper": [
+       "brick",
+       "#744436"
+      ],
+      "sign": "#c92a34",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#dcdcd9",
+      "door": "#3a3033"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-103954345": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0615e597-19c8-4c6e-949a-28cffbe4671c",
+     "panoramax:c30b5fef-5521-482b-8fb4-8f93d4ea1e3f"
+    ],
+    "confidence": "good; directly right of number 666, width matches two fronts; the left sign is covered by a temporary board and left out",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#4e342c"
+      ],
+      "upper": [
+       "brick",
+       "#6d4237"
+      ],
+      "upper_window": "two_singles",
+      "trim": "#dcdcd9",
+      "door": "#c9c9c5"
+     },
+     {
+      "lower": [
+       "metal",
+       "#c5c4c0"
+      ],
+      "upper": [
+       "brick",
+       "#6d4237"
+      ],
+      "sign": "#8b8d8f",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#dcdcd9",
+      "door": "#d3d2ce"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954366": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5d4b18e3-b34a-4b91-b531-43bafdff78df",
+     "panoramax:c30b5fef-5521-482b-8fb4-8f93d4ea1e3f"
+    ],
+    "confidence": "good; directly left of number 676, width matches two fronts",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#2a2827"
+      ],
+      "upper": [
+       "brick",
+       "#8d4e3c"
+      ],
+      "sign": "#201e1e",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#a39c8c",
+      "door": "#2a2827"
+     },
+     {
+      "lower": [
+       "wood",
+       "#8db5d8"
+      ],
+      "upper": [
+       "brick",
+       "#8d4e3c"
+      ],
+      "sign": "#82b2dc",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#a39c8c",
+      "door": "#8db5d8"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-103954376": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5b8da417-d27d-4685-bb1a-3a8642f00b01",
+     "panoramax:0683a03c-fddf-4408-b73b-c68d072ab54d"
+    ],
+    "confidence": "good; number 676 above the left-hand door, width matches two fronts; the left sign is covered by a temporary board and left out",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#c6b8a7"
+      ],
+      "upper": [
+       "brick",
+       "#4f3a33"
+      ],
+      "upper_window": "two_singles",
+      "trim": "#3a302c"
+     },
+     {
+      "lower": [
+       "wood",
+       "#201f1e"
+      ],
+      "upper": [
+       "brick",
+       "#875141"
+      ],
+      "sign": "#191919",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#b4a998",
+      "door": "#262524"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954348": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1015bfbc-8ffa-4880-bd28-09a60bb78f09",
+     "panoramax:899ef2b5-dbc3-4d3a-bd91-99eb2fbf51b0"
+    ],
+    "confidence": "good; directly right of 676 and 678, width matches; one shopfront over the whole width",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#40443a"
+      ],
+      "upper": [
+       "brick",
+       "#8e4f3d"
+      ],
+      "sign": "#40443a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#8c8477",
+      "door": "#cfd4d1"
+     }
+    ]
+   }
+  ],
+  "osm-way-103954373": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d9eeb4de-e8c5-4371-b911-d4809b261fed",
+     "panoramax:6fe6b927-e12a-4070-b55f-b93278f5158a"
+    ],
+    "confidence": "good; the low fronts that fill the whole width between 680 to 684 and the corner office of 696 to 700; units from left to right; the upper wall of the fifth is behind a red screen of metal slats, which is what is described",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#201f1f"
+      ],
+      "upper": [
+       "concrete",
+       "#a59e92"
+      ],
+      "sign": "#c42a30",
+      "awning": false,
+      "upper_window": "large",
+      "trim": "#2d2d2d",
+      "door": "#242323"
+     },
+     {
+      "lower": [
+       "wood",
+       "#222324"
+      ],
+      "upper": [
+       "brick",
+       "#d6d1c6"
+      ],
+      "sign": "#d6d6d8",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#d9d8d5",
+      "door": "#4a4540"
+     },
+     {
+      "lower": [
+       "wood",
+       "#222324"
+      ],
+      "upper": [
+       "brick",
+       "#d6d1c6"
+      ],
+      "sign": "#dcdcde",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#d9d8d5",
+      "door": "#c8c9c8"
+     },
+     {
+      "lower": [
+       "metal",
+       "#dba62c"
+      ],
+      "upper": [
+       "brick",
+       "#d6d1c6"
+      ],
+      "sign": "#e6ad25",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#d9d8d5",
+      "door": "#dba62c"
+     },
+     {
+      "lower": [
+       "brick",
+       "#5f4a40"
+      ],
+      "upper": [
+       "metal",
+       "#bd3829"
+      ],
+      "sign": "#1a1919",
+      "awning": false,
+      "upper_window": "triple",
+      "trim": "#dddcdb",
+      "door": "#2a2827"
+     },
+     {
+      "lower": [
+       "metal",
+       "#c6c1b5"
+      ],
+      "upper": [
+       "brick",
+       "#944b3f"
+      ],
+      "sign": "#151515",
+      "awning": false,
+      "upper_window": "triple",
+      "trim": "#2d2927",
+      "door": "#c6c1b5"
+     }
+    ]
+   }
+  ],
+  "osm-way-55034729": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0623edb1-e7c3-48c2-92fc-a1435bc57551",
+     "panoramax:41440e73-d81d-4c7a-877b-b84bcaf76f32"
+    ],
+    "confidence": "good; street sign at the corner, right of the low red brick front, width matches; buff brick bands between continuous rows of windows, dark marble below a green canopy",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#262b2b"
+      ],
+      "upper": [
+       "brick",
+       "#927f60"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-204494368": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:b0fcf789-a0b9-4a65-b8ac-81d095cf6eef",
+     "panoramax:b96ac8ff-c018-43a8-aa36-97b02d7a1baf"
+    ],
+    "confidence": "good; numbers 712 and 716 on the fronts, width matches five fronts; the upper wall of the fifth is covered by sign boards and left out",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1f2021"
+      ],
+      "upper": [
+       "brick",
+       "#383b41"
+      ],
+      "sign": "#1b1b1b",
+      "awning": false,
+      "trim": "#d5d8da",
+      "door": "#2a2b2c"
+     },
+     {
+      "lower": [
+       "brick",
+       "#3a302d"
+      ],
+      "upper": [
+       "brick",
+       "#523d36"
+      ],
+      "sign": "#b3242f",
+      "awning": true,
+      "upper_window": "triple"
+     },
+     {
+      "lower": [
+       "wood",
+       "#201d1c"
+      ],
+      "upper": [
+       "brick",
+       "#523d36"
+      ],
+      "sign": "#1e1b1a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "door": "#2a2625"
+     },
+     {
+      "lower": [
+       "wood",
+       "#201e1e"
+      ],
+      "upper": [
+       "brick",
+       "#d5d1cc"
+      ],
+      "sign": "#df6339",
+      "awning": false,
+      "upper_window": "two_singles",
+      "trim": "#4b3b32"
+     },
+     {
+      "lower": [
+       "metal",
+       "#232324"
+      ],
+      "sign": "#dcdcdc",
+      "awning": false
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-204494363": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:15183b59-0738-43ab-a096-137dd33eaa18",
+     "panoramax:b0fcf789-a0b9-4a65-b8ac-81d095cf6eef"
+    ],
+    "confidence": "good; directly right of 718 and left of the brick corner building of 726, height of the front matches; one shop in the whole width; the storey set back on the roof is dark brown",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#bab8b6"
+      ],
+      "upper_window": "tall_triple",
+      "trim": "#4b4139",
+      "door": "#5b4d3e"
+     }
+    ]
+   }
+  ],
+  "osm-way-97333667": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:cf2dee29-a84d-408e-b0f9-b0d57910b457",
+     "panoramax:124216d6-9065-4f0a-96f5-353118a637ae"
+    ],
+    "confidence": "good; corner position with the street sign, height and width match; one shop in the whole width; bowed windows on the first floor, groups of three above, blue-grey metal cornice",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8a4a3b"
+      ],
+      "sign": "#24282b",
+      "awning": false,
+      "upper_window": "triple",
+      "trim": "#33363a",
+      "door": "#6d5c49"
+     }
+    ]
+   }
+  ],
+  "osm-way-45412457": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e1983181-df5b-4c4a-a13b-8ef8b9724e1b",
+     "panoramax:adf3cf49-3f77-41c3-9298-3481e5897cc6"
+    ],
+    "confidence": "good; the tower on the corner opposite 726 and 728, street signs, width and height match; brown brick with light concrete bands at each floor, concrete pillars below",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a09a90"
+      ],
+      "upper": [
+       "brick",
+       "#73635a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-249222443": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e0b2a7eb-da38-4663-92d5-41e732988eac",
+     "panoramax:a921917a-a324-49ef-91aa-718e0241eff4"
+    ],
+    "confidence": "likely; number 764 above the arched entrance, and the row fills the width; units from left to right; the second front is behind building nets and left empty; the ground floor of the last is behind scaffolding, and whether the row ends there is not certain; the large dark ribbed box stands behind the fronts",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#2c2c2e"
+      ],
+      "upper": [
+       "stucco",
+       "#a99b89"
+      ],
+      "sign": "#28282a",
+      "awning": false,
+      "upper_window": "single"
+     },
+     {},
+     {
+      "lower": [
+       "stone",
+       "#b5ad9f"
+      ],
+      "upper": [
+       "brick",
+       "#857f75"
+      ],
+      "sign": "#18181a",
+      "awning": false,
+      "upper_window": "two_singles",
+      "door": "#b0a898"
+     },
+     {
+      "lower": [
+       "metal",
+       "#1f1f20"
+      ],
+      "upper": [
+       "brick",
+       "#857f75"
+      ],
+      "sign": "#1a1a1b",
+      "awning": false,
+      "upper_window": "two_singles",
+      "door": "#232324"
+     },
+     {
+      "lower": [
+       "metal",
+       "#262627"
+      ],
+      "upper": [
+       "metal",
+       "#c6c9ca"
+      ],
+      "sign": "#a08d6c",
+      "awning": false,
+      "upper_window": "large",
+      "trim": "#dddddb"
+     },
+     {
+      "lower": [
+       "metal",
+       "#262627"
+      ],
+      "upper": [
+       "metal",
+       "#c6c9ca"
+      ],
+      "sign": "#222223",
+      "awning": false,
+      "upper_window": "large",
+      "trim": "#dddddb"
+     },
+     {
+      "lower": [
+       "stone",
+       "#b7b3aa"
+      ],
+      "sign": "#c42b2f",
+      "awning": false,
+      "trim": "#2b2c2d",
+      "door": "#2b2c2d"
+     },
+     {
+      "upper": [
+       "brick",
+       "#80493d"
+      ],
+      "upper_window": "tall_triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-105870020": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3b684032-a3ff-4ab7-a710-deeee3f57a48",
+     "panoramax:4ae9b1bc-5747-43a7-9500-2395787e9842",
+     "panoramax:4fa174f6-e577-4234-8d1d-e2e6f5083ce3"
+    ],
+    "confidence": "good; last building before the corner, gable end to the street with the peak height the model has; no number seen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#dcdad6"
+      ],
+      "upper": [
+       "brick",
+       "#44474b"
+      ],
+      "trim": "#2a2d30",
+      "sign": "#1fa594",
+      "awning": true,
+      "ground_window": "large",
+      "upper_window": "two_singles"
+     }
+    ]
+   }
+  ],
+  "osm-way-1348406676": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:fff16760-038f-4822-bace-d0e61c83b960",
+     "panoramax:1ebf85bd-533c-4f71-a979-a5f9b12a6f78"
+    ],
+    "confidence": "good; station name on the front; nearly all of the front is greenish glass, the colour is of the white frame and the panels at the left end",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#dad7cf"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-56476846": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:858232b9-b6be-41de-9fce-84104c193aa6",
+     "panoramax:31620366-8e76-4bc2-bb91-18b8096c2a4a"
+    ],
+    "confidence": "good; order (low dark glass building to its left), width and height fit; no number seen; the wall may be small tiles rather than brick",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f5f4e"
+      ],
+      "upper": [
+       "brick",
+       "#8f5f4e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34181805": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:bc3a5bb2-6ef4-45e3-b6ba-cf3bc2c8b8e1",
+     "panoramax:375f5353-9182-4bc1-a6be-7adf61475571"
+    ],
+    "confidence": "good; number 1920 over the entrance",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#918c88"
+      ],
+      "upper": [
+       "concrete",
+       "#918c88"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-116797437": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f8ff10bc-2ce7-4978-adaf-e40f258b9599"
+    ],
+    "confidence": "fair; order: flat-roofed shop directly left of the two gabled ones (1954 and 1956); partly behind a tree; no number seen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "sign": "#dfe0e2",
+      "awning": false,
+      "door": "#1f1e20",
+      "trim": "#1c1b1d",
+      "ground_window": "large",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-61842660": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f8ff10bc-2ce7-4978-adaf-e40f258b9599",
+     "panoramax:a8a28261-62af-4a2c-9cfc-b4f60900bbdb"
+    ],
+    "confidence": "good; order, and the only two gabled roofs in the row are 1954 and 1956: this is the left one; upstairs is half-timbered, red wood with cream fields",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1f6848"
+      ],
+      "upper": [
+       "wood",
+       "#9a2e33"
+      ],
+      "trim": "#e9e6da",
+      "door": "#1c1f1e",
+      "sign": "#17181a",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "bay"
+     }
+    ]
+   }
+  ],
+  "osm-way-116797436": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f8ff10bc-2ce7-4978-adaf-e40f258b9599",
+     "panoramax:a8a28261-62af-4a2c-9cfc-b4f60900bbdb"
+    ],
+    "confidence": "good; order, and the only two gabled roofs in the row are 1954 and 1956: this is the right one; upstairs is half-timbered, red wood with cream fields",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#1f6848"
+      ],
+      "upper": [
+       "wood",
+       "#9a2e33"
+      ],
+      "trim": "#e9e6da",
+      "door": "#1c1f1e",
+      "sign": "#17181a",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "bay"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-116797435": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:9dc127f2-18c4-4250-bb7d-1d783a430635",
+     "panoramax:a8a28261-62af-4a2c-9cfc-b4f60900bbdb",
+     "panoramax:f098111f-bbb5-4933-95ea-c2c8799b3a90"
+    ],
+    "confidence": "good; order: directly right of the two gabled buildings 1954 and 1956, flat roof; no number seen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#676a71"
+      ],
+      "upper": [
+       "brick",
+       "#74787f"
+      ],
+      "trim": "#3a2a28",
+      "door": "#c4c4c2",
+      "sign": "#eceae6",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "single_wide"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-116797438": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a3f85e7d-699a-4871-a6f8-c2250b1730b8",
+     "panoramax:9dc127f2-18c4-4250-bb7d-1d783a430635"
+    ],
+    "confidence": "good; order: between the grey brick building (1958) and the one with number 1962 on its canopy",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#c9b487"
+      ],
+      "upper": [
+       "metal",
+       "#43302c"
+      ],
+      "trim": "#4a302a",
+      "door": "#262223",
+      "sign": "#1e1b1d",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "single_wide"
+     }
+    ]
+   }
+  ],
+  "osm-way-479953435": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3388d010-9003-4c0e-a748-f3bf08ec37b7"
+    ],
+    "confidence": "fair; height and the steps in its roof fit, no other building of this height nearby; ground floor hidden; no number seen; the light bands between the brick piers are concrete",
+    "style": "mid_rise",
+    "units": [
+     {
+      "upper": [
+       "brick",
+       "#8a4a3c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-104060653": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e6c6b43c-6abf-41f6-8315-11a82e3c505f",
+     "panoramax:44cb2c5e-29a4-4ad4-a1dc-ec2e76fda4ed",
+     "panoramax:6468d388-0a59-4b75-9b25-9be1058c0c74"
+    ],
+    "confidence": "fair; directly right of the building with number 1978 and left of 1982; only the left part of the front and the right side wall were seen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "side_upper": [
+       "brick",
+       "#7d4a38"
+      ],
+      "door": "#26242a",
+      "sign": "#858389",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-798863062": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6468d388-0a59-4b75-9b25-9be1058c0c74",
+     "panoramax:6233282f-1029-436a-9d37-233852db0504",
+     "panoramax:cd645f45-da2c-439b-830d-2f81c455f6f5"
+    ],
+    "confidence": "good; number 1984 on the door of the right part; left part has the gable; beside the gabled bay the wall is grey-brown stone facing",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#77716a"
+      ],
+      "upper": [
+       "stucco",
+       "#77716a"
+      ],
+      "trim": "#1f1e1f",
+      "ground_window": "single_wide",
+      "upper_window": "two_singles"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#8a847b"
+      ],
+      "upper": [
+       "stucco",
+       "#8a847b"
+      ],
+      "trim": "#3c3a38",
+      "door": "#3a3633",
+      "sign": "#1f2a38",
+      "awning": true,
+      "ground_window": "large",
+      "upper_window": "triple"
+     }
+    ]
+   }
+  ],
+  "osm-way-1395034222": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a98c0dd8-af4d-435b-b26c-fe6c81ef6f40"
+    ],
+    "confidence": "good; on the corner, height far below the office tower to its left, as in the model; no number seen; glass front, the colour is of the bands above and between the glass",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#87796d"
+      ],
+      "upper": [
+       "concrete",
+       "#87796d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-804493285": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:31620366-8e76-4bc2-bb91-18b8096c2a4a",
+     "panoramax:0f2a2b63-7121-4c35-b9f9-50869ac1bf7c",
+     "panoramax:2e04a0b6-78d3-4858-aeca-049994a041f1"
+    ],
+    "confidence": "good; order: left of the dark glass office building, and the only tower here; the base is glass and juts out over the square; white screens with staggered openings on the tower; no number seen",
+    "units": [
+     {
+      "upper": [
+       "concrete",
+       "#e4e0d8"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-89636165": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:7bb1eba4-1ea0-4d15-b305-b4bf9f93883d",
+     "panoramax:58bf6722-bd53-4b5f-82cd-2d55b06346d8",
+     "panoramax:2e04a0b6-78d3-4858-aeca-049994a041f1"
+    ],
+    "confidence": "good; order, five floors and width fit, low grey building to its right; the front above the ground floor is dark glass",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#6e4a40"
+      ],
+      "upper": [
+       "metal",
+       "#26262a"
+      ],
+      "side_upper": [
+       "brick",
+       "#ab8559"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-89636164": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1461ad33-15d8-44ad-a4c3-17c28c16842a",
+     "panoramax:58bf6722-bd53-4b5f-82cd-2d55b06346d8",
+     "panoramax:2e04a0b6-78d3-4858-aeca-049994a041f1"
+    ],
+    "confidence": "good; order: low building between the dark glass office and the concrete one; right part is the entrance to upstairs",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#737a77"
+      ],
+      "upper": [
+       "stucco",
+       "#737a77"
+      ],
+      "trim": "#2c2d30",
+      "sign": "#a81f22",
+      "awning": false,
+      "ground_window": "large",
+      "upper_window": "wide_low"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#737a77"
+      ],
+      "upper": [
+       "stucco",
+       "#737a77"
+      ],
+      "trim": "#2c2d30",
+      "sign": "#e6eaee",
+      "awning": false,
+      "upper_window": "wide_low"
+     }
+    ]
+   }
+  ],
+  "osm-way-89636162": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2e04a0b6-78d3-4858-aeca-049994a041f1"
+    ],
+    "confidence": "good; order: right of the low grey building; width and height fit; blue glass between concrete frames",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b0a69b"
+      ],
+      "upper": [
+       "concrete",
+       "#b5aca0"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-60170481": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:461475f8-cf35-48b3-85fd-c6a862e87939",
+     "panoramax:c774c1b0-6c87-4095-a3a5-67c6bce79e65"
+    ],
+    "confidence": "good; number 1639 on the front; coloured panels between the windows",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#58585c"
+      ],
+      "upper": [
+       "concrete",
+       "#bdbbb9"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-111082031": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:889e7795-e4f7-4184-a8a2-574bc5823b9e",
+     "panoramax:f46876db-2480-4c26-a527-34ee53afecd8"
+    ],
+    "confidence": "good; order: directly left of 1639, two gables as in the model; not a shop front; no number seen",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#74675b"
+      ],
+      "upper": [
+       "stone",
+       "#74675b"
+      ],
+      "trim": "#c9bfa9"
+     }
+    ]
+   }
+  ],
+  "osm-way-60612869": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c37b24ca-6b28-4b8d-99cf-5dd946b8d2aa",
+     "panoramax:45831bf9-fc56-47a6-9739-65765170a7c0"
+    ],
+    "confidence": "fair; the only tower here, on the corner, with a base of the height the model has; the ground floors stand behind a tall glass screen; the tower itself is hardly in the picture, so this is the wall of the base; no number seen",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#55565d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-56057403": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1e26e4ce-4326-4ee7-a5ef-16352bee5d61",
+     "panoramax:9de0be40-482d-4cf4-832e-c5e119139bfd"
+    ],
+    "confidence": "good; number 1835 over the entrance",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#aaa6a4"
+      ],
+      "upper": [
+       "concrete",
+       "#aaa6a4"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-56057409": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1afd3677-97a0-45f0-a96f-d12e787b53be",
+     "panoramax:749254b2-eff9-45f8-b4ae-2c31d2de5c86"
+    ],
+    "confidence": "good; number 1849 on the front",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#9d9186"
+      ],
+      "upper": [
+       "concrete",
+       "#b9ad9f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-56057408": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8a7c9bd8-a950-4707-b90e-33ff4fd7bc84",
+     "panoramax:1a255d07-47de-4f33-a346-a142ec497d52"
+    ],
+    "confidence": "good; number 1867 over the entrance",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b8ad9d"
+      ],
+      "upper": [
+       "concrete",
+       "#b8ad9d"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-31372739": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:531b87f8-945f-4852-8295-e8d7c7c54802",
+     "panoramax:a8ceec79-8db8-4eae-a82b-0b738ad45e59"
+    ],
+    "confidence": "fair; mostly behind trees; the only building along this side of the street here, and as wide as the model has it; no number seen",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#64594f"
+      ],
+      "upper": [
+       "concrete",
+       "#e4e4e1"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-90306466": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:7317f90d-4c79-45ab-87ed-bc7c0afe9415",
+     "panoramax:38ebff27-6751-49fa-bed8-dcffd10c5311"
+    ],
+    "confidence": "good; directly right of the building with number 1901, width fits",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#aaa6a1"
+      ],
+      "upper": [
+       "concrete",
+       "#8c6350"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-90306468": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:856b1048-b865-42a8-8108-64a26ec88f2a",
+     "panoramax:4fa174f6-e577-4234-8d1d-e2e6f5083ce3"
+    ],
+    "confidence": "good; number 1901 over the entrance; blue panels between rows of windows, white upright ribs, recessed balconies",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b5b2ad"
+      ],
+      "upper": [
+       "metal",
+       "#3a6597"
+      ],
+      "side_upper": [
+       "brick",
+       "#d3d1ce"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-60170480": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2a960e74-c03c-48fe-8571-09ec1d8e5efe",
+     "panoramax:d1f1b41b-e590-46f2-bffb-bc765e7b2955",
+     "panoramax:3e7cf17e-e9ff-4ec6-af20-6cb6fd3a5c3c"
+    ],
+    "confidence": "good; order: right of the church (1570) and left of the building with number 1590",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#c4c1ba"
+      ],
+      "upper": [
+       "stucco",
+       "#c4c1ba"
+      ]
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-115222032": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3e7cf17e-e9ff-4ec6-af20-6cb6fd3a5c3c",
+     "panoramax:5ee7b0ec-1987-492a-a758-cfe3b599a057"
+    ],
+    "confidence": "good; number 1590 on the front; the top floor is a dark metal mansard",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a49885"
+      ],
+      "upper": [
+       "concrete",
+       "#a49885"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-469734389": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:18c02312-0c4e-4411-83af-3de97e0239ca",
+     "panoramax:5ee7b0ec-1987-492a-a758-cfe3b599a057"
+    ],
+    "confidence": "good; order: directly right of the building with number 1590, hipped roof as in the model",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f6844"
+      ],
+      "upper": [
+       "brick",
+       "#8f6844"
+      ],
+      "trim": "#232120"
+     }
+    ]
+   }
+  ],
+  "osm-way-115222031": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6707b891-acc3-432f-965b-7c4a1e972a41",
+     "panoramax:3ad4f644-4780-4e8f-8d43-c071270291a6"
+    ],
+    "confidence": "good; order, width, and a hipped main part with a lower flat wing on the left as in the model; no number seen",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#9c9388"
+      ],
+      "upper": [
+       "stucco",
+       "#9c9388"
+      ],
+      "trim": "#ece9e4"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-106472249": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d217c62d-9016-41a9-9ca4-9a0642870c49",
+     "panoramax:50291332-ee59-415c-b888-1c93b0fb9e5e"
+    ],
+    "confidence": "good; three floors, width and flat roof fit, a park to its left; the number over the passage is too blurred to be certain",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#918679"
+      ],
+      "upper": [
+       "concrete",
+       "#918679"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-237887587": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:505fd21e-4f1f-4264-9140-989ea43ab4be",
+     "panoramax:2888342e-368d-4793-9d6b-2c36c5e21ed2"
+    ],
+    "confidence": "good; order, width and height: the higher of two brick service buildings, gap to its right; light brick only along the top; no number seen",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f4e39"
+      ],
+      "upper": [
+       "brick",
+       "#ab9270"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-56123339": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2551572a-ea78-4725-8257-1accf4aaaf61",
+     "panoramax:f606bfe1-0e87-4ad9-b8d7-f0f42a7a7305"
+    ],
+    "confidence": "good; order: the lower of two brick service buildings, right of the gap; not a shop front, few windows; no number seen",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8a4632"
+      ],
+      "upper": [
+       "brick",
+       "#8a4632"
+      ],
+      "trim": "#a39274"
+     }
+    ],
+    "only_for_testing": true
+   }
+  ],
+  "osm-way-32052212": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:4f768aa7-f730-4e1e-bbe6-b0754cb8bbe7",
+     "panoramax:08f22685-4949-47ea-984d-21a73c13f1be"
+    ],
+    "confidence": "good; width, height and place on its own by the station fit; dark panels between the windows; no number seen",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#968b7f"
+      ],
+      "upper": [
+       "stone",
+       "#968b7f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-61738418": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:cc606efb-ac3b-4469-8677-7d481f084a76",
+     "panoramax:86cad8b2-7ac5-452b-9f45-bfabe50d975e"
+    ],
+    "confidence": "good; one floor, width fits, the brown office building (1881) and the blue one (1901) behind it on the left; one shop over the whole front: blind wall, windows, white entrance, windows",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "upper": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "awning": false
+     },
+     {
+      "lower": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "upper": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "sign": "#5f5d5e",
+      "awning": true,
+      "ground_window": "large"
+     },
+     {
+      "lower": [
+       "stucco",
+       "#e8e6e3"
+      ],
+      "upper": [
+       "stucco",
+       "#e8e6e3"
+      ],
+      "sign": "#4b4a4c",
+      "door": "#d5d6d6",
+      "awning": false,
+      "ground_window": "large"
+     },
+     {
+      "lower": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "upper": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "sign": "#5f5d5e",
+      "awning": true,
+      "ground_window": "large"
+     },
+     {
+      "lower": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "upper": [
+       "metal",
+       "#5f5d5e"
+      ],
+      "sign": "#5f5d5e",
+      "awning": true,
+      "ground_window": "large"
+     }
+    ]
+   }
+  ],
+  "osm-way-62058567": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:bbb4a426-333d-4852-b7bd-887d56f96632",
+     "panoramax:d314c8d6-1685-4f30-ab88-00a3d5908bd8"
+    ],
+    "confidence": "good; on the corner, three old floors with a glass tower set on top, heights of both as in the model; the colours are of the old part; no number seen",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#5e6058"
+      ],
+      "upper": [
+       "brick",
+       "#cfc8bc"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-301310697": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:80d37ae3-f5d3-43ea-bec3-3274d4aca400",
+     "panoramax:1c014297-0333-4654-917f-ad07d66f117e"
+    ],
+    "confidence": "good; order: directly left of the building with number 137; granite base and frames, glass above",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#a56f5a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-23447369": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:fc1b21d8-cc80-4065-84d0-e2bee53ba66f",
+     "panoramax:38cb32a1-ede6-4946-af00-feaf2380195c"
+    ],
+    "confidence": "good; the only building of this height around, name of the university on the front",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f7b6b"
+      ],
+      "upper": [
+       "brick",
+       "#8f7b6b"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-88172342": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:def476e1-cd80-47d0-9e86-f569fbff9dbf",
+     "panoramax:f64eab2a-e8c8-4f95-a1dd-72fe23d43685"
+    ],
+    "confidence": "fair; width (about seven bays), corner and large shopping centre across the street to its left fit; no number seen",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#94523c"
+      ],
+      "upper": [
+       "stone",
+       "#8d4f3c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-115430890": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c15b8802-6fcf-4130-b667-c35257eabb23",
+     "panoramax:ed203c2b-5b7a-4b15-9d22-6435ea3bc1da"
+    ],
+    "confidence": "fair; order: directly left of the stone corner building, gabled dormers in a dark roof as in the model; partly behind scaffolding; the painted wall may be brick or stucco; no number seen",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "upper": [
+       "stucco",
+       "#d6d3cf"
+      ],
+      "sign": "#252326",
+      "awning": false,
+      "upper_window": "two_singles"
+     }
+    ]
+   }
+  ],
+  "osm-way-115430891": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3ee6356e-4661-46e0-ad51-0cc7398ec0e5",
+     "panoramax:ed203c2b-5b7a-4b15-9d22-6435ea3bc1da"
+    ],
+    "confidence": "good; on the corner, last of the row, flat roof and height fit; no number seen",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#a3907c"
+      ],
+      "upper": [
+       "stone",
+       "#a3907c"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "records": {
+  "osm-way-785229029": {
+   "numbers": "397",
+   "source": "Building permit 2014 and Committee of Adjustment 2013: new 2.5-storey house with an integral one-car garage",
+   "style": "modern_box",
+   "garage": true
+  },
+  "osm-way-785228230": {
+   "numbers": "399",
+   "source": "Building permit 2014 and Committee of Adjustment 2013: new 2.5-storey house with an integral one-car garage",
+   "style": "modern_box",
+   "garage": true
+  },
+  "osm-way-785228520": {
+   "numbers": "403",
+   "source": "Committee of Adjustment 2014: new house with an integral garage",
+   "style": "modern_box",
+   "garage": true
+  }
+ },
+ "lots": {
+  "osm-way-135350084": {
+   "style": "square_brick",
+   "ornamental_gables": false,
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#8f5b45"
+     ],
+     "trim": "#eeece6",
+     "door_s": 46.2
+    }
+   ]
+  },
+  "osm-way-135350085": {
+   "units": [
+    {
+     "door_s": 48.4
+    }
+   ]
+  },
+  "osm-way-135350081": {
+   "style": "square_brick",
+   "units": [
+    {
+     "door_side": "outer"
+    },
+    {
+     "door_side": "outer",
+     "lower": [
+      "brick",
+      "#a9694d"
+     ]
+    }
+   ]
+  },
+  "osm-way-135349942": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#7c4c3c"
+     ],
+     "trim": "#d8cfbc"
+    }
+   ]
+  },
+  "osm-way-135349937": {
+   "style": "refaced_stucco",
+   "ornamental_gables": false,
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#9c7a62"
+     ],
+     "upper": [
+      "siding",
+      "#d9d3c5"
+     ],
+     "side_upper": [
+      "siding",
+      "#d9d3c5"
+     ],
+     "trim": "#eeece6",
+     "garage_s": 152.7,
+     "door_s": 155.9,
+     "railing": [
+      "wood",
+      "#e9e7e0"
+     ],
+     "upper_window": "pair",
+     "ground_window": "tall_single"
+    },
+    {
+     "lower": [
+      "brick",
+      "#9c7a62"
+     ],
+     "upper": [
+      "siding",
+      "#c5bba8"
+     ],
+     "side_upper": [
+      "siding",
+      "#c5bba8"
+     ],
+     "trim": "#eeece6",
+     "garage_s": 161.6,
+     "door_s": 158.0,
+     "railing": [
+      "iron",
+      "#222325"
+     ],
+     "upper_window": "pair",
+     "ground_window": "tall_single"
+    }
+   ]
+  },
+  "osm-way-135349938": {
+   "style": "dormer_over_brick",
+   "units": [
+    {
+     "trim": "#eeece6"
+    },
+    {
+     "trim": "#d8cfbc"
+    }
+   ]
+  },
+  "osm-way-135349943": {
+   "style": "square_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "posts": "square",
+     "trim": "#eeece6",
+     "lower": [
+      "brick",
+      "#9a5f47"
+     ]
+    },
+    {
+     "door_side": "party",
+     "posts": "square",
+     "trim": "#eeece6",
+     "lower": [
+      "brick",
+      "#9a5f47"
+     ]
+    }
+   ]
+  },
+  "osm-way-135349941": {
+   "style": "dormer_over_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#a5674a"
+     ],
+     "upper": [
+      "siding",
+      "#ddd8cb"
+     ]
+    },
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#a5674a"
+     ],
+     "upper": [
+      "siding",
+      "#8f9a94"
+     ]
+    }
+   ]
+  },
+  "osm-way-135349939": {
+   "units": [
+    {
+     "door_s": 203.4
+    },
+    {
+     "door_s": 206.4
+    }
+   ]
+  },
+  "osm-way-785403952": {
+   "style": "dormer_over_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#94583f"
+     ]
+    },
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#94583f"
+     ]
+    }
+   ]
+  },
+  "osm-way-785428801": {
+   "style": "square_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#b27a56"
+     ]
+    },
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#b27a56"
+     ],
+     "door": "#27384f"
+    }
+   ]
+  },
+  "osm-way-785428802": {
+   "style": "square_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#8b4f3c"
+     ]
+    },
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#8b4f3c"
+     ]
+    }
+   ]
+  },
+  "osm-way-785428804": {
+   "style": "dormer_over_brick",
+   "units": [
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#a0644a"
+     ],
+     "upper": [
+      "shingle",
+      "#4c4038"
+     ]
+    },
+    {
+     "door_side": "party",
+     "lower": [
+      "brick",
+      "#a0644a"
+     ],
+     "upper": [
+      "siding",
+      "#cfc7b4"
+     ]
+    }
+   ]
+  },
+  "osm-way-785428803": {
+   "style": "refaced_stucco",
+   "ornamental_gables": false,
+   "units": [
+    {
+     "lower": [
+      "stone",
+      "#b8b0a2"
+     ],
+     "upper": [
+      "stucco",
+      "#d5cdbd"
+     ],
+     "trim": "#2f3133",
+     "door": "#3b2a22",
+     "ground_window": "tall_pair",
+     "upper_window": "tall_pair",
+     "posts": "square"
+    }
+   ]
+  },
+  "osm-way-785428828": {
+   "style": "dormer_over_brick",
+   "ornamental_gables": false,
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#9b5d45"
+     ],
+     "upper": [
+      "shingle",
+      "#6e4038"
+     ],
+     "railing": [
+      "wood",
+      "#d9d6cc"
+     ]
+    }
+   ]
+  },
+  "osm-way-785428829": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#84503e"
+     ]
+    },
+    {
+     "lower": [
+      "brick",
+      "#84503e"
+     ]
+    }
+   ]
+  },
+  "osm-way-785403951": {
+   "units": [
+    {
+     "door_s": 312.5,
+     "upper": [
+      "shingle",
+      "#6e4038"
+     ]
+    },
+    {
+     "door_s": 317.6,
+     "upper": [
+      "siding",
+      "#a9b2b3"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229025": {
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#a3694f"
+     ],
+     "upper": [
+      "siding",
+      "#c9c3b2"
+     ]
+    },
+    {
+     "lower": [
+      "brick",
+      "#a3694f"
+     ],
+     "upper": [
+      "shingle",
+      "#5b4437"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229035": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#7f4c3a"
+     ],
+     "trim": "#eeece6"
+    },
+    {
+     "lower": [
+      "brick",
+      "#7f4c3a"
+     ],
+     "trim": "#eeece6"
+    }
+   ]
+  },
+  "osm-way-785229031": {
+   "style": "clapboard",
+   "units": [
+    {
+     "lower": [
+      "siding",
+      "#a9b7b8"
+     ],
+     "trim": "#eeece6"
+    }
+   ]
+  },
+  "osm-way-785229027": {
+   "style": "half_timbered",
+   "units": [
+    {}
+   ]
+  },
+  "osm-way-785228242": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#b98a6a"
+     ],
+     "trim": "#eeece6"
+    }
+   ]
+  },
+  "osm-way-785228521": {
+   "style": "refaced_stucco",
+   "units": [
+    {
+     "door_s": 146.3,
+     "railing": [
+      "wood",
+      "#5a3a28"
+     ],
+     "lower": [
+      "stucco",
+      "#c9bfa8"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229036": {
+   "style": "half_timbered",
+   "units": [
+    {
+     "door_s": 152.6,
+     "railing": [
+      "wood",
+      "#e9e7e0"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229032": {
+   "style": "clapboard",
+   "units": [
+    {
+     "door_s": 160.6,
+     "trim": "#eeece6",
+     "lower": [
+      "siding",
+      "#e8e4d6"
+     ],
+     "shutters": "#3a4a55",
+     "upper_window": "two_singles"
+    }
+   ]
+  },
+  "osm-way-785228524": {
+   "style": "dormer_over_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#8a5844"
+     ],
+     "upper": [
+      "siding",
+      "#6d7376"
+     ]
+    }
+   ]
+  },
+  "osm-way-785228244": {
+   "style": "refaced_stucco",
+   "units": [
+    {
+     "door_s": 178.8,
+     "lower": [
+      "stucco",
+      "#b7a88c"
+     ],
+     "trim": "#eeece6",
+     "upper_window": "triple"
+    }
+   ]
+  },
+  "osm-way-785228523": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#9e5f45"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229026": {
+   "style": "clapboard",
+   "units": [
+    {
+     "lower": [
+      "siding",
+      "#8f9f8a"
+     ],
+     "trim": "#eeece6"
+    }
+   ]
+  },
+  "osm-way-785228240": {
+   "style": "square_brick",
+   "units": [
+    {
+     "lower": [
+      "brick",
+      "#aa7355"
+     ],
+     "door_side": "party"
+    },
+    {
+     "lower": [
+      "brick",
+      "#aa7355"
+     ],
+     "door_side": "party"
+    }
+   ]
+  },
+  "osm-way-785229033": {
+   "style": "clapboard",
+   "units": [
+    {
+     "lower": [
+      "siding",
+      "#d8c79a"
+     ],
+     "trim": "#eeece6"
+    }
+   ]
+  },
+  "osm-way-785229030": {
+   "units": [
+    {
+     "railing": [
+      "wood",
+      "#e9e7e0"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229029": {
+   "units": [
+    {
+     "garage_s": 257.7,
+     "door_s": 261.2,
+     "lower": [
+      "stone",
+      "#a8a196"
+     ],
+     "upper": [
+      "stucco",
+      "#5e5a55"
+     ],
+     "trim": "#1f2123",
+     "ground_window": "tall_single",
+     "upper_window": "large"
+    }
+   ]
+  },
+  "osm-way-785228230": {
+   "units": [
+    {
+     "garage_s": 268.5,
+     "door_s": 264.6,
+     "lower": [
+      "stone",
+      "#a8a196"
+     ],
+     "upper": [
+      "stucco",
+      "#6d5f50"
+     ],
+     "trim": "#1f2123",
+     "ground_window": "tall_single",
+     "upper_window": "large"
+    }
+   ]
+  },
+  "osm-way-785228520": {
+   "units": [
+    {
+     "garage_s": 272.8,
+     "door_s": 275.8,
+     "upper": [
+      "wood",
+      "#7d5638"
+     ]
+    }
+   ]
+  },
+  "osm-way-785228519": {
+   "style": "modern_box",
+   "units": [
+    {
+     "garage_s": 283.4,
+     "door_s": 279.7,
+     "lower": [
+      "brick",
+      "#5d5753"
+     ],
+     "upper": [
+      "stucco",
+      "#dcd8ce"
+     ],
+     "trim": "#1f2123"
+    }
+   ]
+  },
+  "osm-way-785229318": {
+   "style": "modern_box",
+   "units": [
+    {
+     "garage_s": 288.3,
+     "door_s": 291.3,
+     "lower": [
+      "stone",
+      "#b3a993"
+     ],
+     "upper": [
+      "siding",
+      "#8a8f90"
+     ],
+     "trim": "#1f2123"
+    }
+   ]
+  },
+  "osm-way-785229319": {
+   "style": "clapboard",
+   "units": [
+    {
+     "lower": [
+      "siding",
+      "#9fa99a"
+     ],
+     "trim": "#eeece6",
+     "upper_window": "triple"
+    }
+   ]
+  },
+  "osm-way-785229317": {
+   "style": "square_brick",
+   "units": [
+    {
+     "door_s": 306.3,
+     "lower": [
+      "brick",
+      "#7d4a3a"
+     ],
+     "railing": [
+      "wood",
+      "#7a5a40"
+     ]
+    }
+   ]
+  },
+  "osm-way-785229316": {
+   "style": "modern_box",
+   "units": [
+    {
+     "garage_s": 317.0,
+     "door_s": 319.3,
+     "lower": [
+      "brick",
+      "#8b8378"
+     ],
+     "upper": [
+      "stucco",
+      "#c9c0ae"
+     ],
+     "trim": "#2f3133",
+     "ground_window": "tall_single"
+    },
+    {
+     "garage_s": 312.3,
+     "door_s": 310.1,
+     "lower": [
+      "brick",
+      "#8b8378"
+     ],
+     "upper": [
+      "stucco",
+      "#c9c0ae"
+     ],
+     "trim": "#2f3133",
+     "ground_window": "tall_single"
+    }
+   ]
+  }
+ }
+}

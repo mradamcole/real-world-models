@@ -1,0 +1,38 @@
+{
+  "about": "Facts read off imagery by eye, kept apart from measured data so each can be checked or undone.",
+  "removed_buildings": {
+    "osm-way-110480779": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
+    "osm-way-113536984": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
+    "osm-way-127157292": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR"
+  },
+  "no_shared_front_gable": [
+    "osm-way-785229034"
+  ],
+  "dug_up_in_2023": [
+    {
+      "box": [-690, -198, -626, -142],
+      "below": -2.7,
+      "note": "Pit of a building site north-east of Yonge and Soudan, 14 m deep in the 2023 LiDAR. In the City's 2025 aerial photo the building stands above ground. Box in world metres; ground points lower than 'below' inside it are left out"
+    },
+    {
+      "box": [-746, 26, -714, 50],
+      "below": 2.95,
+      "note": "Yonge Street south of Eglinton, lowered by up to 1 m for the building of the Eglinton Crosstown station in the 2023 LiDAR"
+    },
+    {
+      "box": [589, -5012, 613, -4990],
+      "below": 1000,
+      "note": "Yonge Street south of College: a pit 4 m deep and a heap in the 2023 LiDAR, gone in the City's 2025 aerial photo. The road falls evenly here, so all points are left out. The pit runs slantwise, so it takes three boxes"
+    },
+    {
+      "box": [594, -5030, 619, -5012],
+      "below": 1000,
+      "note": "Middle of the pit south of College"
+    },
+    {
+      "box": [599, -5047, 624, -5030],
+      "below": 1000,
+      "note": "Southern end of the pit south of College"
+    }
+  ]
+}
