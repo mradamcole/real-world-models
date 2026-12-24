@@ -1,0 +1,3545 @@
+{
+ "paving": [
+  {
+   "kind": "patio",
+   "material": "concrete",
+   "colour": "#c9bba6",
+   "condition": "worn",
+   "outline": [
+    [
+     14.2,
+     10.6
+    ],
+    [
+     36.2,
+     10.6
+    ],
+    [
+     36.2,
+     5.2
+    ],
+    [
+     17.7,
+     5.4
+    ],
+    [
+     14.0,
+     6.4
+    ],
+    [
+     12.2,
+     8.6
+    ],
+    [
+     11.6,
+     11.0
+    ],
+    [
+     12.4,
+     12.3
+    ]
+   ],
+   "address": "252-258",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "asphalt",
+   "colour": "#8f8880",
+   "condition": "patched",
+   "outline": [
+    [
+     15.8,
+     -6.8
+    ],
+    [
+     23.7,
+     -6.8
+    ],
+    [
+     23.7,
+     -9.8
+    ],
+    [
+     15.8,
+     -9.8
+    ]
+   ],
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "concrete",
+   "colour": "#cfc0a8",
+   "condition": "worn",
+   "outline": [
+    [
+     25.8,
+     -6.8
+    ],
+    [
+     31.9,
+     -6.8
+    ],
+    [
+     31.9,
+     -9.6
+    ],
+    [
+     25.8,
+     -9.7
+    ]
+   ],
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "concrete",
+   "colour": "#c8baa4",
+   "condition": "cracked",
+   "outline": [
+    [
+     31.9,
+     -6.8
+    ],
+    [
+     35.2,
+     -6.8
+    ],
+    [
+     35.2,
+     -9.5
+    ],
+    [
+     31.9,
+     -9.6
+    ]
+   ],
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "concrete",
+   "colour": "#b9a890",
+   "condition": "stained",
+   "outline": [
+    [
+     30.9,
+     -15.3
+    ],
+    [
+     35.8,
+     -15.9
+    ],
+    [
+     36.1,
+     -17.6
+    ],
+    [
+     36.1,
+     -19.6
+    ],
+    [
+     30.9,
+     -19.6
+    ]
+   ],
+   "address": "303-305",
+   "source": "seen"
+  }
+ ],
+ "beds": [],
+ "lawns": [],
+ "hedges": [
+  {
+   "path": [
+    [
+     33.0,
+     -26.4
+    ],
+    [
+     33.1,
+     -28.9
+    ]
+   ],
+   "width": 0.7,
+   "height": 1.6,
+   "colour": "mid green",
+   "clipped": false,
+   "kind": "leafy",
+   "address": "osm-way-124818575",
+   "source": "seen"
+  }
+ ],
+ "shrubs": [],
+ "trees": [
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    10.01,
+    -39.55
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    10.01,
+    -32.75
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    10.01,
+    -28.01
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    9.84,
+    -23.27
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    9.67,
+    -16.47
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    14.6,
+    -6.01
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    9.48,
+    6.95
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    9.25,
+    11.69
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    8.48,
+    27.48
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    9.14,
+    33.53
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    8.98,
+    36.69
+   ]
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    32.75,
+    7.19
+   ]
+  }
+ ],
+ "cars": [
+  {
+   "at": [
+    0.85,
+    -14.1
+   ],
+   "heading": 90,
+   "length": 5.7,
+   "type": "pickup",
+   "colour": "silver grey",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    4.05,
+    -15.7
+   ],
+   "heading": 90,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "very dark teal, almost black",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    7.1,
+    -15.2
+   ],
+   "heading": 90,
+   "length": 5.9,
+   "type": "pickup",
+   "colour": "dark grey",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    4.15,
+    -22.1
+   ],
+   "heading": 90,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "white",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    7.2,
+    -23.8
+   ],
+   "heading": 90,
+   "length": 4.8,
+   "type": "suv",
+   "colour": "black",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    4.5,
+    -30.1
+   ],
+   "heading": 90,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "medium blue",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    7.5,
+    -31.2
+   ],
+   "heading": 90,
+   "length": 4.7,
+   "type": "suv",
+   "colour": "silver beige",
+   "where": "street",
+   "source": "seen",
+   "moving": true
+  },
+  {
+   "at": [
+    33.0,
+    -18.1
+   ],
+   "heading": 0,
+   "length": 4.2,
+   "type": "suv",
+   "colour": "silver grey",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    33.3,
+    -31.6
+   ],
+   "heading": 0,
+   "length": 4.6,
+   "type": "sedan",
+   "colour": "grey green",
+   "where": "driveway",
+   "source": "seen"
+  },
+  {
+   "at": [
+    32.1,
+    -34.1
+   ],
+   "heading": 0,
+   "length": 4.6,
+   "type": "sedan",
+   "colour": "black",
+   "where": "driveway",
+   "source": "seen"
+  }
+ ],
+ "fences": [
+  {
+   "path": [
+    [
+     26.0,
+     -9.6
+    ],
+    [
+     26.0,
+     -7.0
+    ],
+    [
+     31.0,
+     -7.0
+    ]
+   ],
+   "height": 1.0,
+   "kind": "iron",
+   "colour": "black",
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     32.1,
+     -7.0
+    ],
+    [
+     32.1,
+     -9.5
+    ]
+   ],
+   "height": 1.0,
+   "kind": "iron",
+   "colour": "black",
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     30.3,
+     -16.0
+    ],
+    [
+     30.3,
+     -19.6
+    ]
+   ],
+   "height": 2.0,
+   "kind": "board",
+   "colour": "weathered pale grey",
+   "address": "303-305",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     33.7,
+     -26.0
+    ],
+    [
+     33.7,
+     -30.4
+    ],
+    [
+     33.3,
+     -30.5
+    ],
+    [
+     33.3,
+     -36.0
+    ]
+   ],
+   "height": 1.8,
+   "kind": "board",
+   "colour": "white",
+   "address": "osm-way-124818575",
+   "source": "seen"
+  },
+  {
+   "path": [
+    [
+     28.9,
+     -30.4
+    ],
+    [
+     33.3,
+     -30.4
+    ]
+   ],
+   "height": 1.8,
+   "kind": "board",
+   "colour": "white",
+   "address": "osm-way-124818575",
+   "source": "seen"
+  }
+ ],
+ "objects": [
+  {
+   "at": [
+    27.3,
+    -8.3
+   ],
+   "kind": "table",
+   "colour": "dark brown",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    29.4,
+    -8.4
+   ],
+   "kind": "table",
+   "colour": "dark brown",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 20
+  },
+  {
+   "at": [
+    31.0,
+    -8.2
+   ],
+   "kind": "table",
+   "colour": "dark brown",
+   "size": [
+    0.7,
+    0.7
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": -10
+  },
+  {
+   "at": [
+    26.7,
+    -8.3
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    27.9,
+    -8.3
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 180
+  },
+  {
+   "at": [
+    28.8,
+    -8.5
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 20
+  },
+  {
+   "at": [
+    30.0,
+    -8.3
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 200
+  },
+  {
+   "at": [
+    31.0,
+    -7.6
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 270
+  },
+  {
+   "at": [
+    31.0,
+    -8.9
+   ],
+   "kind": "chair",
+   "colour": "black",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 90
+  },
+  {
+   "at": [
+    29.4,
+    -8.4
+   ],
+   "kind": "umbrella",
+   "colour": "faded dark green",
+   "size": [
+    2.2,
+    2.2
+   ],
+   "address": "303-305",
+   "source": "guess"
+  },
+  {
+   "at": [
+    16.6,
+    -9.2
+   ],
+   "kind": "planter",
+   "colour": "dark grey, with red geraniums and trailing ivy",
+   "size": [
+    0.9,
+    0.4
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    22.6,
+    -9.2
+   ],
+   "kind": "planter",
+   "colour": "dark grey, with purple grasses",
+   "size": [
+    0.9,
+    0.4
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    24.5,
+    -9.1
+   ],
+   "kind": "bench",
+   "colour": "weathered wood",
+   "size": [
+    1.5,
+    0.5
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    15.9,
+    -7.6
+   ],
+   "kind": "bin",
+   "colour": "grey, City litter and recycling bin",
+   "size": [
+    1.0,
+    0.6
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    19.2,
+    -8.9
+   ],
+   "kind": "other",
+   "colour": "black and white sandwich board sign",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 75
+  },
+  {
+   "at": [
+    32.3,
+    -5.45
+   ],
+   "kind": "bike",
+   "colour": "black motorbike with silver engine",
+   "size": [
+    2.0,
+    0.7
+   ],
+   "address": "303-305",
+   "source": "seen",
+   "heading": 315
+  },
+  {
+   "at": [
+    20.5,
+    8.8
+   ],
+   "kind": "bench",
+   "colour": "pale wood slats, dark end frames",
+   "size": [
+    2.2,
+    1.0
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 0,
+   "note": "pale slatted seat in front of the shops"
+  },
+  {
+   "at": [
+    17.3,
+    6.0
+   ],
+   "kind": "other",
+   "colour": "grey newspaper box / utility cabinet",
+   "size": [
+    0.6,
+    0.5
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    19.6,
+    6.0
+   ],
+   "kind": "bike",
+   "colour": "black",
+   "size": [
+    1.7,
+    0.5
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 5
+  },
+  {
+   "at": [
+    26.6,
+    4.2
+   ],
+   "kind": "other",
+   "colour": "galvanised grey bicycle post-and-ring",
+   "size": [
+    0.5,
+    0.1
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    28.95,
+    4.2
+   ],
+   "kind": "other",
+   "colour": "galvanised grey bicycle post-and-ring",
+   "size": [
+    0.5,
+    0.1
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    30.95,
+    4.3
+   ],
+   "kind": "other",
+   "colour": "galvanised grey bicycle post-and-ring",
+   "size": [
+    0.5,
+    0.1
+   ],
+   "address": "252-258",
+   "source": "seen",
+   "heading": 90
+  },
+  {
+   "at": [
+    31.4,
+    8.4
+   ],
+   "kind": "planter",
+   "colour": "rust brown pot, small cedar",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "252-258",
+   "source": "guess"
+  },
+  {
+   "at": [
+    25.9,
+    9.0
+   ],
+   "kind": "planter",
+   "colour": "black trough, white petunias and sweet potato vine",
+   "size": [
+    0.9,
+    0.4
+   ],
+   "address": "252-258",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    33.2,
+    9.4
+   ],
+   "kind": "planter",
+   "colour": "half barrel, coleus and trailing silver leaves",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "252-258",
+   "source": "guess"
+  },
+  {
+   "at": [
+    22.3,
+    9.4
+   ],
+   "kind": "bin",
+   "colour": "black",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "252-258",
+   "source": "guess"
+  },
+  {
+   "at": [
+    24.9,
+    7.2
+   ],
+   "kind": "other",
+   "colour": "sandwich board sign, white",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "252-258",
+   "source": "guess",
+   "heading": 80
+  },
+  {
+   "at": [
+    29.5,
+    -17.3
+   ],
+   "kind": "ac_unit",
+   "colour": "pale green-grey metal unit",
+   "size": [
+    1.0,
+    1.3
+   ],
+   "address": "303-305",
+   "source": "seen",
+   "heading": 0
+  },
+  {
+   "at": [
+    31.6,
+    -16.4
+   ],
+   "kind": "bin",
+   "colour": "green",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "303-305",
+   "source": "guess",
+   "heading": 0
+  },
+  {
+   "at": [
+    30.9,
+    -27.8
+   ],
+   "kind": "table",
+   "colour": "white",
+   "size": [
+    2.2,
+    1.3
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "heading": 0,
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    29.9,
+    -27.4
+   ],
+   "kind": "chair",
+   "colour": "dark grey",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "heading": 90,
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    31.2,
+    -27.4
+   ],
+   "kind": "chair",
+   "colour": "dark grey",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "heading": 90,
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    31.0,
+    -26.6
+   ],
+   "kind": "chair",
+   "colour": "dark grey",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "heading": 90,
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    29.8,
+    -29.7
+   ],
+   "kind": "planter",
+   "colour": "white pot, pale leaves",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    30.5,
+    -29.7
+   ],
+   "kind": "planter",
+   "colour": "terracotta pot, orange flowers",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    31.4,
+    -29.7
+   ],
+   "kind": "planter",
+   "colour": "pink flowers",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "note": "on the first-floor deck"
+  },
+  {
+   "at": [
+    29.2,
+    -34.1
+   ],
+   "kind": "bench",
+   "colour": "red",
+   "size": [
+    1.7,
+    0.6
+   ],
+   "address": "osm-way-124818575",
+   "source": "seen",
+   "heading": 90,
+   "note": "on the deck"
+  }
+ ],
+ "roofs": [
+  {
+   "address": "osm-way-124818577",
+   "regions": [
+    {
+     "outline": [
+      [
+       12.7,
+       -11.0
+      ],
+      [
+       27.2,
+       -11.0
+      ],
+      [
+       27.2,
+       -15.3
+      ],
+      [
+       28.5,
+       -15.5
+      ],
+      [
+       28.5,
+       -19.0
+      ],
+      [
+       12.7,
+       -19.0
+      ]
+     ],
+     "colour": "#746e69",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       27.2,
+       -11.0
+      ],
+      [
+       31.4,
+       -11.0
+      ],
+      [
+       31.4,
+       -15.4
+      ],
+      [
+       27.2,
+       -15.3
+      ]
+     ],
+     "colour": "#5b5a5d",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       31.7,
+       -10.9
+      ],
+      [
+       35.2,
+       -10.8
+      ],
+      [
+       35.2,
+       -15.6
+      ],
+      [
+       31.8,
+       -15.6
+      ]
+     ],
+     "colour": "#a07c5a",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      18.0,
+      -18.8
+     ],
+     "size": [
+      0.8,
+      1.2
+     ]
+    }
+   ],
+   "chimneys": [
+    {
+     "at": [
+      24.9,
+      -10.95
+     ],
+     "size": [
+      0.5,
+      0.45
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      28.3,
+      -11.9
+     ]
+    },
+    {
+     "at": [
+      28.4,
+      -13.0
+     ]
+    },
+    {
+     "at": [
+      24.7,
+      -14.7
+     ]
+    },
+    {
+     "at": [
+      22.2,
+      -13.6
+     ]
+    },
+    {
+     "at": [
+      13.7,
+      -18.7
+     ]
+    },
+    {
+     "at": [
+      27.8,
+      -16.1
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Flat roof behind a red-brick parapet; rows of dark drainage seams on the southern half; newer dark patch in the north-east; roof terrace over the east end (s 31.7-35.2) with white railing, wooden floor, grey sofas and a long table; rooftop unit about 1.1 m wide at [17.3,-12.8], another at [16.9,-18.3]; thin metal awning frames on the street side at s 12-17 and s 28-31.7.",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-124818576",
+   "regions": [
+    {
+     "outline": [
+      [
+       12.5,
+       -20.9
+      ],
+      [
+       35.5,
+       -21.0
+      ],
+      [
+       35.5,
+       -25.9
+      ],
+      [
+       12.6,
+       -25.8
+      ]
+     ],
+     "colour": "#7f6b64",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      21.9,
+      -20.9
+     ],
+     "size": [
+      1.3,
+      0.6
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      18.4,
+      -21.6
+     ]
+    },
+    {
+     "at": [
+      18.3,
+      -22.8
+     ]
+    },
+    {
+     "at": [
+      20.0,
+      -22.4
+     ]
+    },
+    {
+     "at": [
+      21.4,
+      -22.6
+     ]
+    },
+    {
+     "at": [
+      22.4,
+      -22.6
+     ]
+    },
+    {
+     "at": [
+      18.0,
+      -24.1
+     ]
+    },
+    {
+     "at": [
+      19.3,
+      -24.1
+     ]
+    },
+    {
+     "at": [
+      22.2,
+      -24.9
+     ]
+    },
+    {
+     "at": [
+      23.0,
+      -24.9
+     ]
+    },
+    {
+     "at": [
+      23.8,
+      -24.9
+     ]
+    },
+    {
+     "at": [
+      27.5,
+      -23.4
+     ]
+    },
+    {
+     "at": [
+      28.7,
+      -23.4
+     ]
+    },
+    {
+     "at": [
+      29.8,
+      -23.4
+     ]
+    },
+    {
+     "at": [
+      27.8,
+      -21.5
+     ]
+    },
+    {
+     "at": [
+      15.6,
+      -22.3
+     ]
+    },
+    {
+     "at": [
+      15.6,
+      -24.2
+     ]
+    },
+    {
+     "at": [
+      32.0,
+      -22.4
+     ]
+    },
+    {
+     "at": [
+      32.0,
+      -24.2
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Flat reddish-brown roof with a white parapet cap all round, many kitchen vents, two raised rows of three round vents; curved white canopy over the back door at [36.0,-22.2].",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-124818575",
+   "regions": [
+    {
+     "outline": [
+      [
+       12.7,
+       -26.0
+      ],
+      [
+       28.6,
+       -26.0
+      ],
+      [
+       28.6,
+       -30.6
+      ],
+      [
+       12.8,
+       -30.7
+      ]
+     ],
+     "colour": "#86736b",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       12.8,
+       -30.7
+      ],
+      [
+       28.6,
+       -30.6
+      ],
+      [
+       28.6,
+       -35.5
+      ],
+      [
+       13.1,
+       -35.5
+      ]
+     ],
+     "colour": "#88847f",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      17.8,
+      -29.1
+     ],
+     "size": [
+      1.8,
+      0.8
+     ]
+    },
+    {
+     "at": [
+      17.7,
+      -32.1
+     ],
+     "size": [
+      1.9,
+      1.0
+     ]
+    },
+    {
+     "at": [
+      20.5,
+      -31.4
+     ],
+     "size": [
+      1.0,
+      0.7
+     ]
+    }
+   ],
+   "chimneys": [
+    {
+     "at": [
+      22.7,
+      -30.7
+     ],
+     "size": [
+      0.9,
+      0.6
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      21.6,
+      -32.7
+     ]
+    },
+    {
+     "at": [
+      15.8,
+      -33.3
+     ]
+    },
+    {
+     "at": [
+      19.7,
+      -33.3
+     ]
+    },
+    {
+     "at": [
+      24.4,
+      -33.4
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Two flat roofs in one: brown north half, grey south half; stair head box at [20.5,-30]; light well cut into the east side at [27,-30.8]; wooden decks with white fences behind, raised over the parked cars.",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-162042789",
+   "regions": [
+    {
+     "outline": [
+      [
+       11.6,
+       14.2
+      ],
+      [
+       16.3,
+       10.1
+      ],
+      [
+       24.3,
+       10.1
+      ],
+      [
+       24.3,
+       17.0
+      ],
+      [
+       11.6,
+       17.0
+      ]
+     ],
+     "colour": "#806f62",
+     "material": "gravel"
+    },
+    {
+     "outline": [
+      [
+       24.4,
+       10.1
+      ],
+      [
+       29.4,
+       10.1
+      ],
+      [
+       29.4,
+       14.8
+      ],
+      [
+       26.6,
+       14.8
+      ],
+      [
+       26.5,
+       17.0
+      ],
+      [
+       24.4,
+       17.0
+      ]
+     ],
+     "colour": "#8d8177",
+     "material": "gravel"
+    },
+    {
+     "outline": [
+      [
+       29.6,
+       10.2
+      ],
+      [
+       35.7,
+       10.2
+      ],
+      [
+       35.7,
+       15.9
+      ],
+      [
+       29.6,
+       15.9
+      ]
+     ],
+     "colour": "#8a675b",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      18.3,
+      11.2
+     ],
+     "size": [
+      0.8,
+      1.2
+     ],
+     "colour": "red brick"
+    },
+    {
+     "at": [
+      18.5,
+      9.8
+     ],
+     "size": [
+      0.5,
+      1.0
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      23.4,
+      14.3
+     ]
+    },
+    {
+     "at": [
+      19.5,
+      16.7
+     ]
+    },
+    {
+     "at": [
+      25.1,
+      15.0
+     ]
+    },
+    {
+     "at": [
+      27.8,
+      12.7
+     ]
+    },
+    {
+     "at": [
+      28.4,
+      10.7
+     ]
+    },
+    {
+     "at": [
+      13.2,
+      11.3
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Old gravel roof cut by low brick walls, with steel sign frames and pipes on the angled Mount Pleasant corner; square brick chimney at the street front; roof terrace over the east end (s 29.6-35.7) with a wooden pergola, grey sofas, a white table, pots and a white parapet; dark shop awnings over the sidewalk at s 26.7-29 and s 29.5-32.3.",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-162042787",
+   "regions": [
+    {
+     "outline": [
+      [
+       11.5,
+       23.2
+      ],
+      [
+       26.5,
+       23.1
+      ],
+      [
+       26.5,
+       17.6
+      ],
+      [
+       11.5,
+       17.6
+      ]
+     ],
+     "colour": "#9c8c7b",
+     "material": "gravel"
+    },
+    {
+     "outline": [
+      [
+       26.6,
+       22.7
+      ],
+      [
+       27.4,
+       22.7
+      ],
+      [
+       27.4,
+       18.5
+      ],
+      [
+       26.6,
+       18.5
+      ]
+     ],
+     "colour": "#77767a",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       27.5,
+       22.8
+      ],
+      [
+       34.4,
+       22.9
+      ],
+      [
+       34.4,
+       19.0
+      ],
+      [
+       27.5,
+       19.4
+      ]
+     ],
+     "colour": "#8b716a",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      24.7,
+      18.35
+     ],
+     "size": [
+      1.0,
+      0.5
+     ],
+     "colour": "white"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      28.1,
+      19.7
+     ]
+    },
+    {
+     "at": [
+      28.8,
+      19.4
+     ]
+    },
+    {
+     "at": [
+      24.8,
+      18.3
+     ]
+    },
+    {
+     "at": [
+      23.7,
+      22.9
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Tan gravel roof with long meandering cracks on the street half, lower smooth brown roof behind.",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-162042788",
+   "regions": [
+    {
+     "outline": [
+      [
+       11.5,
+       29.1
+      ],
+      [
+       28.8,
+       29.1
+      ],
+      [
+       28.8,
+       23.0
+      ],
+      [
+       27.3,
+       23.4
+      ],
+      [
+       11.5,
+       23.4
+      ]
+     ],
+     "colour": "#cfc6b4",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       29.0,
+       27.2
+      ],
+      [
+       34.4,
+       27.3
+      ],
+      [
+       34.4,
+       22.9
+      ],
+      [
+       29.0,
+       22.9
+      ]
+     ],
+     "colour": "#8b716a",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      21.0,
+      27.6
+     ],
+     "size": [
+      1.2,
+      1.7
+     ]
+    },
+    {
+     "at": [
+      22.2,
+      24.0
+     ],
+     "size": [
+      1.1,
+      1.3
+     ]
+    }
+   ],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      18.1,
+      24.9
+     ]
+    },
+    {
+     "at": [
+      20.3,
+      23.6
+     ]
+    },
+    {
+     "at": [
+      29.0,
+      24.3
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Cream-white membrane roof in front, low smooth brown roof behind; outside stair with white wall between s 29 and 34 at d 28.",
+   "source": "seen"
+  },
+  {
+   "address": "osm-way-162042791",
+   "regions": [
+    {
+     "outline": [
+      [
+       11.5,
+       35.0
+      ],
+      [
+       28.6,
+       35.0
+      ],
+      [
+       28.6,
+       29.5
+      ],
+      [
+       11.5,
+       29.5
+      ]
+     ],
+     "colour": "#53565e",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       33.0,
+       34.9
+      ],
+      [
+       35.3,
+       34.9
+      ],
+      [
+       35.3,
+       31.1
+      ],
+      [
+       33.0,
+       31.1
+      ]
+     ],
+     "colour": "#74736f",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      21.6,
+      33.5
+     ]
+    },
+    {
+     "at": [
+      34.9,
+      34.6
+     ]
+    },
+    {
+     "at": [
+      33.9,
+      31.4
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "Dark roof with rust-coloured staining at the back; very large white air-handling unit with looped duct at [18.4,31.8], about 3.4 by 4.5 m; white steel pergola grid over the back at s 28.7-32.8, d 29-35.",
+   "source": "seen"
+  }
+ ],
+ "road": [
+  {
+   "kind": "line",
+   "path": [
+    [
+     14.9,
+     -0.35
+    ],
+    [
+     25,
+     -0.45
+    ],
+    [
+     34.9,
+     -0.6
+    ]
+   ],
+   "colour": "yellow",
+   "source": "seen",
+   "note": "centre line, worn pale"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     0.4,
+     36
+    ],
+    [
+     0.95,
+     25
+    ],
+    [
+     1.35,
+     9.9
+    ]
+   ],
+   "colour": "yellow",
+   "source": "seen",
+   "note": "Mount Pleasant centre line"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     1.85,
+     -11.5
+    ],
+    [
+     2.3,
+     -29.5
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     2.3,
+     -31.1
+    ],
+    [
+     2.35,
+     -34.7
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     5.4,
+     -15.5
+    ],
+    [
+     5.5,
+     -19.2
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     5.6,
+     -24
+    ],
+    [
+     5.65,
+     -27
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     5.7,
+     -32
+    ],
+    [
+     5.75,
+     -35.6
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     3.75,
+     34.2
+    ],
+    [
+     3.95,
+     31.2
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     4.2,
+     25.5
+    ],
+    [
+     4.4,
+     22.3
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "path": [
+    [
+     4.6,
+     15.3
+    ],
+    [
+     4.7,
+     13.1
+    ]
+   ],
+   "colour": "white",
+   "source": "seen"
+  },
+  {
+   "kind": "line",
+   "outline": [
+    [
+     -0.2,
+     -17.6
+    ],
+    [
+     0.4,
+     -17.2
+    ],
+    [
+     1.1,
+     -17.5
+    ],
+    [
+     1.1,
+     -19.5
+    ],
+    [
+     0.8,
+     -19.5
+    ],
+    [
+     0.7,
+     -18.0
+    ],
+    [
+     0.35,
+     -18.6
+    ]
+   ],
+   "colour": "white",
+   "source": "seen",
+   "note": "left-turn arrow"
+  },
+  {
+   "kind": "sealed_crack",
+   "path": [
+    [
+     12.3,
+     2.8
+    ],
+    [
+     21.45,
+     2.75
+    ],
+    [
+     21.4,
+     0.7
+    ],
+    [
+     12.3,
+     0.75
+    ],
+    [
+     12.3,
+     2.8
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "saw cut of a traffic detector loop"
+  },
+  {
+   "kind": "sealed_crack",
+   "path": [
+    [
+     17.7,
+     3.8
+    ],
+    [
+     17.8,
+     2.75
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "lead-in of the detector loop"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     19.6,
+     1.6
+    ],
+    [
+     23.5,
+     1.55
+    ],
+    [
+     26.4,
+     1.35
+    ],
+    [
+     29.2,
+     1.35
+    ],
+    [
+     32.0,
+     1.3
+    ],
+    [
+     34.6,
+     1.05
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     26.8,
+     1.95
+    ],
+    [
+     28.7,
+     2.0
+    ],
+    [
+     30.4,
+     1.9
+    ],
+    [
+     31.3,
+     1.7
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     25.8,
+     -2.95
+    ],
+    [
+     29.0,
+     -2.9
+    ],
+    [
+     32.0,
+     -3.0
+    ],
+    [
+     35.2,
+     -2.95
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     24.0,
+     -3.5
+    ],
+    [
+     25.0,
+     -3.0
+    ],
+    [
+     26.0,
+     -3.2
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     24.3,
+     -4.0
+    ],
+    [
+     25.1,
+     -4.35
+    ],
+    [
+     26.0,
+     -4.2
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     15.6,
+     -4.0
+    ],
+    [
+     16.6,
+     -3.6
+    ],
+    [
+     17.4,
+     -3.8
+    ],
+    [
+     18.9,
+     -3.5
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     14.25,
+     3.9
+    ],
+    [
+     14.2,
+     0.3
+    ],
+    [
+     14.3,
+     -3.2
+    ],
+    [
+     14.25,
+     -4.9
+    ]
+   ],
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "sealed_crack",
+   "path": [
+    [
+     5.9,
+     35.5
+    ],
+    [
+     6.15,
+     31.5
+    ],
+    [
+     6.05,
+     28.5
+    ],
+    [
+     6.0,
+     25.0
+    ],
+    [
+     5.9,
+     22.4
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     5.2,
+     34
+    ],
+    [
+     5.35,
+     28
+    ],
+    [
+     5.5,
+     22
+    ],
+    [
+     5.6,
+     13
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     6.1,
+     4.5
+    ],
+    [
+     6.25,
+     -0.5
+    ],
+    [
+     6.35,
+     -6.6
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "path": [
+    [
+     6.1,
+     -19
+    ],
+    [
+     6.05,
+     -26
+    ],
+    [
+     6.35,
+     -36
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "manhole",
+   "at": [
+    11.2,
+    2.25
+   ],
+   "radius": 0.32,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "manhole",
+   "at": [
+    2.8,
+    22.6
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "manhole",
+   "at": [
+    1.7,
+    22.9
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    31.9,
+    0.5
+   ],
+   "radius": 0.15,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    27.6,
+    2.95
+   ],
+   "radius": 0.12,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    28.45,
+    2.85
+   ],
+   "radius": 0.12,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    17.8,
+    2.5
+   ],
+   "radius": 0.13,
+   "colour": "lighter",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    23.75,
+    1.6
+   ],
+   "radius": 0.28,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    29.6,
+    1.6
+   ],
+   "radius": 0.36,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    30.5,
+    1.85
+   ],
+   "radius": 0.35,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    30.9,
+    -3.9
+   ],
+   "radius": 0.5,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    25.0,
+    -3.7
+   ],
+   "radius": 0.7,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "at": [
+    27.7,
+    -2.2
+   ],
+   "radius": 0.25,
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "patch",
+   "outline": [
+    [
+     17.1,
+     -3.7
+    ],
+    [
+     18.4,
+     -3.6
+    ],
+    [
+     18.7,
+     -4.2
+    ],
+    [
+     17.3,
+     -4.3
+    ]
+   ],
+   "colour": "lighter",
+   "source": "seen"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     17.65,
+     5.5
+    ],
+    [
+     17.65,
+     3.75
+    ],
+    [
+     15.6,
+     3.9
+    ],
+    [
+     13.4,
+     4.6
+    ],
+    [
+     14.0,
+     6.1
+    ]
+   ],
+   "colour": "lighter",
+   "source": "seen",
+   "note": "new pale concrete of the corner ramp"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     9.9,
+     9.0
+    ],
+    [
+     10.4,
+     9.0
+    ],
+    [
+     11.3,
+     7.0
+    ],
+    [
+     13.6,
+     5.3
+    ],
+    [
+     13.35,
+     4.6
+    ],
+    [
+     11.0,
+     6.3
+    ],
+    [
+     10.1,
+     7.7
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen",
+   "note": "reddish brick strip behind the curved curb"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     17.4,
+     8.4
+    ],
+    [
+     18.6,
+     8.4
+    ],
+    [
+     18.6,
+     7.2
+    ],
+    [
+     17.4,
+     7.2
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "at": [
+    23.0,
+    8.5
+   ],
+   "radius": 0.45,
+   "colour": "darker",
+   "source": "seen",
+   "note": "square iron hatch in the pavement"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "outline": [
+    [
+     28.0,
+     -5.1
+    ],
+    [
+     31.4,
+     -5.1
+    ],
+    [
+     31.4,
+     -6.7
+    ],
+    [
+     28.0,
+     -6.7
+    ]
+   ],
+   "colour": "lighter",
+   "source": "seen"
+  },
+  {
+   "kind": "catch_basin",
+   "at": [
+    24.2,
+    -4.65
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "catch_basin",
+   "at": [
+    22.6,
+    3.55
+   ],
+   "radius": 0.3,
+   "colour": "darker",
+   "source": "guess"
+  },
+  {
+   "kind": "rough_edge",
+   "path": [
+    [
+     15.2,
+     -4.9
+    ],
+    [
+     22,
+     -4.85
+    ],
+    [
+     31.4,
+     -4.9
+    ]
+   ],
+   "colour": "darker",
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -8.53,
+     8.11
+    ],
+    [
+     -8.62,
+     5.54
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -7.29,
+     8.13
+    ],
+    [
+     -7.39,
+     5.56
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -6.05,
+     8.16
+    ],
+    [
+     -6.15,
+     5.59
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -4.81,
+     8.19
+    ],
+    [
+     -4.91,
+     5.62
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -3.57,
+     8.22
+    ],
+    [
+     -3.67,
+     5.65
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -2.34,
+     8.25
+    ],
+    [
+     -2.43,
+     5.68
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -1.1,
+     8.27
+    ],
+    [
+     -1.2,
+     5.7
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     0.14,
+     8.3
+    ],
+    [
+     0.04,
+     5.73
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     1.38,
+     8.33
+    ],
+    [
+     1.28,
+     5.76
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     2.62,
+     8.36
+    ],
+    [
+     2.52,
+     5.79
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     3.86,
+     8.39
+    ],
+    [
+     3.76,
+     5.82
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     5.09,
+     8.41
+    ],
+    [
+     5.0,
+     5.84
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     6.33,
+     8.44
+    ],
+    [
+     6.23,
+     5.87
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     7.57,
+     8.47
+    ],
+    [
+     7.47,
+     5.9
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.58,
+     4.4
+    ],
+    [
+     13.37,
+     4.35
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.58,
+     3.2
+    ],
+    [
+     13.37,
+     3.15
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.58,
+     2.0
+    ],
+    [
+     13.37,
+     1.95
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.58,
+     0.8
+    ],
+    [
+     13.37,
+     0.75
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.58,
+     -0.39
+    ],
+    [
+     13.36,
+     -0.45
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.57,
+     -1.59
+    ],
+    [
+     13.36,
+     -1.65
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.57,
+     -2.79
+    ],
+    [
+     13.36,
+     -2.85
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.57,
+     -3.99
+    ],
+    [
+     13.36,
+     -4.05
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.57,
+     -5.19
+    ],
+    [
+     13.36,
+     -5.25
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     10.57,
+     -6.39
+    ],
+    [
+     13.35,
+     -6.45
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -8.25,
+     -7.55
+    ],
+    [
+     -8.35,
+     -10.12
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -6.98,
+     -7.55
+    ],
+    [
+     -7.07,
+     -10.12
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -5.71,
+     -7.55
+    ],
+    [
+     -5.8,
+     -10.12
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -4.43,
+     -7.54
+    ],
+    [
+     -4.53,
+     -10.11
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -3.16,
+     -7.54
+    ],
+    [
+     -3.26,
+     -10.11
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -1.89,
+     -7.54
+    ],
+    [
+     -1.99,
+     -10.11
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -0.62,
+     -7.54
+    ],
+    [
+     -0.72,
+     -10.1
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     0.65,
+     -7.53
+    ],
+    [
+     0.55,
+     -10.1
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     1.92,
+     -7.53
+    ],
+    [
+     1.82,
+     -10.1
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     3.19,
+     -7.53
+    ],
+    [
+     3.09,
+     -10.1
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     4.46,
+     -7.52
+    ],
+    [
+     4.37,
+     -10.09
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     5.73,
+     -7.52
+    ],
+    [
+     5.64,
+     -10.09
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     7.01,
+     -7.52
+    ],
+    [
+     6.91,
+     -10.09
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     8.28,
+     -7.52
+    ],
+    [
+     8.18,
+     -10.09
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.49,
+     3.37
+    ],
+    [
+     -10.8,
+     3.34
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.45,
+     2.08
+    ],
+    [
+     -10.76,
+     2.06
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.41,
+     0.8
+    ],
+    [
+     -10.72,
+     0.77
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.37,
+     -0.49
+    ],
+    [
+     -10.68,
+     -0.52
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.33,
+     -1.78
+    ],
+    [
+     -10.64,
+     -1.81
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.29,
+     -3.06
+    ],
+    [
+     -10.6,
+     -3.09
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.25,
+     -4.35
+    ],
+    [
+     -10.56,
+     -4.38
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "crosswalk",
+   "colour": "white",
+   "path": [
+    [
+     -13.22,
+     -5.64
+    ],
+    [
+     -10.52,
+     -5.67
+    ]
+   ],
+   "width": 0.6,
+   "source": "seen"
+  },
+  {
+   "kind": "stop_line",
+   "colour": "white",
+   "path": [
+    [
+     -9.36,
+     9.59
+    ],
+    [
+     1.25,
+     9.62
+    ]
+   ],
+   "width": 0.5,
+   "source": "seen"
+  },
+  {
+   "kind": "stop_line",
+   "colour": "white",
+   "path": [
+    [
+     14.52,
+     3.61
+    ],
+    [
+     14.58,
+     -0.25
+    ]
+   ],
+   "width": 0.5,
+   "source": "seen"
+  },
+  {
+   "kind": "stop_line",
+   "colour": "white",
+   "path": [
+    [
+     1.65,
+     -11.16
+    ],
+    [
+     10.57,
+     -11.17
+    ]
+   ],
+   "width": 0.5,
+   "source": "seen"
+  },
+  {
+   "kind": "stop_line",
+   "colour": "white",
+   "path": [
+    [
+     -14.16,
+     -1.22
+    ],
+    [
+     -14.18,
+     -5.37
+    ]
+   ],
+   "width": 0.5,
+   "source": "seen"
+  }
+ ],
+ "notes": [
+  {
+   "address": "252-258",
+   "text": "Two-storey row of shops on an angled corner lot. The front stands at the wide concrete sidewalk without any garden; red brick with a pale cornice, sign boards above large shop windows, dark awnings at the east end, roof terrace with pergola on top. Dense overhead wires in front."
+  },
+  {
+   "address": "303-305",
+   "text": "Two-storey corner shop building in red brick with a pale stone coping, thin metal awning frames, fenced sidewalk patio (s 26-32) and a roof terrace above the back end. The front is in shade most of the day."
+  },
+  {
+   "address": "osm-way-124818576",
+   "text": "Commercial building with service door, canopy and bins on the lane side at s 36; kitchen vents on the roof."
+  },
+  {
+   "address": "intersection",
+   "text": "Signalised intersection: ladder crosswalks on the north, south and east legs, stop line and vehicle detector loop at s 12-21, bright new concrete ramp with a reddish brick strip on the north-east corner. No trees on the Mount Pleasant sidewalks."
+  }
+ ]
+}

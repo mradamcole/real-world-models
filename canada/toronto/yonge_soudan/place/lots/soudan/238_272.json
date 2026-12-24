@@ -1,0 +1,6600 @@
+{
+ "paving": [
+  {
+   "kind": "driveway",
+   "material": "concrete",
+   "colour": "#cdc0ae",
+   "condition": "worn",
+   "outline": [
+    [
+     239.0,
+     3.7
+    ],
+    [
+     239.7,
+     3.7
+    ],
+    [
+     239.75,
+     13.4
+    ],
+    [
+     239.3,
+     13.4
+    ]
+   ],
+   "address": "328,330",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "concrete",
+   "colour": "#cdc0ae",
+   "condition": "worn",
+   "outline": [
+    [
+     240.6,
+     3.7
+    ],
+    [
+     241.2,
+     3.7
+    ],
+    [
+     241.2,
+     11.0
+    ],
+    [
+     240.7,
+     11.9
+    ]
+   ],
+   "address": "328,330",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#d6c9b4",
+   "condition": "worn",
+   "outline": [
+    [
+     244.6,
+     5.2
+    ],
+    [
+     245.45,
+     5.2
+    ],
+    [
+     245.45,
+     9.8
+    ],
+    [
+     245.75,
+     10.9
+    ],
+    [
+     245.7,
+     11.7
+    ],
+    [
+     244.6,
+     11.7
+    ],
+    [
+     244.65,
+     9.5
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#d9ccb7",
+   "condition": "worn",
+   "outline": [
+    [
+     246.15,
+     5.2
+    ],
+    [
+     246.9,
+     5.2
+    ],
+    [
+     246.9,
+     11.7
+    ],
+    [
+     246.0,
+     11.7
+    ],
+    [
+     246.1,
+     10.5
+    ]
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "asphalt",
+   "colour": "#8d8780",
+   "condition": "worn",
+   "outline": [
+    [
+     246.95,
+     3.7
+    ],
+    [
+     250.2,
+     3.7
+    ],
+    [
+     250.2,
+     11.1
+    ],
+    [
+     246.95,
+     11.1
+    ]
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#6c625c",
+   "condition": "worn",
+   "outline": [
+    [
+     241.0,
+     26.0
+    ],
+    [
+     244.8,
+     26.0
+    ],
+    [
+     244.8,
+     28.7
+    ],
+    [
+     241.0,
+     28.7
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#756a62",
+   "condition": "worn",
+   "outline": [
+    [
+     245.4,
+     26.0
+    ],
+    [
+     250.4,
+     26.0
+    ],
+    [
+     250.4,
+     28.6
+    ],
+    [
+     245.4,
+     28.6
+    ]
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#c4ad8c",
+   "condition": "worn",
+   "outline": [
+    [
+     241.1,
+     28.75
+    ],
+    [
+     244.5,
+     28.75
+    ],
+    [
+     244.5,
+     29.2
+    ],
+    [
+     241.1,
+     29.2
+    ]
+   ],
+   "address": "330",
+   "source": "seen",
+   "description": "sunlit edge step along the deck"
+  },
+  {
+   "kind": "patio",
+   "material": "interlock",
+   "colour": "#94817a",
+   "condition": "worn",
+   "outline": [
+    [
+     245.9,
+     28.7
+    ],
+    [
+     250.2,
+     28.7
+    ],
+    [
+     250.0,
+     30.6
+    ],
+    [
+     247.0,
+     30.6
+    ],
+    [
+     247.0,
+     34.0
+    ],
+    [
+     245.9,
+     34.0
+    ]
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "concrete",
+   "colour": "#bdae9a",
+   "condition": "cracked",
+   "outline": [
+    [
+     250.25,
+     3.7
+    ],
+    [
+     253.3,
+     3.7
+    ],
+    [
+     253.3,
+     9.4
+    ],
+    [
+     252.4,
+     10.0
+    ],
+    [
+     251.3,
+     11.0
+    ],
+    [
+     250.95,
+     13.0
+    ],
+    [
+     250.4,
+     13.0
+    ]
+   ],
+   "address": "332,334",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#a69b8d",
+   "condition": "stained",
+   "outline": [
+    [
+     250.9,
+     13.0
+    ],
+    [
+     252.2,
+     13.0
+    ],
+    [
+     252.0,
+     26.0
+    ],
+    [
+     250.8,
+     26.0
+    ]
+   ],
+   "address": "332,334",
+   "source": "guess"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#dccfba",
+   "condition": "worn",
+   "outline": [
+    [
+     255.8,
+     5.2
+    ],
+    [
+     256.7,
+     5.2
+    ],
+    [
+     256.7,
+     11.7
+    ],
+    [
+     255.75,
+     11.7
+    ]
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "flagstone",
+   "colour": "#cdbfa8",
+   "condition": "worn",
+   "outline": [
+    [
+     253.7,
+     9.25
+    ],
+    [
+     255.8,
+     9.2
+    ],
+    [
+     255.8,
+     8.15
+    ],
+    [
+     254.4,
+     8.2
+    ]
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "brick",
+   "colour": "#98776a",
+   "condition": "worn",
+   "outline": [
+    [
+     256.72,
+     5.25
+    ],
+    [
+     257.12,
+     5.25
+    ],
+    [
+     257.12,
+     11.6
+    ],
+    [
+     256.72,
+     11.6
+    ]
+   ],
+   "address": "334,336",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#d9ccb6",
+   "condition": "worn",
+   "outline": [
+    [
+     257.15,
+     5.2
+    ],
+    [
+     258.05,
+     5.2
+    ],
+    [
+     258.15,
+     11.7
+    ],
+    [
+     257.15,
+     11.7
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "concrete",
+   "colour": "#bfae99",
+   "condition": "stained",
+   "outline": [
+    [
+     259.6,
+     3.7
+    ],
+    [
+     262.0,
+     3.7
+    ],
+    [
+     262.0,
+     10.9
+    ],
+    [
+     259.6,
+     10.9
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#c6a785",
+   "condition": "worn",
+   "outline": [
+    [
+     258.2,
+     28.9
+    ],
+    [
+     259.7,
+     28.9
+    ],
+    [
+     259.7,
+     30.6
+    ],
+    [
+     258.2,
+     30.6
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#625d5c",
+   "condition": "worn",
+   "outline": [
+    [
+     259.8,
+     26.0
+    ],
+    [
+     262.9,
+     26.0
+    ],
+    [
+     262.9,
+     30.4
+    ],
+    [
+     259.8,
+     30.4
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#c4b39c",
+   "condition": "worn",
+   "outline": [
+    [
+     266.9,
+     5.2
+    ],
+    [
+     267.8,
+     5.2
+    ],
+    [
+     267.9,
+     10.6
+    ],
+    [
+     268.0,
+     11.6
+    ],
+    [
+     266.4,
+     11.6
+    ],
+    [
+     266.5,
+     10.9
+    ],
+    [
+     267.0,
+     10.6
+    ]
+   ],
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "kind": "walkway",
+   "material": "flagstone",
+   "colour": "#a99681",
+   "condition": "worn",
+   "outline": [
+    [
+     262.4,
+     10.2
+    ],
+    [
+     264.0,
+     10.2
+    ],
+    [
+     264.0,
+     10.9
+    ],
+    [
+     262.2,
+     11.4
+    ]
+   ],
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "interlock",
+   "colour": "#b7a07f",
+   "condition": "worn",
+   "outline": [
+    [
+     268.2,
+     10.15
+    ],
+    [
+     270.8,
+     10.2
+    ],
+    [
+     271.3,
+     9.1
+    ],
+    [
+     272.2,
+     9.1
+    ],
+    [
+     272.4,
+     9.6
+    ],
+    [
+     271.8,
+     10.9
+    ],
+    [
+     268.2,
+     10.9
+    ]
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#cdb8a0",
+   "condition": "worn",
+   "outline": [
+    [
+     268.35,
+     10.9
+    ],
+    [
+     269.6,
+     10.9
+    ],
+    [
+     269.1,
+     11.6
+    ],
+    [
+     268.4,
+     11.6
+    ]
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "concrete",
+   "colour": "#7b706b",
+   "condition": "stained",
+   "outline": [
+    [
+     268.5,
+     26.5
+    ],
+    [
+     271.9,
+     26.5
+    ],
+    [
+     271.9,
+     28.6
+    ],
+    [
+     268.5,
+     28.6
+    ]
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "interlock",
+   "colour": "#84786d",
+   "condition": "worn",
+   "outline": [
+    [
+     264.0,
+     30.6
+    ],
+    [
+     268.0,
+     30.6
+    ],
+    [
+     268.0,
+     33.0
+    ],
+    [
+     264.0,
+     33.0
+    ]
+   ],
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#6b5f58",
+   "condition": "worn",
+   "outline": [
+    [
+     237.1,
+     -29.7
+    ],
+    [
+     240.4,
+     -29.7
+    ],
+    [
+     240.4,
+     -32.2
+    ],
+    [
+     237.1,
+     -32.2
+    ]
+   ],
+   "address": "389",
+   "source": "seen"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "concrete",
+   "colour": "#b8a791",
+   "condition": "worn",
+   "outline": [
+    [
+     247.45,
+     -5.0
+    ],
+    [
+     250.25,
+     -5.0
+    ],
+    [
+     250.25,
+     -12.9
+    ],
+    [
+     247.9,
+     -12.7
+    ]
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "flagstone",
+   "colour": "#a3998c",
+   "condition": "cracked",
+   "outline": [
+    [
+     244.2,
+     -6.95
+    ],
+    [
+     245.2,
+     -6.95
+    ],
+    [
+     245.3,
+     -11.0
+    ],
+    [
+     245.2,
+     -14.9
+    ],
+    [
+     244.2,
+     -14.9
+    ],
+    [
+     244.3,
+     -11.0
+    ]
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "kind": "walkway",
+   "material": "brick",
+   "colour": "#b8795a",
+   "condition": "worn",
+   "outline": [
+    [
+     249.3,
+     -13.2
+    ],
+    [
+     250.2,
+     -13.4
+    ],
+    [
+     250.2,
+     -14.2
+    ],
+    [
+     249.3,
+     -14.2
+    ]
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#c9b397",
+   "condition": "worn",
+   "outline": [
+    [
+     247.4,
+     -13.3
+    ],
+    [
+     248.4,
+     -13.8
+    ],
+    [
+     248.4,
+     -14.4
+    ],
+    [
+     247.4,
+     -14.1
+    ]
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "asphalt",
+   "colour": "#77726f",
+   "condition": "cracked",
+   "outline": [
+    [
+     247.3,
+     -14.4
+    ],
+    [
+     248.9,
+     -14.4
+    ],
+    [
+     248.7,
+     -24.8
+    ],
+    [
+     248.6,
+     -27.4
+    ],
+    [
+     247.5,
+     -28.2
+    ],
+    [
+     247.0,
+     -24.8
+    ]
+   ],
+   "address": "391,395",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "gravel",
+   "colour": "#b79e78",
+   "condition": "worn",
+   "outline": [
+    [
+     246.75,
+     -25.2
+    ],
+    [
+     247.1,
+     -25.2
+    ],
+    [
+     247.5,
+     -28.0
+    ],
+    [
+     248.2,
+     -28.8
+    ],
+    [
+     247.9,
+     -30.0
+    ],
+    [
+     248.5,
+     -31.4
+    ],
+    [
+     247.8,
+     -31.8
+    ],
+    [
+     246.3,
+     -30.2
+    ]
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "interlock",
+   "colour": "#7d766f",
+   "condition": "stained",
+   "outline": [
+    [
+     242.2,
+     -32.5
+    ],
+    [
+     246.2,
+     -32.5
+    ],
+    [
+     246.2,
+     -36.0
+    ],
+    [
+     242.2,
+     -36.0
+    ]
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "kind": "parking_pad",
+   "material": "concrete",
+   "colour": "#b5a48d",
+   "condition": "patched",
+   "outline": [
+    [
+     250.3,
+     -5.0
+    ],
+    [
+     253.2,
+     -5.0
+    ],
+    [
+     253.35,
+     -11.6
+    ],
+    [
+     253.1,
+     -13.7
+    ],
+    [
+     250.4,
+     -13.2
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "brick",
+   "colour": "#ad8c79",
+   "condition": "worn",
+   "outline": [
+    [
+     250.27,
+     -7.1
+    ],
+    [
+     250.55,
+     -7.1
+    ],
+    [
+     250.55,
+     -13.1
+    ],
+    [
+     250.27,
+     -13.1
+    ]
+   ],
+   "address": "391,395",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#8f8984",
+   "condition": "worn",
+   "outline": [
+    [
+     251.9,
+     -13.6
+    ],
+    [
+     253.1,
+     -13.8
+    ],
+    [
+     253.3,
+     -17.4
+    ],
+    [
+     252.3,
+     -17.4
+    ],
+    [
+     251.9,
+     -15.0
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "kind": "patio",
+   "material": "wood",
+   "colour": "#b99a7c",
+   "condition": "worn",
+   "outline": [
+    [
+     249.2,
+     -29.8
+    ],
+    [
+     250.1,
+     -29.8
+    ],
+    [
+     250.3,
+     -31.7
+    ],
+    [
+     251.6,
+     -31.8
+    ],
+    [
+     251.6,
+     -32.8
+    ],
+    [
+     250.2,
+     -32.8
+    ],
+    [
+     249.3,
+     -31.6
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "interlock",
+   "colour": "#a28f7e",
+   "condition": "worn",
+   "outline": [
+    [
+     255.95,
+     -5.0
+    ],
+    [
+     259.5,
+     -5.0
+    ],
+    [
+     259.4,
+     -14.3
+    ],
+    [
+     259.4,
+     -17.2
+    ],
+    [
+     256.0,
+     -17.2
+    ]
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#d3c2a4",
+   "condition": "worn",
+   "outline": [
+    [
+     255.3,
+     -12.1
+    ],
+    [
+     255.9,
+     -12.1
+    ],
+    [
+     255.9,
+     -14.0
+    ],
+    [
+     255.4,
+     -13.8
+    ]
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "interlock",
+   "colour": "#8c8783",
+   "condition": "new",
+   "outline": [
+    [
+     259.5,
+     -13.75
+    ],
+    [
+     266.5,
+     -13.75
+    ],
+    [
+     266.5,
+     -15.3
+    ],
+    [
+     259.5,
+     -15.3
+    ]
+   ],
+   "address": "397,399",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#8a817c",
+   "condition": "new",
+   "outline": [
+    [
+     259.8,
+     -15.3
+    ],
+    [
+     261.5,
+     -15.3
+    ],
+    [
+     261.5,
+     -18.6
+    ],
+    [
+     259.8,
+     -18.6
+    ]
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "kind": "walkway",
+   "material": "concrete",
+   "colour": "#7d7e7c",
+   "condition": "new",
+   "outline": [
+    [
+     263.5,
+     -15.3
+    ],
+    [
+     265.4,
+     -15.3
+    ],
+    [
+     265.4,
+     -16.8
+    ],
+    [
+     263.5,
+     -16.8
+    ]
+   ],
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "kind": "driveway",
+   "material": "interlock",
+   "colour": "#a48f80",
+   "condition": "worn",
+   "outline": [
+    [
+     266.6,
+     -5.0
+    ],
+    [
+     269.5,
+     -5.0
+    ],
+    [
+     269.5,
+     -17.0
+    ],
+    [
+     266.0,
+     -17.0
+    ],
+    [
+     266.6,
+     -13.7
+    ]
+   ],
+   "address": "399",
+   "source": "seen"
+  }
+ ],
+ "beds": [
+  {
+   "style": "planted",
+   "flowers": 0.45,
+   "edging": "timber",
+   "outline": [
+    [
+     241.2,
+     5.4
+    ],
+    [
+     241.45,
+     5.4
+    ],
+    [
+     241.5,
+     10.8
+    ],
+    [
+     241.25,
+     10.8
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.3,
+   "edging": "stones",
+   "outline": [
+    [
+     241.3,
+     11.0
+    ],
+    [
+     243.0,
+     11.0
+    ],
+    [
+     243.9,
+     10.0
+    ],
+    [
+     244.6,
+     9.6
+    ],
+    [
+     244.6,
+     11.7
+    ],
+    [
+     241.3,
+     11.7
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.5,
+   "edging": "concrete",
+   "outline": [
+    [
+     247.05,
+     11.15
+    ],
+    [
+     250.2,
+     11.15
+    ],
+    [
+     250.2,
+     11.75
+    ],
+    [
+     247.05,
+     11.75
+    ]
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     241.9,
+     34.4
+    ],
+    [
+     243.4,
+     33.0
+    ],
+    [
+     244.6,
+     31.0
+    ],
+    [
+     245.7,
+     31.2
+    ],
+    [
+     245.8,
+     34.5
+    ],
+    [
+     243.8,
+     36.0
+    ],
+    [
+     241.5,
+     36.0
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     252.2,
+     11.75
+    ],
+    [
+     255.65,
+     11.75
+    ],
+    [
+     255.6,
+     9.6
+    ],
+    [
+     255.2,
+     9.3
+    ],
+    [
+     253.8,
+     9.3
+    ],
+    [
+     252.4,
+     10.4
+    ]
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.35,
+   "edging": "stones",
+   "outline": [
+    [
+     253.4,
+     5.3
+    ],
+    [
+     255.75,
+     5.3
+    ],
+    [
+     255.8,
+     8.05
+    ],
+    [
+     254.3,
+     8.1
+    ],
+    [
+     253.6,
+     9.0
+    ],
+    [
+     253.4,
+     8.8
+    ]
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "style": "rocks",
+   "flowers": 0.3,
+   "edging": "bricks",
+   "outline": [
+    [
+     258.1,
+     5.25
+    ],
+    [
+     259.5,
+     5.25
+    ],
+    [
+     259.5,
+     6.2
+    ],
+    [
+     258.1,
+     6.2
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.35,
+   "edging": "timber",
+   "outline": [
+    [
+     258.2,
+     11.2
+    ],
+    [
+     261.9,
+     11.1
+    ],
+    [
+     261.9,
+     11.75
+    ],
+    [
+     258.2,
+     11.75
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     251.6,
+     27.4
+    ],
+    [
+     254.6,
+     27.3
+    ],
+    [
+     254.4,
+     31.2
+    ],
+    [
+     251.7,
+     31.2
+    ]
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     262.15,
+     5.3
+    ],
+    [
+     264.6,
+     5.3
+    ],
+    [
+     264.3,
+     10.2
+    ],
+    [
+     262.3,
+     10.9
+    ]
+   ],
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.2,
+   "edging": "stones",
+   "outline": [
+    [
+     264.6,
+     5.3
+    ],
+    [
+     266.8,
+     5.3
+    ],
+    [
+     266.9,
+     10.4
+    ],
+    [
+     264.4,
+     10.7
+    ]
+   ],
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.35,
+   "edging": "stones",
+   "outline": [
+    [
+     268.0,
+     5.4
+    ],
+    [
+     271.7,
+     5.4
+    ],
+    [
+     271.6,
+     7.8
+    ],
+    [
+     271.2,
+     9.1
+    ],
+    [
+     270.7,
+     10.1
+    ],
+    [
+     268.2,
+     10.1
+    ],
+    [
+     268.0,
+     7.5
+    ]
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.05,
+   "edging": "none",
+   "outline": [
+    [
+     269.7,
+     11.05
+    ],
+    [
+     271.9,
+     11.05
+    ],
+    [
+     272.2,
+     11.6
+    ],
+    [
+     269.6,
+     11.6
+    ]
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.1,
+   "edging": "none",
+   "outline": [
+    [
+     238.4,
+     -7.2
+    ],
+    [
+     241.9,
+     -7.2
+    ],
+    [
+     241.9,
+     -10.6
+    ],
+    [
+     238.6,
+     -10.4
+    ]
+   ],
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.4,
+   "edging": "bricks",
+   "outline": [
+    [
+     238.3,
+     -10.6
+    ],
+    [
+     241.9,
+     -10.8
+    ],
+    [
+     241.9,
+     -14.8
+    ],
+    [
+     238.3,
+     -14.8
+    ]
+   ],
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.05,
+   "edging": "stones",
+   "outline": [
+    [
+     242.1,
+     -7.2
+    ],
+    [
+     244.1,
+     -7.2
+    ],
+    [
+     244.1,
+     -14.8
+    ],
+    [
+     242.1,
+     -14.8
+    ]
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     245.4,
+     -7.2
+    ],
+    [
+     247.4,
+     -7.2
+    ],
+    [
+     247.4,
+     -14.7
+    ],
+    [
+     245.4,
+     -14.8
+    ]
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.6,
+   "edging": "none",
+   "outline": [
+    [
+     253.3,
+     -11.9
+    ],
+    [
+     255.3,
+     -11.9
+    ],
+    [
+     255.3,
+     -14.3
+    ],
+    [
+     253.4,
+     -14.3
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "style": "overgrown",
+   "flowers": 0.3,
+   "edging": "none",
+   "outline": [
+    [
+     253.4,
+     -14.4
+    ],
+    [
+     255.6,
+     -14.4
+    ],
+    [
+     255.6,
+     -17.4
+    ],
+    [
+     253.8,
+     -17.4
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "style": "mulch",
+   "flowers": 0.1,
+   "edging": "stones",
+   "outline": [
+    [
+     262.9,
+     -8.2
+    ],
+    [
+     264.1,
+     -8.2
+    ],
+    [
+     264.6,
+     -9.0
+    ],
+    [
+     264.2,
+     -10.0
+    ],
+    [
+     263.2,
+     -10.1
+    ],
+    [
+     262.6,
+     -9.2
+    ]
+   ],
+   "address": "397,399",
+   "source": "guess"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.2,
+   "edging": "none",
+   "outline": [
+    [
+     259.6,
+     -12.75
+    ],
+    [
+     266.4,
+     -12.75
+    ],
+    [
+     266.4,
+     -13.7
+    ],
+    [
+     259.6,
+     -13.7
+    ]
+   ],
+   "address": "397,399",
+   "source": "seen"
+  },
+  {
+   "style": "groundcover",
+   "flowers": 0.05,
+   "edging": "concrete",
+   "outline": [
+    [
+     269.6,
+     -7.1
+    ],
+    [
+     270.1,
+     -7.1
+    ],
+    [
+     270.1,
+     -15.5
+    ],
+    [
+     269.6,
+     -15.5
+    ]
+   ],
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "style": "planted",
+   "flowers": 0.35,
+   "edging": "none",
+   "outline": [
+    [
+     270.2,
+     -7.1
+    ],
+    [
+     273.4,
+     -7.1
+    ],
+    [
+     273.4,
+     -9.4
+    ],
+    [
+     270.2,
+     -9.4
+    ]
+   ],
+   "address": "403",
+   "source": "seen"
+  }
+ ],
+ "lawns": [
+  {
+   "condition": "weedy",
+   "outline": [
+    [
+     239.75,
+     5.3
+    ],
+    [
+     240.6,
+     5.3
+    ],
+    [
+     240.65,
+     12.8
+    ],
+    [
+     239.8,
+     13.2
+    ]
+   ],
+   "address": "328,330",
+   "source": "seen"
+  },
+  {
+   "condition": "lush",
+   "outline": [
+    [
+     241.4,
+     5.3
+    ],
+    [
+     244.55,
+     5.3
+    ],
+    [
+     244.6,
+     9.6
+    ],
+    [
+     243.9,
+     10.1
+    ],
+    [
+     243.0,
+     11.0
+    ],
+    [
+     241.4,
+     10.9
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     245.5,
+     5.3
+    ],
+    [
+     246.1,
+     5.3
+    ],
+    [
+     246.1,
+     11.0
+    ],
+    [
+     245.85,
+     11.2
+    ],
+    [
+     245.5,
+     9.8
+    ]
+   ],
+   "address": "330,332",
+   "source": "seen"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     240.2,
+     29.3
+    ],
+    [
+     244.5,
+     29.3
+    ],
+    [
+     244.6,
+     31.0
+    ],
+    [
+     243.4,
+     33.0
+    ],
+    [
+     241.6,
+     34.6
+    ],
+    [
+     240.2,
+     35.6
+    ]
+   ],
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     258.15,
+     6.3
+    ],
+    [
+     259.5,
+     6.3
+    ],
+    [
+     259.5,
+     11.0
+    ],
+    [
+     258.2,
+     11.0
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     251.6,
+     31.3
+    ],
+    [
+     255.0,
+     31.3
+    ],
+    [
+     255.0,
+     36.0
+    ],
+    [
+     251.6,
+     36.0
+    ]
+   ],
+   "address": "334",
+   "source": "guess"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     257.8,
+     30.8
+    ],
+    [
+     259.8,
+     30.8
+    ],
+    [
+     259.9,
+     32.9
+    ],
+    [
+     261.7,
+     33.1
+    ],
+    [
+     261.8,
+     35.2
+    ],
+    [
+     258.8,
+     34.4
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "condition": "weedy",
+   "outline": [
+    [
+     262.6,
+     33.0
+    ],
+    [
+     268.0,
+     33.0
+    ],
+    [
+     268.0,
+     36.0
+    ],
+    [
+     262.0,
+     36.0
+    ]
+   ],
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "condition": "patchy",
+   "outline": [
+    [
+     268.4,
+     29.0
+    ],
+    [
+     271.9,
+     29.0
+    ],
+    [
+     271.9,
+     33.0
+    ],
+    [
+     268.4,
+     33.0
+    ]
+   ],
+   "address": "340",
+   "source": "guess"
+  },
+  {
+   "condition": "patchy",
+   "outline": [
+    [
+     237.1,
+     -32.4
+    ],
+    [
+     241.7,
+     -32.6
+    ],
+    [
+     241.7,
+     -36.0
+    ],
+    [
+     237.1,
+     -36.0
+    ]
+   ],
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     253.5,
+     -7.05
+    ],
+    [
+     254.85,
+     -7.05
+    ],
+    [
+     254.85,
+     -11.7
+    ],
+    [
+     253.9,
+     -11.6
+    ],
+    [
+     253.4,
+     -10.6
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "condition": "patchy",
+   "outline": [
+    [
+     250.5,
+     -30.0
+    ],
+    [
+     253.0,
+     -30.0
+    ],
+    [
+     253.0,
+     -32.0
+    ],
+    [
+     254.8,
+     -32.0
+    ],
+    [
+     254.8,
+     -36.0
+    ],
+    [
+     249.5,
+     -36.0
+    ],
+    [
+     249.5,
+     -33.2
+    ],
+    [
+     252.8,
+     -33.4
+    ],
+    [
+     251.8,
+     -31.6
+    ],
+    [
+     250.4,
+     -31.5
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "condition": "dry",
+   "outline": [
+    [
+     255.05,
+     -7.05
+    ],
+    [
+     255.85,
+     -7.05
+    ],
+    [
+     255.85,
+     -11.9
+    ],
+    [
+     255.05,
+     -11.9
+    ]
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     259.7,
+     -7.05
+    ],
+    [
+     262.9,
+     -7.05
+    ],
+    [
+     262.9,
+     -12.7
+    ],
+    [
+     261.0,
+     -12.7
+    ],
+    [
+     259.7,
+     -12.2
+    ]
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "condition": "average",
+   "outline": [
+    [
+     262.9,
+     -7.05
+    ],
+    [
+     266.5,
+     -7.05
+    ],
+    [
+     266.5,
+     -12.6
+    ],
+    [
+     262.9,
+     -12.7
+    ]
+   ],
+   "address": "399",
+   "source": "seen"
+  }
+ ],
+ "hedges": [
+  {
+   "kind": "leafy",
+   "clipped": true,
+   "width": 0.7,
+   "height": 0.9,
+   "colour": "#c3c252",
+   "path": [
+    [
+     263.2,
+     11.3
+    ],
+    [
+     266.0,
+     11.3
+    ]
+   ],
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "kind": "boxwood",
+   "clipped": true,
+   "width": 0.45,
+   "height": 0.6,
+   "colour": "#48633f",
+   "path": [
+    [
+     261.0,
+     -13.35
+    ],
+    [
+     264.4,
+     -13.4
+    ]
+   ],
+   "address": "397,399",
+   "source": "seen"
+  }
+ ],
+ "shrubs": [
+  {
+   "at": [
+    238.2,
+    11.2
+   ],
+   "radius": 0.45,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "#7ba062",
+   "address": "328",
+   "source": "seen"
+  },
+  {
+   "at": [
+    238.9,
+    32.3
+   ],
+   "radius": 0.35,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "#dcd3c4",
+   "address": "328",
+   "source": "seen"
+  },
+  {
+   "at": [
+    243.6,
+    10.95
+   ],
+   "radius": 0.8,
+   "height": 1.3,
+   "kind": "leafy",
+   "colour": "#4f7a4a",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    244.35,
+    10.4
+   ],
+   "radius": 0.35,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "#a8bd55",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    244.1,
+    9.85
+   ],
+   "radius": 0.38,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "#dbe4cd",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    243.0,
+    10.6
+   ],
+   "radius": 0.25,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#d8c7b8",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    241.35,
+    6.6
+   ],
+   "radius": 0.16,
+   "height": 0.35,
+   "kind": "flowering",
+   "colour": "#8d7fb0",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    241.35,
+    7.9
+   ],
+   "radius": 0.16,
+   "height": 0.35,
+   "kind": "flowering",
+   "colour": "#8d7fb0",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    241.35,
+    9.3
+   ],
+   "radius": 0.16,
+   "height": 0.35,
+   "kind": "flowering",
+   "colour": "#a99ac6",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    247.3,
+    11.45
+   ],
+   "radius": 0.25,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "#c94f5a",
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    248.2,
+    11.45
+   ],
+   "radius": 0.3,
+   "height": 0.55,
+   "kind": "ball",
+   "colour": "#4c6d42",
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    248.9,
+    11.45
+   ],
+   "radius": 0.3,
+   "height": 0.55,
+   "kind": "ball",
+   "colour": "#4f7146",
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    249.8,
+    11.5
+   ],
+   "radius": 0.25,
+   "height": 0.9,
+   "kind": "flowering",
+   "colour": "#e2b7c4",
+   "address": "332",
+   "source": "guess"
+  },
+  {
+   "at": [
+    244.55,
+    32.1
+   ],
+   "radius": 1.0,
+   "height": 2.2,
+   "kind": "leafy",
+   "colour": "#83ad4c",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    245.4,
+    29.4
+   ],
+   "radius": 0.5,
+   "height": 1.0,
+   "kind": "leafy",
+   "colour": "#7a6a62",
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    252.7,
+    11.1
+   ],
+   "radius": 0.5,
+   "height": 1.1,
+   "kind": "leafy",
+   "colour": "#4a7553",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.6,
+    11.1
+   ],
+   "radius": 0.55,
+   "height": 1.2,
+   "kind": "leafy",
+   "colour": "#4f7a55",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.3,
+    10.2
+   ],
+   "radius": 0.5,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "#5b8557",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.9,
+    11.1
+   ],
+   "radius": 0.55,
+   "height": 1.1,
+   "kind": "leafy",
+   "colour": "#5d4560",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.6,
+    9.8
+   ],
+   "radius": 0.6,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "#6d9158",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    255.4,
+    10.9
+   ],
+   "radius": 0.3,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "#9a4a48",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.7,
+    8.3
+   ],
+   "radius": 0.35,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#7f8580",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.4,
+    7.6
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "#5a7a58",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    255.3,
+    5.8
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "#8aa565",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.8,
+    6.4
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#d9b84a",
+   "address": "334",
+   "source": "guess"
+  },
+  {
+   "at": [
+    255.4,
+    7.5
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#c7738e",
+   "address": "334",
+   "source": "guess"
+  },
+  {
+   "at": [
+    259.0,
+    11.45
+   ],
+   "radius": 0.28,
+   "height": 0.5,
+   "kind": "ball",
+   "colour": "#5d7d4a",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    259.9,
+    11.45
+   ],
+   "radius": 0.28,
+   "height": 0.5,
+   "kind": "ball",
+   "colour": "#5d7d4a",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    260.8,
+    11.45
+   ],
+   "radius": 0.3,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "#c98aa0",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    261.7,
+    11.4
+   ],
+   "radius": 0.4,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "#5a7848",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    258.4,
+    5.9
+   ],
+   "radius": 0.25,
+   "height": 0.4,
+   "kind": "grass",
+   "colour": "#a08c5c",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.4,
+    28.2
+   ],
+   "radius": 0.8,
+   "height": 1.0,
+   "kind": "leafy",
+   "colour": "#76a05a",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    252.6,
+    30.5
+   ],
+   "radius": 0.8,
+   "height": 1.3,
+   "kind": "leafy",
+   "colour": "#678a5c",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.7,
+    30.3
+   ],
+   "radius": 0.35,
+   "height": 0.8,
+   "kind": "flowering",
+   "colour": "#c9a48e",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    263.2,
+    12.6
+   ],
+   "radius": 0.5,
+   "height": 1.3,
+   "kind": "leafy",
+   "colour": "#b3b85a",
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.7,
+    12.0
+   ],
+   "radius": 0.4,
+   "height": 0.8,
+   "kind": "leafy",
+   "colour": "#a7b07c",
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    265.2,
+    9.7
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#56784a",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    266.1,
+    9.9
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#7f9f63",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    266.3,
+    8.9
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#e6e3ee",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    263.0,
+    6.2
+   ],
+   "radius": 0.45,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "#5f7d4d",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    263.6,
+    8.6
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#4a6a45",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    265.7,
+    5.8
+   ],
+   "radius": 0.35,
+   "height": 0.3,
+   "kind": "flowering",
+   "colour": "#b57fb0",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    264.0,
+    7.2
+   ],
+   "radius": 0.35,
+   "height": 0.6,
+   "kind": "grass",
+   "colour": "#8b9a58",
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    269.95,
+    9.1
+   ],
+   "radius": 1.15,
+   "height": 1.4,
+   "kind": "leafy",
+   "colour": "#4f7049",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    269.0,
+    8.4
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#c4a093",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    268.6,
+    8.2
+   ],
+   "radius": 0.3,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "#a3b061",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    269.9,
+    6.7
+   ],
+   "radius": 0.45,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#7c5248",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.1,
+    6.4
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#c99a86",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.6,
+    5.8
+   ],
+   "radius": 0.3,
+   "height": 0.3,
+   "kind": "flowering",
+   "colour": "#d6b8a4",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.6,
+    11.35
+   ],
+   "radius": 0.8,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "#4b6246",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.9,
+    11.0
+   ],
+   "radius": 0.42,
+   "height": 0.7,
+   "kind": "flowering",
+   "colour": "#c7a9a2",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    268.6,
+    6.4
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "leafy",
+   "colour": "#6d8a55",
+   "address": "340",
+   "source": "guess"
+  },
+  {
+   "at": [
+    238.55,
+    -7.5
+   ],
+   "radius": 0.4,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#c7a5a5",
+   "address": "389",
+   "source": "seen"
+  },
+  {
+   "at": [
+    238.5,
+    -12.8
+   ],
+   "radius": 0.42,
+   "height": 0.7,
+   "kind": "flowering",
+   "colour": "#d0543f",
+   "address": "389",
+   "source": "seen"
+  },
+  {
+   "at": [
+    239.4,
+    -8.3
+   ],
+   "radius": 0.45,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#5b7a48",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    240.7,
+    -9.4
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#a7bb74",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    239.8,
+    -11.8
+   ],
+   "radius": 0.5,
+   "height": 0.8,
+   "kind": "flowering",
+   "colour": "#e3dfe8",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    241.1,
+    -12.6
+   ],
+   "radius": 0.6,
+   "height": 1.1,
+   "kind": "leafy",
+   "colour": "#4a6b42",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    239.6,
+    -13.8
+   ],
+   "radius": 0.6,
+   "height": 1.0,
+   "kind": "leafy",
+   "colour": "#6d8f52",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    241.1,
+    -14.1
+   ],
+   "radius": 0.45,
+   "height": 1.0,
+   "kind": "conifer",
+   "colour": "#3e5a3d",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    246.7,
+    -14.1
+   ],
+   "radius": 0.65,
+   "height": 1.1,
+   "kind": "leafy",
+   "colour": "#a5b55c",
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    243.1,
+    -13.8
+   ],
+   "radius": 0.65,
+   "height": 1.2,
+   "kind": "flowering",
+   "colour": "#7f8fc0",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    242.7,
+    -11.6
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#7e9c55",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    243.4,
+    -10.0
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#bccb93",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    246.4,
+    -8.2
+   ],
+   "radius": 0.5,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "#4f7044",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    246.3,
+    -10.2
+   ],
+   "radius": 0.45,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "#d8a9bd",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    246.6,
+    -12.2
+   ],
+   "radius": 0.5,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "#5e8349",
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    249.0,
+    -31.0
+   ],
+   "radius": 0.4,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "#6b8a4f",
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.6,
+    -12.9
+   ],
+   "radius": 1.0,
+   "height": 1.5,
+   "kind": "flowering",
+   "colour": "#e9ece2",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.9,
+    -13.8
+   ],
+   "radius": 0.6,
+   "height": 1.0,
+   "kind": "leafy",
+   "colour": "#6a9156",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.6,
+    -15.9
+   ],
+   "radius": 0.75,
+   "height": 1.2,
+   "kind": "flowering",
+   "colour": "#a9adb2",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    255.0,
+    -14.6
+   ],
+   "radius": 0.5,
+   "height": 0.9,
+   "kind": "leafy",
+   "colour": "#4f6e4d",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    260.2,
+    -13.0
+   ],
+   "radius": 0.6,
+   "height": 1.0,
+   "kind": "flowering",
+   "colour": "#c9c46a",
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "at": [
+    264.9,
+    -13.1
+   ],
+   "radius": 0.5,
+   "height": 1.0,
+   "kind": "flowering",
+   "colour": "#d0c878",
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.3,
+    -11.9
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "leafy",
+   "colour": "#7f9d5c",
+   "address": "397,399",
+   "source": "guess"
+  },
+  {
+   "at": [
+    263.4,
+    -12.1
+   ],
+   "radius": 0.35,
+   "height": 0.4,
+   "kind": "flowering",
+   "colour": "#e0dbe6",
+   "address": "397,399",
+   "source": "guess"
+  },
+  {
+   "at": [
+    263.2,
+    -15.9
+   ],
+   "radius": 0.35,
+   "height": 1.0,
+   "kind": "conifer",
+   "colour": "#5d7a62",
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.1,
+    -15.8
+   ],
+   "radius": 0.35,
+   "height": 1.0,
+   "kind": "conifer",
+   "colour": "#5d7a62",
+   "address": "397",
+   "source": "guess"
+  },
+  {
+   "at": [
+    271.7,
+    -9.6
+   ],
+   "radius": 0.4,
+   "height": 0.6,
+   "kind": "flowering",
+   "colour": "#e8e6e2",
+   "address": "403",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.5,
+    -9.5
+   ],
+   "radius": 0.3,
+   "height": 0.5,
+   "kind": "flowering",
+   "colour": "#b5653a",
+   "address": "403",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.8,
+    -7.9
+   ],
+   "radius": 0.5,
+   "height": 0.7,
+   "kind": "leafy",
+   "colour": "#4f6e4a",
+   "address": "403",
+   "source": "guess"
+  },
+  {
+   "at": [
+    271.5,
+    -8.4
+   ],
+   "radius": 0.4,
+   "height": 0.5,
+   "kind": "leafy",
+   "colour": "#7a9a5e",
+   "address": "403",
+   "source": "guess"
+  }
+ ],
+ "trees": [
+  {
+   "remove": true,
+   "comment": "false: this is the overhead wires, not a tree",
+   "source": "seen",
+   "mapped_at": [
+    240.7,
+    7.77
+   ]
+  },
+  {
+   "remove": true,
+   "comment": "false: this is the overhead wires, not a tree",
+   "source": "seen",
+   "mapped_at": [
+    246.4,
+    7.61
+   ]
+  },
+  {
+   "remove": true,
+   "comment": "false: this is the overhead wires, not a tree",
+   "source": "seen",
+   "mapped_at": [
+    259.53,
+    7.8
+   ]
+  },
+  {
+   "remove": true,
+   "comment": "false: this is the overhead wires, not a tree",
+   "source": "seen",
+   "mapped_at": [
+    270.46,
+    7.63
+   ]
+  },
+  {
+   "at": [
+    242.3,
+    -8.4
+   ],
+   "crown_radius": 5.9,
+   "leaf_colour": "#5f7f45 mid green with lighter yellow-green tips",
+   "conifer": false,
+   "texture": "medium",
+   "density": "dense",
+   "species_guess": "Amur cork tree",
+   "source": "seen",
+   "mapped_at": [
+    242.02,
+    -8.49
+   ]
+  },
+  {
+   "at": [
+    263.6,
+    -9.1
+   ],
+   "crown_radius": 3.2,
+   "leaf_colour": "#5a7a45 mid green, glossy",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "normal",
+   "species_guess": "saucer magnolia",
+   "source": "seen",
+   "mapped_at": [
+    265.15,
+    -8.84
+   ]
+  },
+  {
+   "at": [
+    265.9,
+    6.8
+   ],
+   "crown_radius": 3.0,
+   "height": 7.5,
+   "leaf_colour": "#7a9a62 light grey-green",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "open",
+   "species_guess": "ginkgo with long irregular branches",
+   "source": "seen",
+   "mapped_at": [
+    265.59,
+    6.54
+   ]
+  },
+  {
+   "at": [
+    254.6,
+    6.6
+   ],
+   "crown_radius": 1.3,
+   "height": 4.5,
+   "leaf_colour": "#8aa865 light green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "open",
+   "species_guess": "young ginkgo",
+   "source": "seen",
+   "mapped_at": [
+    254.56,
+    6.29
+   ]
+  },
+  {
+   "crown_radius": 4.2,
+   "leaf_colour": "#5d7a4d mid green",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "open",
+   "species_guess": "silver maple",
+   "source": "seen",
+   "mapped_at": [
+    265.1,
+    34.85
+   ]
+  },
+  {
+   "at": [
+    252.5,
+    36.0
+   ],
+   "crown_radius": 4.9,
+   "height": 15,
+   "leaf_colour": "#46693f deep green",
+   "conifer": false,
+   "texture": "coarse",
+   "density": "dense",
+   "species_guess": "Norway maple behind 332 and 334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    256.7,
+    30.8
+   ],
+   "crown_radius": 2.0,
+   "height": 6,
+   "leaf_colour": "#6b7d4c olive green",
+   "conifer": true,
+   "texture": "fine",
+   "density": "dense",
+   "species_guess": "old spreading cedar or yew along the fence of 334 and 336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    239.0,
+    35.7
+   ],
+   "crown_radius": 1.5,
+   "height": 4.5,
+   "leaf_colour": "#8fae4a fresh yellow-green",
+   "conifer": false,
+   "texture": "medium",
+   "density": "dense",
+   "species_guess": "small crab apple or robinia behind 328",
+   "source": "seen"
+  },
+  {
+   "at": [
+    243.6,
+    34.9
+   ],
+   "crown_radius": 1.5,
+   "height": 4,
+   "leaf_colour": "#6a4a52 dull purple",
+   "conifer": false,
+   "texture": "fine",
+   "density": "open",
+   "species_guess": "purple-leaved plum",
+   "source": "seen"
+  }
+ ],
+ "cars": [
+  {
+   "at": [
+    240.2,
+    9.05
+   ],
+   "heading": 91,
+   "length": 4.7,
+   "type": "suv",
+   "colour": "#77757a",
+   "where": "driveway",
+   "moving": false,
+   "source": "seen"
+  },
+  {
+   "at": [
+    252.0,
+    7.4
+   ],
+   "heading": 270,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "#f5f5f3",
+   "where": "driveway",
+   "moving": false,
+   "source": "seen"
+  },
+  {
+   "at": [
+    260.8,
+    8.5
+   ],
+   "heading": 90,
+   "length": 4.7,
+   "type": "sedan",
+   "colour": "#1f242b",
+   "where": "driveway",
+   "moving": false,
+   "source": "seen"
+  },
+  {
+   "at": [
+    268.25,
+    2.6
+   ],
+   "heading": 180,
+   "length": 4.9,
+   "type": "suv",
+   "colour": "#23202a",
+   "where": "street",
+   "moving": false,
+   "description": "silver roof rails, hint of dark red at the tail",
+   "source": "seen"
+  },
+  {
+   "at": [
+    249.45,
+    -10.5
+   ],
+   "heading": 271,
+   "length": 4.5,
+   "type": "minivan",
+   "colour": "#f3f3f1",
+   "where": "driveway",
+   "moving": false,
+   "source": "seen"
+  },
+  {
+   "at": [
+    252.2,
+    -11.3
+   ],
+   "heading": 275,
+   "length": 4.7,
+   "type": "suv",
+   "colour": "#6f7376",
+   "where": "driveway",
+   "moving": false,
+   "description": "silver roof rails",
+   "source": "seen"
+  },
+  {
+   "at": [
+    257.45,
+    -9.85
+   ],
+   "heading": 90,
+   "length": 4.4,
+   "type": "suv",
+   "colour": "#f0eeea",
+   "where": "driveway",
+   "moving": false,
+   "description": "boxy Jeep-like off-roader with white body, flat black soft top and a spare wheel at the back, nose towards the street",
+   "source": "seen"
+  }
+ ],
+ "fences": [
+  {
+   "kind": "iron",
+   "height": 0.9,
+   "colour": "#b9b4ab",
+   "path": [
+    [
+     245.85,
+     10.9
+    ],
+    [
+     245.85,
+     11.8
+    ]
+   ],
+   "address": "330,332",
+   "source": "guess"
+  },
+  {
+   "kind": "board",
+   "height": 1.8,
+   "colour": "#c4b8a6",
+   "path": [
+    [
+     239.95,
+     28.0
+    ],
+    [
+     239.95,
+     34.2
+    ]
+   ],
+   "address": "328,330",
+   "source": "seen"
+  },
+  {
+   "kind": "board",
+   "height": 1.4,
+   "colour": "#6b5d54",
+   "path": [
+    [
+     245.3,
+     26.2
+    ],
+    [
+     245.3,
+     30.2
+    ]
+   ],
+   "address": "330,332",
+   "source": "guess"
+  },
+  {
+   "kind": "board",
+   "height": 1.8,
+   "colour": "#c2bba6",
+   "path": [
+    [
+     251.4,
+     28.0
+    ],
+    [
+     251.6,
+     31.0
+    ]
+   ],
+   "address": "332,334",
+   "source": "seen"
+  },
+  {
+   "kind": "retaining_wall",
+   "height": 0.25,
+   "colour": "#e4dfd2",
+   "path": [
+    [
+     258.2,
+     11.15
+    ],
+    [
+     261.4,
+     11.1
+    ]
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "kind": "board",
+   "height": 1.7,
+   "colour": "#7b7363",
+   "path": [
+    [
+     255.0,
+     26.2
+    ],
+    [
+     255.0,
+     36.0
+    ]
+   ],
+   "address": "334,336",
+   "source": "guess"
+  },
+  {
+   "kind": "board",
+   "height": 1.8,
+   "colour": "#6d645b",
+   "path": [
+    [
+     262.9,
+     30.2
+    ],
+    [
+     262.0,
+     33.0
+    ],
+    [
+     261.9,
+     36.0
+    ]
+   ],
+   "address": "336,338",
+   "source": "guess"
+  },
+  {
+   "kind": "iron",
+   "height": 0.9,
+   "colour": "#ece9e2",
+   "path": [
+    [
+     268.1,
+     10.9
+    ],
+    [
+     268.1,
+     11.7
+    ]
+   ],
+   "address": "338,340",
+   "source": "seen"
+  },
+  {
+   "kind": "board",
+   "height": 1.7,
+   "colour": "#6e6257",
+   "path": [
+    [
+     268.2,
+     30.2
+    ],
+    [
+     268.2,
+     36.0
+    ]
+   ],
+   "address": "338,340",
+   "source": "guess"
+  },
+  {
+   "kind": "board",
+   "height": 1.7,
+   "colour": "#aeb0b2",
+   "path": [
+    [
+     241.95,
+     -29.8
+    ],
+    [
+     241.95,
+     -32.2
+    ],
+    [
+     241.95,
+     -36.0
+    ]
+   ],
+   "address": "389,391",
+   "source": "seen"
+  },
+  {
+   "kind": "iron",
+   "height": 0.9,
+   "colour": "#dcdcda",
+   "path": [
+    [
+     252.8,
+     -15.3
+    ],
+    [
+     252.85,
+     -17.5
+    ]
+   ],
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "kind": "board",
+   "height": 1.8,
+   "colour": "#8f959c",
+   "path": [
+    [
+     254.95,
+     -18.5
+    ],
+    [
+     254.95,
+     -36.0
+    ]
+   ],
+   "address": "395,397",
+   "source": "seen"
+  },
+  {
+   "kind": "retaining_wall",
+   "height": 0.12,
+   "colour": "#a9a498",
+   "path": [
+    [
+     254.95,
+     -7.0
+    ],
+    [
+     254.95,
+     -11.9
+    ]
+   ],
+   "address": "395,397",
+   "source": "seen"
+  }
+ ],
+ "objects": [
+  {
+   "at": [
+    238.7,
+    11.4
+   ],
+   "kind": "planter",
+   "colour": "#8c5a42",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "328",
+   "source": "guess"
+  },
+  {
+   "at": [
+    241.7,
+    11.5
+   ],
+   "kind": "chair",
+   "colour": "#e9e4de",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "heading": 270,
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    242.5,
+    11.5
+   ],
+   "kind": "chair",
+   "colour": "#d9b0a6",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "heading": 270,
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    244.3,
+    11.5
+   ],
+   "kind": "planter",
+   "colour": "#4a4f55",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "330",
+   "source": "guess"
+  },
+  {
+   "at": [
+    247.65,
+    11.5
+   ],
+   "kind": "planter",
+   "colour": "#ecebe5",
+   "size": [
+    0.4,
+    0.35
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    249.8,
+    11.5
+   ],
+   "kind": "planter",
+   "colour": "#ecebe5",
+   "size": [
+    0.65,
+    0.65
+   ],
+   "description": "large round white pot with a small plant",
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    250.65,
+    13.0
+   ],
+   "kind": "bin",
+   "colour": "#d9d9d6",
+   "size": [
+    0.45,
+    0.5
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    250.7,
+    12.4
+   ],
+   "kind": "bin",
+   "colour": "#2f4b6b",
+   "size": [
+    0.5,
+    0.6
+   ],
+   "address": "332",
+   "source": "guess"
+  },
+  {
+   "at": [
+    249.2,
+    12.4
+   ],
+   "kind": "bike",
+   "colour": "#7a2f2f",
+   "size": [
+    1.7,
+    0.5
+   ],
+   "heading": 0,
+   "address": "332",
+   "source": "guess"
+  },
+  {
+   "at": [
+    242.5,
+    28.2
+   ],
+   "kind": "barbecue",
+   "colour": "#d3d3cd",
+   "size": [
+    0.8,
+    0.7
+   ],
+   "heading": 270,
+   "address": "330",
+   "source": "seen"
+  },
+  {
+   "at": [
+    243.6,
+    27.4
+   ],
+   "kind": "table",
+   "colour": "#5f564f",
+   "size": [
+    1.4,
+    0.9
+   ],
+   "heading": 0,
+   "address": "330",
+   "source": "guess"
+  },
+  {
+   "at": [
+    248.2,
+    32.3
+   ],
+   "kind": "pool",
+   "colour": "#6f86ad",
+   "size": [
+    2.6,
+    3.3
+   ],
+   "heading": 0,
+   "description": "blue speckled pool, cover or mat under the edge of the big tree",
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    250.2,
+    30.8
+   ],
+   "kind": "planter",
+   "colour": "#f0ede6",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    249.9,
+    29.8
+   ],
+   "kind": "planter",
+   "colour": "#5a4540",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    250.9,
+    29.0
+   ],
+   "kind": "planter",
+   "colour": "#9db4c0",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    246.3,
+    31.1
+   ],
+   "kind": "planter",
+   "colour": "#d4cbbd",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    246.2,
+    27.0
+   ],
+   "kind": "chair",
+   "colour": "#b9c2c8",
+   "size": [
+    0.5,
+    0.4
+   ],
+   "address": "332",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.9,
+    5.45
+   ],
+   "kind": "other",
+   "colour": "#e6e2d8",
+   "size": [
+    0.45,
+    0.3
+   ],
+   "description": "white boulder at the sidewalk corner",
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    256.0,
+    11.4
+   ],
+   "kind": "planter",
+   "colour": "#9c5b40",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "334",
+   "source": "guess"
+  },
+  {
+   "at": [
+    254.0,
+    12.4
+   ],
+   "kind": "chair",
+   "colour": "#efeee8",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "heading": 270,
+   "address": "334",
+   "source": "guess"
+  },
+  {
+   "at": [
+    258.75,
+    5.55
+   ],
+   "kind": "other",
+   "colour": "#eee9df",
+   "size": [
+    0.5,
+    0.35
+   ],
+   "description": "white boulder",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    258.55,
+    5.85
+   ],
+   "kind": "other",
+   "colour": "#9a5340",
+   "size": [
+    0.35,
+    0.25
+   ],
+   "description": "reddish stone or pot",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    258.6,
+    10.7
+   ],
+   "kind": "other",
+   "colour": "#f0eee6",
+   "size": [
+    0.25,
+    0.25
+   ],
+   "description": "small white garden light or ornament",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    260.4,
+    12.5
+   ],
+   "kind": "bench",
+   "colour": "#4f5a4a",
+   "size": [
+    1.3,
+    0.5
+   ],
+   "heading": 270,
+   "address": "336",
+   "source": "guess"
+  },
+  {
+   "at": [
+    251.2,
+    27.6
+   ],
+   "kind": "table",
+   "colour": "#8c8a88",
+   "size": [
+    0.8,
+    0.8
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.4,
+    26.2
+   ],
+   "kind": "planter",
+   "colour": "#9a7d6c",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "334",
+   "source": "seen"
+  },
+  {
+   "at": [
+    259.2,
+    26.4
+   ],
+   "kind": "umbrella",
+   "colour": "#cdd6d8",
+   "size": [
+    0.85,
+    0.85
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.0,
+    31.0
+   ],
+   "kind": "bench",
+   "colour": "#a8aaa8",
+   "size": [
+    1.0,
+    0.9
+   ],
+   "heading": 70,
+   "description": "slatted grey garden seat",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    259.4,
+    27.9
+   ],
+   "kind": "chair",
+   "colour": "#8b8680",
+   "size": [
+    0.9,
+    0.8
+   ],
+   "heading": 240,
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    261.2,
+    26.8
+   ],
+   "kind": "planter",
+   "colour": "#dcdad6",
+   "size": [
+    0.25,
+    0.25
+   ],
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    261.05,
+    33.8
+   ],
+   "kind": "other",
+   "colour": "#f0eee6",
+   "size": [
+    0.2,
+    0.2
+   ],
+   "description": "small white lamp or ball on the grass",
+   "address": "336",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.3,
+    9.15
+   ],
+   "kind": "other",
+   "colour": "#d9d9d6",
+   "size": [
+    0.3,
+    0.25
+   ],
+   "description": "pale stone",
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.65,
+    8.8
+   ],
+   "kind": "other",
+   "colour": "#d9d9d6",
+   "size": [
+    0.3,
+    0.25
+   ],
+   "description": "pale stone",
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    266.4,
+    8.05
+   ],
+   "kind": "other",
+   "colour": "#e2dfcf",
+   "size": [
+    0.4,
+    0.3
+   ],
+   "description": "pale boulder",
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    266.3,
+    11.8
+   ],
+   "kind": "planter",
+   "colour": "#7b4c3a",
+   "size": [
+    0.35,
+    0.35
+   ],
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    265.0,
+    12.5
+   ],
+   "kind": "bench",
+   "colour": "#7c6a58",
+   "size": [
+    1.3,
+    0.5
+   ],
+   "heading": 270,
+   "address": "338",
+   "source": "guess"
+  },
+  {
+   "at": [
+    271.1,
+    9.65
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.5,
+    0.4
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.25,
+    8.0
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.4,
+    0.32000000000000006
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.25,
+    7.4
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.4,
+    0.32000000000000006
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    269.3,
+    7.9
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.25,
+    0.2
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    268.5,
+    9.7
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.35,
+    0.27999999999999997
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.0,
+    5.85
+   ],
+   "kind": "other",
+   "colour": "#e2d8c8",
+   "size": [
+    0.3,
+    0.24
+   ],
+   "description": "pale rounded boulder",
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.6,
+    12.6
+   ],
+   "kind": "chair",
+   "colour": "#5c4636",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "heading": 270,
+   "address": "340",
+   "source": "guess"
+  },
+  {
+   "at": [
+    269.6,
+    11.9
+   ],
+   "kind": "planter",
+   "colour": "#3f5f7a",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "340",
+   "source": "guess"
+  },
+  {
+   "at": [
+    268.8,
+    34.3
+   ],
+   "kind": "table",
+   "colour": "#c08a63",
+   "size": [
+    1.4,
+    0.8
+   ],
+   "heading": 15,
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    271.1,
+    33.6
+   ],
+   "kind": "chair",
+   "colour": "#c9a27e",
+   "size": [
+    0.8,
+    0.8
+   ],
+   "address": "340",
+   "source": "seen"
+  },
+  {
+   "at": [
+    264.3,
+    30.5
+   ],
+   "kind": "ac_unit",
+   "colour": "#8e9696",
+   "size": [
+    0.8,
+    0.8
+   ],
+   "address": "338",
+   "source": "seen"
+  },
+  {
+   "at": [
+    238.5,
+    -14.3
+   ],
+   "kind": "planter",
+   "colour": "#a65f45",
+   "size": [
+    0.45,
+    0.45
+   ],
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    240.0,
+    -15.6
+   ],
+   "kind": "chair",
+   "colour": "#dcd9d0",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "heading": 90,
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    240.9,
+    -7.9
+   ],
+   "kind": "statue",
+   "colour": "#aaa69c",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "description": "small stone lantern",
+   "address": "389",
+   "source": "guess"
+  },
+  {
+   "at": [
+    247.9,
+    -13.0
+   ],
+   "kind": "bin",
+   "colour": "#3b4a5c",
+   "size": [
+    0.7,
+    0.6
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    248.4,
+    -13.4
+   ],
+   "kind": "bin",
+   "colour": "#3a3d42",
+   "size": [
+    0.6,
+    0.6
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    249.05,
+    -13.6
+   ],
+   "kind": "other",
+   "colour": "#efece6",
+   "size": [
+    0.4,
+    1.2
+   ],
+   "description": "white gate post or handrail at the end of the pad",
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    244.0,
+    -34.0
+   ],
+   "kind": "table",
+   "colour": "#6d5a48",
+   "size": [
+    1.4,
+    0.9
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    245.2,
+    -34.0
+   ],
+   "kind": "chair",
+   "colour": "#6d5a48",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "391",
+   "source": "guess"
+  },
+  {
+   "at": [
+    248.6,
+    -32.4
+   ],
+   "kind": "planter",
+   "colour": "#cdb49c",
+   "size": [
+    0.8,
+    0.6
+   ],
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "at": [
+    251.6,
+    -14.4
+   ],
+   "kind": "planter",
+   "colour": "#4c4c4c",
+   "size": [
+    0.4,
+    0.4
+   ],
+   "address": "395",
+   "source": "guess"
+  },
+  {
+   "at": [
+    250.4,
+    -16.4
+   ],
+   "kind": "bench",
+   "colour": "#7b5b41",
+   "size": [
+    1.2,
+    0.5
+   ],
+   "heading": 90,
+   "address": "395",
+   "source": "guess"
+  },
+  {
+   "at": [
+    252.1,
+    -32.7
+   ],
+   "kind": "other",
+   "colour": "#d3bea6",
+   "size": [
+    1.3,
+    1.0
+   ],
+   "heading": 325,
+   "description": "oval pale stone bowl or basin with a dark opening",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    253.3,
+    -30.7
+   ],
+   "kind": "other",
+   "colour": "#a9b3b8",
+   "size": [
+    2.4,
+    0.25
+   ],
+   "heading": 90,
+   "description": "pale ladder or trellis lying along the fence",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    252.8,
+    -28.6
+   ],
+   "kind": "table",
+   "colour": "#6e767c",
+   "size": [
+    1.2,
+    0.4
+   ],
+   "heading": 90,
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    254.3,
+    -26.9
+   ],
+   "kind": "bin",
+   "colour": "#5c646c",
+   "size": [
+    0.8,
+    1.8
+   ],
+   "description": "grey cover or low storage box by the wall",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "at": [
+    260.0,
+    -13.4
+   ],
+   "kind": "other",
+   "colour": "#f3f0e6",
+   "size": [
+    0.9,
+    0.4
+   ],
+   "description": "white stone or low white trough under the yellow shrub",
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "at": [
+    265.0,
+    -13.55
+   ],
+   "kind": "planter",
+   "colour": "#f0ead8",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    263.25,
+    -13.3
+   ],
+   "kind": "other",
+   "colour": "#eceae4",
+   "size": [
+    0.25,
+    0.25
+   ],
+   "description": "white garden light",
+   "address": "397,399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    262.1,
+    -15.8
+   ],
+   "kind": "planter",
+   "colour": "#7a7a80",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "at": [
+    263.2,
+    -15.9
+   ],
+   "kind": "planter",
+   "colour": "#9aa3a0",
+   "size": [
+    0.5,
+    0.5
+   ],
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    267.45,
+    -10.9
+   ],
+   "kind": "other",
+   "colour": "#f4f1ea",
+   "size": [
+    0.25,
+    0.25
+   ],
+   "description": "small white ball or light on the drive edge",
+   "address": "399",
+   "source": "seen"
+  },
+  {
+   "at": [
+    270.6,
+    -10.6
+   ],
+   "kind": "planter",
+   "colour": "#b08a68",
+   "size": [
+    2.0,
+    1.0
+   ],
+   "heading": 90,
+   "description": "long wooden planter box or bin store, light brown",
+   "address": "403",
+   "source": "seen"
+  }
+ ],
+ "roofs": [
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       241.0,
+       11.7
+      ],
+      [
+       245.6,
+       11.7
+      ],
+      [
+       245.6,
+       18.2
+      ],
+      [
+       241.0,
+       18.2
+      ]
+     ],
+     "colour": "#8f6459",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       245.6,
+       11.7
+      ],
+      [
+       250.4,
+       11.7
+      ],
+      [
+       250.4,
+       18.2
+      ],
+      [
+       245.6,
+       18.2
+      ]
+     ],
+     "colour": "#9c6d60",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       241.0,
+       18.2
+      ],
+      [
+       250.5,
+       18.2
+      ],
+      [
+       250.5,
+       20.5
+      ],
+      [
+       241.0,
+       20.5
+      ]
+     ],
+     "colour": "#6b4f4a",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       241.0,
+       20.5
+      ],
+      [
+       245.0,
+       20.5
+      ],
+      [
+       245.0,
+       25.8
+      ],
+      [
+       241.0,
+       25.8
+      ]
+     ],
+     "colour": "#c0bbaa",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       245.0,
+       20.4
+      ],
+      [
+       250.6,
+       20.4
+      ],
+      [
+       250.6,
+       25.8
+      ],
+      [
+       245.0,
+       25.8
+      ]
+     ],
+     "colour": "#86807b",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      241.1,
+      16.4
+     ],
+     "size": [
+      0.5,
+      0.8
+     ],
+     "colour": "#d8d0c4"
+    },
+    {
+     "at": [
+      250.0,
+      16.3
+     ],
+     "size": [
+      0.5,
+      0.9
+     ],
+     "colour": "#d8d0c4"
+    },
+    {
+     "at": [
+      249.9,
+      22.5
+     ],
+     "size": [
+      0.9,
+      1.4
+     ],
+     "colour": "#e2ddd4"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      243.0,
+      18.6
+     ]
+    },
+    {
+     "at": [
+      248.2,
+      18.6
+     ]
+    },
+    {
+     "at": [
+      245.2,
+      16.6
+     ]
+    },
+    {
+     "at": [
+      246.3,
+      16.6
+     ]
+    },
+    {
+     "at": [
+      241.4,
+      22.0
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "hipped brick-red shingle roof coming down over a full-width front porch, darker back slope, flat rear with cream roofing on 330's half and grey on 332's; big white chimney with a metal ladder or frame on the east edge at the back",
+   "address": "330,332",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       252.3,
+       11.7
+      ],
+      [
+       256.9,
+       11.7
+      ],
+      [
+       256.9,
+       18.2
+      ],
+      [
+       252.3,
+       18.2
+      ]
+     ],
+     "colour": "#a98a72",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       256.9,
+       11.7
+      ],
+      [
+       261.8,
+       11.7
+      ],
+      [
+       261.8,
+       18.2
+      ],
+      [
+       256.9,
+       18.2
+      ]
+     ],
+     "colour": "#b8926f",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       252.2,
+       18.2
+      ],
+      [
+       261.9,
+       18.2
+      ],
+      [
+       261.9,
+       20.4
+      ],
+      [
+       252.2,
+       20.4
+      ]
+     ],
+     "colour": "#8a7162",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       252.3,
+       20.4
+      ],
+      [
+       256.75,
+       20.4
+      ],
+      [
+       256.75,
+       25.6
+      ],
+      [
+       252.3,
+       25.6
+      ]
+     ],
+     "colour": "#a5a294",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       256.75,
+       20.4
+      ],
+      [
+       261.9,
+       20.4
+      ],
+      [
+       261.9,
+       25.6
+      ],
+      [
+       256.75,
+       25.6
+      ]
+     ],
+     "colour": "#928b85",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      252.6,
+      16.2
+     ],
+     "size": [
+      0.5,
+      0.8
+     ],
+     "colour": "#ddd5c8"
+    },
+    {
+     "at": [
+      261.4,
+      16.2
+     ],
+     "size": [
+      0.5,
+      0.9
+     ],
+     "colour": "#ddd5c8"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      254.2,
+      18.9
+     ]
+    },
+    {
+     "at": [
+      258.1,
+      18.6
+     ]
+    },
+    {
+     "at": [
+      260.5,
+      18.6
+     ]
+    },
+    {
+     "at": [
+      252.7,
+      22.0
+     ]
+    },
+    {
+     "at": [
+      261.2,
+      22.1
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "hipped sandy-orange shingle roof coming down over a full-width front porch, dark hip lines, flat grey-beige rear",
+   "address": "334,336",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       263.5,
+       11.7
+      ],
+      [
+       268.3,
+       11.7
+      ],
+      [
+       268.3,
+       19.4
+      ],
+      [
+       263.5,
+       19.4
+      ]
+     ],
+     "colour": "#7f665e",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       268.3,
+       11.7
+      ],
+      [
+       273.1,
+       11.7
+      ],
+      [
+       273.1,
+       19.4
+      ],
+      [
+       268.3,
+       19.4
+      ]
+     ],
+     "colour": "#8b6a5f",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       263.5,
+       19.4
+      ],
+      [
+       268.4,
+       19.4
+      ],
+      [
+       268.4,
+       29.9
+      ],
+      [
+       263.5,
+       29.9
+      ]
+     ],
+     "colour": "#836256",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       268.4,
+       19.4
+      ],
+      [
+       273.2,
+       19.4
+      ],
+      [
+       273.2,
+       21.0
+      ],
+      [
+       268.4,
+       21.0
+      ]
+     ],
+     "colour": "#6f564f",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       268.4,
+       21.0
+      ],
+      [
+       273.2,
+       21.0
+      ],
+      [
+       273.2,
+       25.5
+      ],
+      [
+       268.4,
+       25.5
+      ]
+     ],
+     "colour": "#928a83",
+     "material": "membrane"
+    },
+    {
+     "outline": [
+      [
+       268.4,
+       25.6
+      ],
+      [
+       272.8,
+       25.6
+      ],
+      [
+       272.8,
+       28.6
+      ],
+      [
+       268.4,
+       28.6
+      ]
+     ],
+     "colour": "#675e5a",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [],
+   "chimneys": [
+    {
+     "at": [
+      263.95,
+      16.1
+     ],
+     "size": [
+      0.5,
+      0.9
+     ],
+     "colour": "#ddd6ca"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      267.6,
+      28.2
+     ]
+    },
+    {
+     "at": [
+      267.6,
+      25.9
+     ]
+    },
+    {
+     "at": [
+      267.5,
+      24.0
+     ]
+    },
+    {
+     "at": [
+      267.5,
+      22.0
+     ]
+    },
+    {
+     "at": [
+      264.1,
+      22.2
+     ]
+    },
+    {
+     "at": [
+      264.45,
+      19.9
+     ]
+    },
+    {
+     "at": [
+      265.5,
+      19.9
+     ]
+    },
+    {
+     "at": [
+      269.1,
+      19.8
+     ]
+    },
+    {
+     "at": [
+      267.5,
+      16.3
+     ]
+    },
+    {
+     "at": [
+      268.8,
+      15.4
+     ]
+    },
+    {
+     "at": [
+      264.75,
+      14.6
+     ]
+    },
+    {
+     "at": [
+      267.5,
+      13.6
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "hipped brown shingle roof over a full-width front porch; 338's half has a long shingled two-storey rear wing to d 30, 340's rear is a flat grey roof with a lower flat extension",
+   "address": "338,340",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       242.0,
+       -15.0
+      ],
+      [
+       244.45,
+       -15.0
+      ],
+      [
+       244.45,
+       -21.2
+      ],
+      [
+       242.0,
+       -21.2
+      ]
+     ],
+     "colour": "#7d6057",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       244.45,
+       -15.0
+      ],
+      [
+       246.9,
+       -15.0
+      ],
+      [
+       246.9,
+       -21.2
+      ],
+      [
+       244.45,
+       -21.2
+      ]
+     ],
+     "colour": "#8b695e",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       242.0,
+       -21.2
+      ],
+      [
+       246.7,
+       -21.2
+      ],
+      [
+       247.1,
+       -28.4
+      ],
+      [
+       246.0,
+       -28.6
+      ],
+      [
+       246.0,
+       -32.4
+      ],
+      [
+       242.0,
+       -32.4
+      ]
+     ],
+     "colour": "#87807b",
+     "material": "membrane"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      245.55,
+      -26.6
+     ],
+     "size": [
+      0.9,
+      0.9
+     ]
+    }
+   ],
+   "chimneys": [
+    {
+     "at": [
+      246.3,
+      -27.65
+     ],
+     "size": [
+      0.5,
+      0.5
+     ],
+     "colour": "#eae6df"
+    }
+   ],
+   "vents": [
+    {
+     "at": [
+      244.35,
+      -21.6
+     ]
+    },
+    {
+     "at": [
+      243.9,
+      -15.9
+     ]
+    },
+    {
+     "at": [
+      245.0,
+      -15.9
+     ]
+    },
+    {
+     "at": [
+      244.0,
+      -18.9
+     ]
+    },
+    {
+     "at": [
+      245.0,
+      -18.9
+     ]
+    },
+    {
+     "at": [
+      245.95,
+      -25.7
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "narrow house with a front gable facing the street close to the garden, ridge at s 244.5, white trimmed eaves, long flat grey rear part",
+   "address": "391",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       248.9,
+       -17.6
+      ],
+      [
+       254.5,
+       -17.6
+      ],
+      [
+       254.5,
+       -19.6
+      ],
+      [
+       248.9,
+       -19.6
+      ]
+     ],
+     "colour": "#65514b",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       248.8,
+       -19.6
+      ],
+      [
+       254.6,
+       -19.6
+      ],
+      [
+       253.8,
+       -25.4
+      ],
+      [
+       248.9,
+       -25.5
+      ]
+     ],
+     "colour": "#7a5f56",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       249.1,
+       -25.5
+      ],
+      [
+       252.5,
+       -25.5
+      ],
+      [
+       252.5,
+       -27.3
+      ],
+      [
+       249.1,
+       -27.3
+      ]
+     ],
+     "colour": "#7a5f56",
+     "material": "shingle"
+    },
+    {
+     "outline": [
+      [
+       249.2,
+       -27.4
+      ],
+      [
+       251.9,
+       -27.4
+      ],
+      [
+       251.5,
+       -29.8
+      ],
+      [
+       249.2,
+       -29.8
+      ]
+     ],
+     "colour": "#8a665a",
+     "material": "shingle"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      250.4,
+      -26.1
+     ],
+     "size": [
+      0.75,
+      0.75
+     ]
+    }
+   ],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      250.1,
+      -20.4
+     ]
+    },
+    {
+     "at": [
+      251.6,
+      -20.4
+     ]
+    },
+    {
+     "at": [
+      253.1,
+      -20.4
+     ]
+    },
+    {
+     "at": [
+      251.1,
+      -24.9
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "red-brown shingle roof with its ridge parallel to the street at d -19.6; flat dark porch roof or balcony at the front (s 249 to 252, d -15 to -17.4) edged with white railings; steps on the east side of the porch; low stepped extensions at the back",
+   "address": "395",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       255.6,
+       -17.9
+      ],
+      [
+       261.8,
+       -17.9
+      ],
+      [
+       261.8,
+       -35.0
+      ],
+      [
+       255.6,
+       -35.0
+      ]
+     ],
+     "colour": "#5f5b5b",
+     "material": "gravel"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      257.35,
+      -26.1
+     ],
+     "size": [
+      1.15,
+      1.2
+     ]
+    }
+   ],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      257.3,
+      -23.7
+     ]
+    },
+    {
+     "at": [
+      260.5,
+      -24.95
+     ]
+    },
+    {
+     "at": [
+      261.1,
+      -25.8
+     ]
+    },
+    {
+     "at": [
+      260.15,
+      -26.6
+     ]
+    },
+    {
+     "at": [
+      256.85,
+      -28.65
+     ]
+    },
+    {
+     "at": [
+      256.85,
+      -29.45
+     ]
+    },
+    {
+     "at": [
+      257.4,
+      -23.05
+     ]
+    },
+    {
+     "at": [
+      258.2,
+      -28.3
+     ]
+    },
+    {
+     "at": [
+      260.25,
+      -28.0
+     ]
+    },
+    {
+     "at": [
+      260.3,
+      -28.7
+     ]
+    },
+    {
+     "at": [
+      256.8,
+      -30.4
+     ]
+    },
+    {
+     "at": [
+      257.55,
+      -31.0
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "modern flat roof with metal-edged parapet, twin of 399 mirrored; one large square white-framed skylight, six small rectangular grey roof boxes; recessed entrance with a flat canopy at s 259.8 to 261.6, probably a garage at the end of the driveway (guess)",
+   "address": "397",
+   "source": "seen"
+  },
+  {
+   "regions": [
+    {
+     "outline": [
+      [
+       263.0,
+       -18.0
+      ],
+      [
+       269.4,
+       -18.0
+      ],
+      [
+       269.4,
+       -35.0
+      ],
+      [
+       263.0,
+       -35.0
+      ]
+     ],
+     "colour": "#5f5b5b",
+     "material": "gravel"
+    }
+   ],
+   "skylights": [
+    {
+     "at": [
+      267.7,
+      -26.1
+     ],
+     "size": [
+      1.1,
+      1.15
+     ]
+    }
+   ],
+   "chimneys": [],
+   "vents": [
+    {
+     "at": [
+      268.2,
+      -23.6
+     ]
+    },
+    {
+     "at": [
+      264.5,
+      -24.95
+     ]
+    },
+    {
+     "at": [
+      263.85,
+      -25.8
+     ]
+    },
+    {
+     "at": [
+      264.8,
+      -26.6
+     ]
+    },
+    {
+     "at": [
+      268.3,
+      -28.65
+     ]
+    },
+    {
+     "at": [
+      268.3,
+      -29.5
+     ]
+    },
+    {
+     "at": [
+      264.3,
+      -28.0
+     ]
+    },
+    {
+     "at": [
+      264.45,
+      -28.7
+     ]
+    },
+    {
+     "at": [
+      267.1,
+      -28.5
+     ]
+    },
+    {
+     "at": [
+      268.6,
+      -30.4
+     ]
+    },
+    {
+     "at": [
+      267.7,
+      -31.1
+     ]
+    },
+    {
+     "at": [
+      268.0,
+      -23.1
+     ]
+    }
+   ],
+   "solar": [],
+   "features": "modern flat roof with parapet, twin of 397 mirrored; one large square white-framed skylight; recessed entrance with a flat canopy at s 263.5 to 265.4, probably a garage at the end of the driveway (guess)",
+   "address": "399",
+   "source": "seen"
+  }
+ ],
+ "road": [
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     246.8,
+     3.55
+    ],
+    [
+     246.7,
+     1.6
+    ],
+    [
+     246.5,
+     -0.7
+    ],
+    [
+     246.1,
+     -3.5
+    ],
+    [
+     246.0,
+     -4.9
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     248.3,
+     1.7
+    ],
+    [
+     248.8,
+     1.2
+    ],
+    [
+     249.2,
+     1.0
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     250.1,
+     3.4
+    ],
+    [
+     249.9,
+     1.7
+    ],
+    [
+     249.6,
+     0.5
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     250.05,
+     -0.35
+    ],
+    [
+     249.95,
+     -1.6
+    ],
+    [
+     249.85,
+     -2.9
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     249.2,
+     -2.8
+    ],
+    [
+     249.0,
+     -4.2
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     252.0,
+     0.7
+    ],
+    [
+     252.7,
+     0.5
+    ],
+    [
+     253.3,
+     0.75
+    ],
+    [
+     253.8,
+     0.5
+    ],
+    [
+     254.3,
+     0.55
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     253.0,
+     -2.7
+    ],
+    [
+     253.9,
+     -2.55
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     245.0,
+     -0.7
+    ],
+    [
+     247.0,
+     -0.7
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     259.0,
+     -0.8
+    ],
+    [
+     260.2,
+     -0.8
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     238.2,
+     1.3
+    ],
+    [
+     239.1,
+     0.95
+    ],
+    [
+     240.0,
+     0.75
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     257.5,
+     3.3
+    ],
+    [
+     257.3,
+     1.2
+    ],
+    [
+     257.0,
+     -2.8
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "colour": "darker",
+   "path": [
+    [
+     247.1,
+     3.4
+    ],
+    [
+     247.15,
+     0
+    ],
+    [
+     247.0,
+     -3.6
+    ],
+    [
+     246.8,
+     -4.9
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "colour": "darker",
+   "path": [
+    [
+     252.8,
+     3.5
+    ],
+    [
+     252.9,
+     0.7
+    ],
+    [
+     253.05,
+     -2.7
+    ],
+    [
+     253.0,
+     -4.6
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "colour": "darker",
+   "path": [
+    [
+     255.95,
+     -3.2
+    ],
+    [
+     255.9,
+     -1.0
+    ],
+    [
+     255.85,
+     1.65
+    ],
+    [
+     258.6,
+     1.7
+    ],
+    [
+     258.6,
+     -0.8
+    ],
+    [
+     258.7,
+     -3.2
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "colour": "darker",
+   "path": [
+    [
+     260.3,
+     0.9
+    ],
+    [
+     263.0,
+     1.0
+    ],
+    [
+     263.05,
+     -1.2
+    ],
+    [
+     260.35,
+     -1.25
+    ],
+    [
+     260.3,
+     0.9
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sealed_crack",
+   "colour": "darker",
+   "path": [
+    [
+     266.9,
+     -1.8
+    ],
+    [
+     266.85,
+     1.4
+    ],
+    [
+     270.0,
+     1.35
+    ],
+    [
+     272.0,
+     1.3
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "patch",
+   "colour": "lighter",
+   "outline": [
+    [
+     255.9,
+     1.65
+    ],
+    [
+     258.6,
+     1.7
+    ],
+    [
+     258.7,
+     -4.9
+    ],
+    [
+     255.95,
+     -4.9
+    ]
+   ],
+   "description": "old utility cut with a dark sealed edge, almost the colour of the road",
+   "source": "seen"
+  },
+  {
+   "kind": "patch",
+   "colour": "lighter",
+   "outline": [
+    [
+     260.3,
+     0.9
+    ],
+    [
+     263.0,
+     1.0
+    ],
+    [
+     263.05,
+     -1.2
+    ],
+    [
+     260.35,
+     -1.25
+    ]
+   ],
+   "description": "square utility cut with a dark sealed edge",
+   "source": "seen"
+  },
+  {
+   "kind": "patch",
+   "colour": "lighter",
+   "outline": [
+    [
+     266.9,
+     1.35
+    ],
+    [
+     271.9,
+     1.3
+    ],
+    [
+     271.9,
+     -4.9
+    ],
+    [
+     266.9,
+     -4.9
+    ]
+   ],
+   "description": "large repaved rectangle running on eastwards",
+   "source": "guess"
+  },
+  {
+   "kind": "patch",
+   "colour": "lighter",
+   "at": [
+    249.7,
+    -0.75
+   ],
+   "radius": 0.18,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    254.1,
+    2.5
+   ],
+   "radius": 0.2,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    254.25,
+    2.8
+   ],
+   "radius": 0.13,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    253.7,
+    2.5
+   ],
+   "radius": 0.16,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    253.9,
+    2.9
+   ],
+   "radius": 0.12,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    243.25,
+    2.4
+   ],
+   "radius": 0.13,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    242.4,
+    2.65
+   ],
+   "radius": 0.14,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    249.3,
+    -1.45
+   ],
+   "radius": 0.17,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    240.9,
+    0.95
+   ],
+   "radius": 0.15,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    246.1,
+    2.4
+   ],
+   "radius": 0.12,
+   "source": "seen"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    260.8,
+    4.4
+   ],
+   "radius": 0.35,
+   "source": "guess"
+  },
+  {
+   "kind": "stain",
+   "colour": "darker",
+   "at": [
+    252.0,
+    -8.0
+   ],
+   "radius": 0.3,
+   "source": "guess"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     238.5,
+     -2.8
+    ],
+    [
+     241.0,
+     -2.6
+    ],
+    [
+     243.4,
+     -2.9
+    ]
+   ],
+   "source": "guess"
+  },
+  {
+   "kind": "crack",
+   "colour": "darker",
+   "path": [
+    [
+     264.2,
+     -1.9
+    ],
+    [
+     265.4,
+     -2.6
+    ],
+    [
+     265.6,
+     -4.8
+    ]
+   ],
+   "source": "guess"
+  },
+  {
+   "kind": "catch_basin",
+   "colour": "darker",
+   "at": [
+    253.9,
+    -4.75
+   ],
+   "radius": 0.22,
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "colour": "lighter",
+   "at": [
+    246.45,
+    3.6
+   ],
+   "radius": 0.1,
+   "source": "seen"
+  },
+  {
+   "kind": "small_cover",
+   "colour": "lighter",
+   "at": [
+    253.85,
+    3.45
+   ],
+   "radius": 0.1,
+   "source": "seen"
+  },
+  {
+   "kind": "rough_edge",
+   "colour": "darker",
+   "path": [
+    [
+     250.3,
+     -5.0
+    ],
+    [
+     253.8,
+     -4.95
+    ],
+    [
+     256.5,
+     -4.95
+    ],
+    [
+     262.5,
+     -4.85
+    ],
+    [
+     266.5,
+     -4.85
+    ]
+   ],
+   "source": "seen"
+  },
+  {
+   "kind": "sidewalk_patch",
+   "colour": "lighter",
+   "outline": [
+    [
+     246.9,
+     3.7
+    ],
+    [
+     250.2,
+     3.7
+    ],
+    [
+     250.2,
+     5.2
+    ],
+    [
+     246.9,
+     5.2
+    ]
+   ],
+   "description": "newer sidewalk slabs across the pad entrance",
+   "source": "seen"
+  }
+ ],
+ "notes": [
+  {
+   "address": "330",
+   "text": "Best kept lawn on this side: small dense dark green rectangle, lavender-like edging along the drive, one round shrub at the porch corner. Two chairs on the porch."
+  },
+  {
+   "address": "332",
+   "text": "No front lawn: a grey asphalt pad in front of the porch with a row of pots and clipped balls behind it. Front doors of the pair are side by side in the middle, each with its own straight concrete walk."
+  },
+  {
+   "address": "334",
+   "text": "No lawn: loose mixed shrubs with a purple-leaved one against the porch, a small flagstone landing off the walk, and a low bed around the young ginkgo at the sidewalk."
+  },
+  {
+   "address": "336",
+   "text": "Narrow neat strip: small lawn between walk and pad, white boulder and stones at the sidewalk by the utility pole, white timber edging in front of the porch."
+  },
+  {
+   "address": "338",
+   "text": "Under the ginkgo: bright yellow-green clipped hedge all along the porch, a tall golden shrub at the corner, shade planting instead of lawn."
+  },
+  {
+   "address": "340",
+   "text": "No lawn: a big rounded shrub, pale boulders and mulch, with a tan paved path running along the porch and out to the shared driveway east of the house rather than to the sidewalk."
+  },
+  {
+   "address": "389",
+   "text": "Shady front garden under the Amur cork tree at the boulevard; a splash of coral-red flowers near the porch."
+  },
+  {
+   "address": "391",
+   "text": "Narrow brown-roofed gable house, front nearly hidden behind the Amur cork tree. White van-like car on a pale pad beside the garden."
+  },
+  {
+   "address": "395",
+   "text": "A big white-flowering shrub (hydrangea) at the end of a strip of dry grass is the eye-catcher; white-railed porch or balcony."
+  },
+  {
+   "address": "397",
+   "text": "397 and 399 are mirrored modern infill twins with flat roofs, tall and boxy: paved drives on the outer sides that run into shadow right up to the houses (probably built-in garages, guessed), the two entrances side by side in the middle, and one shared formal front garden between the drives with a saucer magnolia, low clipped hedge and two matching yellow shrubs in white stone planters."
+  },
+  {
+   "address": "399",
+   "text": "See 397: mirror image. Neat, symmetrical, low-maintenance front; the paving in front of the entrances is one continuous terrace."
+  }
+ ]
+}

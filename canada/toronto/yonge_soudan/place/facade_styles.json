@@ -1,0 +1,82 @@
+{
+  "about": "House and shop fronts typical of this part of Davisville Village, described by eye from openly licensed street photos. No photo pixels are used. 'seen' is roughly how many buildings of each kind the photos show, and sets how often a style is chosen. 'seen_tall_and_flat' is the same for houses over 8.6 m with a flat roof, where a modern_box counts 20 times: 60 makes brick rows, like the one of seven houses on Yonge near St Clair, as likely as 3 modern boxes.",
+  "sources": [
+    {"name": "KartaView", "licence": "CC BY-SA 4.0", "url": "https://kartaview.org",
+     "photos": {"on Soudan Avenue": ["130678483", "130678487", "130678493", "53422948", "53422947", "135410091", "135410089", "277898335", "277898333", "277898327",
+                                    "178818135", "178818141", "178818143", "178818145", "178818147", "178818149", "178818151", "178818153", "178818157"],
+                "on Yonge Street": ["130662527", "130662529", "130662531", "130662537", "130662539", "130662543", "130662545", "130662547", "130662549", "130662553", "130662557", "130662559", "130662563"],
+                "nearby streets": "2016 to 2018 sequences 891009, 476433, 930085, 1261137 and others within 700 m: Taunton Road, Brownlow Avenue, Belsize Drive, Davisville Avenue"}},
+    {"name": "Mapillary", "licence": "CC BY-SA 4.0", "url": "https://www.mapillary.com",
+     "photos": {"Manor Road East, April 26 2016, by @bootprint": "sequence through 43.70467, -79.38654"}}
+  ],
+  "houses": [
+    {
+      "id": "dormer_over_brick", "seen": 17,
+      "description": "Brick ground floor under a full-width porch; upper floor is a wide dormer clad in asphalt shingle or siding, often repainted differently on each half of a semi",
+      "lower": [["brick", "#9e644b", 5], ["brick", "#875b48", 3], ["brick", "#ab7658", 2], ["siding", "#dcd8cc", 1]],
+      "upper": [["shingle", "#5b4437", 4], ["shingle", "#38383a", 4], ["shingle", "#6e4038", 2], ["siding", "#b3a897", 3], ["siding", "#e4e1d8", 2], ["siding", "#6d7376", 2], ["stucco", "#b39a6d", 1]],
+      "halves_differ": 0.55, "ground_window": {"triple": 4, "pair": 3, "bay": 1}, "upper_window": {"two_singles": 6, "pair": 3},
+      "ornamental_gable": 0.3, "posts": [["brick", 6], ["square", 3], ["round", 1]], "shutters": 0.12, "arched": 0.0, "timbers": 0.0
+    },
+    {
+      "id": "square_brick", "seen": 18, "seen_tall_and_flat": 60,
+      "description": "Two full storeys of red, orange or brown brick under a hip roof, gently arched window heads or an upstairs bay, full porch on brick piers or white columns",
+      "lower": [["brick", "#a86c4f", 5], ["brick", "#8a5844", 4], ["brick", "#ba7f56", 3], ["brick", "#765241", 2], ["brick", "#d2c2ab", 1], ["brick", "#ebebeb", 1]],
+      "upper": null,
+      "halves_differ": 0.0, "ground_window": {"pair": 5, "triple": 3, "bay": 2}, "upper_window": {"pair": 4, "bay": 3, "two_singles": 3},
+      "ornamental_gable": 0.0, "posts": [["brick", 5], ["round", 3], ["square", 3]], "shutters": 0.05, "arched": 0.45, "timbers": 0.0
+    },
+    {
+      "id": "clapboard", "seen": 6,
+      "description": "Horizontal siding, white or a soft colour, with a shingled skirt roof over the porch and painted piers",
+      "lower": [["siding", "#e8e6df", 5], ["siding", "#c9b56f", 1], ["siding", "#a9b2b3", 2], ["siding", "#cfc6b4", 2]],
+      "upper": null,
+      "halves_differ": 0.4, "ground_window": {"triple": 3, "pair": 4}, "upper_window": {"triple": 3, "pair": 3, "two_singles": 3},
+      "ornamental_gable": 0.2, "posts": [["painted_brick", 4], ["square", 4]], "shutters": 0.2, "arched": 0.0, "timbers": 0.0
+    },
+    {
+      "id": "half_timbered", "seen": 3,
+      "description": "White or cream stucco with dark timbers upstairs, brick or painted brick below, dark window frames",
+      "lower": [["brick", "#ebebeb", 2], ["brick", "#99644c", 3]],
+      "upper": [["stucco", "#e6e1d4", 1], ["stucco", "#d9cfb8", 1]],
+      "halves_differ": 0.0, "ground_window": {"triple": 3, "pair": 2}, "upper_window": {"triple": 2, "pair": 3},
+      "ornamental_gable": 0.0, "posts": [["painted_brick", 2], ["brick", 3]], "shutters": 0.0, "arched": 0.0, "timbers": 1.0
+    },
+    {
+      "id": "refaced_stucco", "seen": 12,
+      "description": "Older house refaced in beige or grey stucco with moulded window surrounds, small-pane windows and iron railings",
+      "lower": [["stucco", "#b9ab8f", 4], ["stucco", "#a99a80", 2], ["stucco", "#cbc3b2", 2], ["stucco", "#8f8a80", 1]],
+      "upper": null,
+      "halves_differ": 0.3, "ground_window": {"pair": 4, "triple": 3}, "upper_window": {"two_singles": 4, "pair": 3},
+      "ornamental_gable": 0.35, "posts": [["stucco", 5], ["square", 2]], "shutters": 0.0, "arched": 0.0, "timbers": 0.0
+    },
+    {
+      "id": "modern_box", "seen": 3,
+      "description": "Recent flat-roofed infill: dark stucco, pale stone and wood panels, large black-framed windows, thin flat canopy, sometimes a garage in the front",
+      "lower": [["stone", "#b5aea2", 3], ["brick", "#6b6662", 2], ["stucco", "#6a645d", 2]],
+      "upper": [["stucco", "#6f675d", 3], ["stucco", "#d8d4cb", 2], ["stucco", "#45474a", 2], ["wood", "#8a5d3b", 2]],
+      "halves_differ": 0.0, "ground_window": {"large": 1}, "upper_window": {"large": 3, "wide_low": 2, "tall_pair": 2},
+      "ornamental_gable": 0.0, "posts": [["steel", 1]], "shutters": 0.0, "arched": 0.0, "timbers": 0.0
+    }
+  ],
+  "trims": {"traditional": [["#eeece6", 9], ["#d8cfbc", 2], ["#4a3a30", 2], ["#2f3133", 2]], "modern": [["#1f2123", 1]]},
+  "doors": [["#8e1f22", 4], ["#23262a", 4], ["#e6e3dc", 4], ["#5b3522", 4], ["#27384f", 2], ["#2f4a3a", 2], ["#7a7d7c", 2], ["#b9862f", 1]],
+  "railings": [["wood", "#e9e7e0", 5], ["wood", "#7a5a40", 3], ["iron", "#222325", 4], ["brick", null, 2], [null, null, 1]],
+  "shops": {
+    "description": "Two and three storey brick shop rows on Mount Pleasant Road: glass fronts and coloured signs below, plain windows above, some painted grey. Shops described from photos (facade_observations.json) lend their walls too, once each",
+    "walls": [["brick", "#99644c", 5], ["brick", "#815e4d", 3], ["brick", "#ceb597", 2], ["brick", "#818183", 2], ["stucco", "#c8c1b2", 2]],
+    "signs": [["#1f2a33", 3], ["#7d1f22", 2], ["#224a35", 2], ["#d8d3c6", 2], ["#c0642b", 1], ["#294a6d", 1], ["#5a2d4f", 1]],
+    "awning": 0.4
+  },
+  "window_walls": {
+    "description": "Towers and offices, by the look of those around Yonge and Eglinton. bay, storey: size of one cell of the grid in metres. window: share of a cell's width and height that is glass. walls: material, colour and how often. Walls of buildings described from photos (facade_observations.json) are added to these, once each. ground: colour of the ground floor",
+    "glass_tower": {"bay": 1.5, "storey": 2.95, "window": [0.95, 0.84], "walls": [["concrete", "#8f979b", 3], ["concrete", "#6f7a80", 2], ["concrete", "#c3c6c6", 2]], "ground": "#3c4144", "balconies": true},
+    "concrete_slabs": {"bay": 3.3, "storey": 2.8, "window": [0.72, 0.56], "walls": [["concrete", "#b9b2a5", 3], ["concrete", "#c9c4b8", 2], ["concrete", "#a59a8a", 1]], "ground": "#6a655c", "balconies": true},
+    "punched_brick": {"bay": 3.0, "storey": 2.8, "window": [0.52, 0.52], "walls": [["brick", "#8a5a46", 3], ["brick", "#a98b6c", 2], ["brick", "#7a4a3a", 1]], "ground": "#5d4a3e", "balconies": true},
+    "mid_rise": {"bay": 2.4, "storey": 3.0, "window": [0.78, 0.74], "walls": [["concrete", "#4c4f52", 2], ["concrete", "#d2cec5", 2], ["brick", "#8b6a55", 1]], "ground": "#3a3c3e", "balconies": true},
+    "office_glass": {"bay": 1.5, "storey": 3.7, "window": [0.95, 0.72], "walls": [["concrete", "#56636c", 2], ["concrete", "#3f464b", 2], ["concrete", "#7f8a8f", 1]], "ground": "#3a3f42", "balconies": false},
+    "office_bands": {"bay": 1.8, "storey": 3.6, "window": [1.0, 0.46], "walls": [["concrete", "#bcb5a7", 3], ["brick", "#8a6a55", 2], ["concrete", "#d4d0c6", 1]], "ground": "#57534c", "balconies": false},
+    "office_punched": {"bay": 2.2, "storey": 3.6, "window": [0.66, 0.55], "walls": [["brick", "#9a7a62", 2], ["concrete", "#b7afa2", 2], ["brick", "#7a4e3e", 1]], "ground": "#4d4a46", "balconies": false},
+    "bare_floors": {"bay": 7.0, "storey": 3.2, "window": [0.94, 0.88], "walls": [["concrete", "#a9a69e", 1]], "ground": "#a9a69e", "balconies": false}
+  }
+}

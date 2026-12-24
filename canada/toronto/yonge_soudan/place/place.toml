@@ -1,0 +1,289 @@
+# Midtown Toronto: Soudan Avenue from Bayview to Yonge, and Yonge Street from Eglinton to the lake.
+# Read by pipeline/site_config.py and pipeline/streets.py. places/README.md explains how to add a street.
+
+name = "Midtown Toronto"      # shown as the title of the page
+contributor = "mradamcole"    # who made it: a GitHub name or nickname, which gives its streets their colour on the overview map. A street may have its own
+
+# Streets without lot descriptions of their own borrow gardens from this one (the key of a street below).
+gardens_from = "soudan"
+
+# Shown in the viewer. Every source used for this place has to be credited here.
+attribution = [
+    "Map data © OpenStreetMap contributors (ODbL)",
+    "Contains information licensed under the Open Government Licence – Ontario",
+    "Contains information licensed under the Open Government Licence – Toronto",
+    "House fronts described from photos by KartaView, Mapillary and Panoramax contributors (CC BY-SA 4.0)",
+]
+
+# Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
+[shared]
+folder = "canada/toronto/yonge_soudan"  # <country>/<city>/<unique name>, in small letters, digits and underscores
+covers = "Yonge Street from Eglinton Avenue to Queens Quay, Soudan Avenue from Yonge Street to Bayview Avenue, and Mount Pleasant Road from Eglinton Avenue to Davisville Avenue"
+authored = 2026-12-23  # when it was made
+notes = "25 landmarks and many fronts are described from photos; other fronts are guesses"
+
+
+# ---------------------------------------------------------------- where it is
+
+[frame]
+crs = "EPSG:2958"           # NAD83(CSRS) / UTM 17N, the coordinate system of the LiDAR, in metres; everything is measured in it
+# The point that is 0, 0, 0 in the world files: Mount Pleasant / Soudan at road level. x, y, and metres above sea level.
+# All lot descriptions and world files depend on it, so do not change it.
+origin = [629776.3670355417, 4840490.13433214, 157.92]
+latitude = 43.7060          # latitude, longitude and time zone place the sun in the viewer
+longitude = -79.3893
+time_zone = "America/Toronto"
+
+
+# ---------------------------------------------------------------- what to download (pipeline/fetch_sources.py)
+
+# Which pieces of the aerial photo, squares of LiDAR and tree records are needed follows from the streets below.
+
+[map]
+file = "midtown_osm.json"  # name in data/raw/osm/; choose a new one after changing the area, as files that exist are kept
+area = "43.6380,-79.4020,43.7100,-79.3700"  # south, west, north and east edge of the area around the streets, in degrees
+
+# The aerial photo comes in pieces, numbered eastwards and northwards from one corner.
+[aerial]
+west = 629701.0             # the south-western corner of piece 0, 0, in the coordinate system above
+south = 4840415.0
+pixel_m = 0.08              # size of a pixel on the ground
+piece_pixels = [2920, 3080] # width and height of a piece
+leaves = true               # taken in summer: ground that is not green is paved. false for a photo from winter or early spring
+
+
+# Which module in pipeline/adapters/ provides which kind of data. A kind that is left out does not exist here, and the model goes without it.
+[sources]
+lidar = "toronto"           # heights of ground, buildings and trees
+photo = "toronto"           # the aerial photo
+surfaces = "toronto"        # outlines of roads and sidewalks
+points = "toronto"          # hydrants, manholes, valves and litter bins
+poles = "toronto"           # poles with street lights, signals and wires
+trees = "toronto"           # species and trunks of street trees
+blocks = "toronto"          # simple shapes of the buildings further around
+
+
+# ---------------------------------------------------------------- the streets
+
+# From curb to curb, in metres. Soudan and Yonge were measured on the LiDAR; Mount Pleasant on the City's road outlines.
+# Streets that are not listed get a width for their class (ROAD_WIDTH_BY_CLASS_M in pipeline/build_world.py).
+[road_widths_m]
+"Soudan Avenue" = 8.5
+"Mount Pleasant Road" = 18.3
+"Yonge Street" = 16.6
+
+# Distances across a street are in metres from its centreline: positive to the left of the way from start to end, negative
+# to the right. Fields that are left out have the default given in the Street class in pipeline/streets.py.
+# The order matters: "soudan" is built first, as the others borrow its gardens and meet its ground.
+
+[[streets]]                 # measured on the LiDAR and the aerial photo when this was the only street; the lots are described relative to this line
+key = "soudan"              # names its files in world/ and its folder in lots/
+name = "Soudan Avenue"      # as in OpenStreetMap, like all street names below
+start = "Mount Pleasant Road"  # the crossing streets between which it runs
+end = "Bayview Avenue"
+curbs = [3.6, -5.0]         # the left and the right curb
+sidewalks = [[3.76, 5.4], [-6.95, -5.16]]  # from and to: the left and the right sidewalk
+lanes = { middle = -0.72, width = 3.55, count = 2 }  # where the two directions meet, width of one lane, number of all together
+drive = [-3.0, 0.2]         # where cars keep: those going from start to end, and those coming the other way
+ride = [-2.2, 2.2]          # the same for cyclists
+numbers_grow = [1, 0]       # house numbers go up towards the east (x, y)
+is_centred = false          # keep the mapped line, as the lots are described relative to it; otherwise it is moved to the middle between the curbs
+wires_side = "left"         # poles on this side carry wires, as seen in the City's 2025 aerial photo
+signals_at = ["Mount Pleasant Road", "Bayview Avenue"]  # crossing streets with traffic lights
+margins = [17, 75]          # how far the model goes on beyond the start and the end; it meets soudan_west 17 m west of Mount Pleasant
+
+[[streets]]
+key = "soudan_west"
+name = "Soudan Avenue"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.0], [-5.9, -4.46]]
+lanes = { middle = -0.6, width = 3.5, count = 2 }
+drive = [-2.4, 0.9]
+ride = [-2.4, 2.4]
+numbers_grow = [1, 0]
+wires_side = "left"
+signals_at = ["Yonge Street", "Mount Pleasant Road"]
+margins = [0, -17]          # stops 17 m before Mount Pleasant, where soudan begins
+joins = "yonge"             # its sections begin beside those of this street
+
+[[streets]]
+key = "yonge"
+name = "Yonge Street"
+start = "Eglinton Avenue East"
+end = "Davisville Avenue"
+curbs = [8.3, -8.3]
+sidewalks = [[8.46, 13.2], [-13.2, -8.46]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.0, 5.0]
+numbers_grow = [0, 1]       # towards the north
+speed_limit = 40            # km/h
+is_main = true              # shops and offices up to the sidewalk instead of houses with front gardens
+signals_at = ["Eglinton Avenue East", "Berwick Avenue", "Soudan Avenue", "Manor Road East", "Belsize Drive", "Davisville Avenue"]
+joined_by = "soudan_west"   # the street that has "joins" set to this one
+margins = [75, 0]           # goes straight on into the next stretch
+
+# From here to the lake Yonge changes its width several times. Every width is a stretch of its own, which begins where the one
+# before ends. Curbs and sidewalks are the medians of the City's survey, measured every 4 m; lights are those on the map.
+
+[[streets]]                 # Deer Park; passes under the Beltline trail
+key = "yonge_deer_park"
+name = "Yonge Street"
+start = "Davisville Avenue"
+end = "Heath Street East"
+curbs = [8.25, -8.25]
+sidewalks = [[10.45, 12.65], [-12.65, -10.45]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.55, 6.55]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Davisville Avenue", "Merton Street", "Heath Street East", "Heath Street West"]
+margins = [0, 0]
+
+[[streets]]                 # past St. Clair and down the hill to Summerhill
+key = "yonge_st_clair"
+name = "Yonge Street"
+start = "Heath Street East"
+end = "Shaftesbury Avenue"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.75], [-10.75, -6.61]]
+lanes = { middle = 0.0, width = 3.1, count = 4 }
+drive = [-1.55, 1.55]
+ride = [-4.75, 4.75]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Heath Street East", "St. Clair Avenue East", "St. Clair Avenue West", "Rosehill Avenue", "Woodlawn Avenue East", "Woodlawn Avenue West", "Shaftesbury Avenue"]
+margins = [0, 0]
+
+[[streets]]                 # under the railway bridge at Summerhill
+key = "yonge_summerhill"
+name = "Yonge Street"
+start = "Shaftesbury Avenue"
+end = "Marlborough Avenue"
+curbs = [8.75, -8.75]
+sidewalks = [[8.91, 13.15], [-13.15, -8.91]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.05, 7.05]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Shaftesbury Avenue", "Scrivener Square", "Marlborough Avenue"]
+margins = [0, 0]
+
+[[streets]]                 # Rosedale and Yorkville
+key = "yonge_rosedale"
+name = "Yonge Street"
+start = "Marlborough Avenue"
+end = "Bloor Street East"
+curbs = [6.5, -6.5]
+sidewalks = [[6.66, 10.1], [-10.1, -6.66]]
+lanes = { middle = 0.0, width = 3.1, count = 4 }
+drive = [-1.55, 1.55]
+ride = [-4.8, 4.8]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Marlborough Avenue", "Rowanwood Avenue", "Crescent Road", "Aylmer Avenue", "Belmont Street", "Davenport Road", "Church Street", "Yorkville Avenue", "Bloor Street East", "Bloor Street West"]
+margins = [0, 0]
+
+[[streets]]                 # Bloor to College, past Wellesley
+key = "yonge_bloor"
+name = "Yonge Street"
+start = "Bloor Street East"
+end = "College Street"
+curbs = [6.5, -6.5]
+sidewalks = [[6.66, 10.1], [-10.1, -6.66]]
+lanes = { middle = 0.0, width = 3.1, count = 4 }
+drive = [-1.55, 1.55]
+ride = [-4.8, 4.8]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Bloor Street East", "Bloor Street West", "Charles Street East", "Gloucester Street", "Irwin Avenue", "Wellesley Street East", "Wellesley Street West", "Alexander Street", "Grosvenor Street", "College Street", "Carlton Street"]
+margins = [0, 0]
+
+[[streets]]                 # a narrow island divides its northern half
+key = "yonge_college"
+name = "Yonge Street"
+start = "College Street"
+end = "Gerrard Street West"
+curbs = [8.4, -8.4]
+sidewalks = [[8.56, 12.9], [-12.9, -8.56]]
+lanes = { middle = 0.0, width = 3.4, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-6.7, 6.7]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street", "Carlton Street", "Gerrard Street East", "Gerrard Street West"]
+margins = [0, 0]
+
+[[streets]]                 # Dundas Square, the theatres and the financial district
+key = "yonge_downtown"
+name = "Yonge Street"
+start = "Gerrard Street West"
+end = "Front Street West"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.05], [-10.05, -6.61]]
+lanes = { middle = 0.0, width = 3.1, count = 4 }
+drive = [-1.55, 1.55]
+ride = [-4.75, 4.75]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Gerrard Street East", "Gerrard Street West", "Gould Street", "Dundas Street East", "Dundas Street West", "Shuter Street", "Richmond Street East", "Richmond Street West", "Adelaide Street East", "Adelaide Street West", "King Street East", "King Street West", "Wellington Street East", "Wellington Street West", "Front Street East", "Front Street West"]
+margins = [0, 0]
+
+[[streets]]                 # under the tracks of Union Station and the Gardiner Expressway
+key = "yonge_harbour"
+name = "Yonge Street"
+start = "Front Street West"
+end = "Queens Quay West"
+curbs = [9.35, -9.35]
+sidewalks = [[9.51, 12.85], [-12.85, -9.51]]
+lanes = { middle = 0.0, width = 3.4, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-7.65, 7.65]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Front Street East", "Front Street West", "The Esplanade", "Lake Shore Boulevard West", "Harbour Street", "Queens Quay East", "Queens Quay West"]
+margins = [0, 75]
+
+[[streets]]                 # crosses Soudan, which comes first and so owns the ground at the crossing; measured by pipeline/measure_streets.py
+key = "mount_pleasant"
+name = "Mount Pleasant Road"
+start = "Eglinton Avenue East"
+end = "Davisville Avenue"
+curbs = [9.13, -9.13]
+sidewalks = [[9.29, 13.15], [-13.21, -9.29]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.43, 7.43]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Eglinton Avenue East", "Soudan Avenue", "Manor Road East", "Belsize Drive", "Davisville Avenue"]
+
+
+# ---------------------------------------------------------------- the rides
+
+# What can be ridden, in the order of the menu in the viewer. A minus in front of a street means from its end to its start.
+
+[[rides]]
+name = "Soudan and Yonge: Bayview to Queens Quay"
+streets = ["-soudan", "-soudan_west", "yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour"]
+
+[[rides]]
+name = "Yonge: Eglinton to Queens Quay"
+streets = ["yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour"]
+
+[[rides]]
+name = "Mount Pleasant: Eglinton to Davisville"
+streets = ["mount_pleasant"]
