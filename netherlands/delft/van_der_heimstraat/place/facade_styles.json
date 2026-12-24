@@ -1,0 +1,522 @@
+{
+  "about": "Not described from Delft yet: this is a copy of the styles of washington-kilbourne, the nearest there are, as the houses of this quarter are brick rows too. What follows is about the originals. Fronts of brick row houses in Mount Pleasant, Washington, D.C., described by eye from three openly licensed old photos of streets beside Kilbourne Place. How common each style is ('seen') is a guess from about a dozen fronts, and so are the colours, as the photos are black and white; the material of each wall comes from the tax records. 'only_where_recorded' holds typical colours of materials that none of the photos show. Doors, railings, shops and tall buildings are still those described in Toronto.",
+  "sources": [
+    {
+      "name": "Wikimedia Commons",
+      "licence": "CC BY 2.0",
+      "by": "rockcreek",
+      "photos": [
+        "1719 Lamont St., NW (still standing) (4120077778) (3).jpg",
+        "1728-1734 Lamont St., NW (still standing) (5238008495) (3).jpg",
+        "17th St., NW between Kilbourne and Lamont (still standing) (581548837) (3).jpg"
+      ]
+    }
+  ],
+  "only_where_recorded": [
+    ["stucco", "#d9d2c2", 3],
+    ["stucco", "#c9b99a", 1],
+    ["stucco", "#a9a59c", 1],
+    ["siding", "#d5d6d2", 1]
+  ],
+  "houses": [
+    {
+      "id": "row_with_bay",
+      "seen": 9,
+      "seen_tall_and_flat": 9,
+      "description": "Brick row house of three storeys; a shallow bay beside the door rises through the lower two, pale lintels with keystones, cornice on top",
+      "lower": [
+        [
+          "brick",
+          "#8a4a3a",
+          5
+        ],
+        [
+          "brick",
+          "#7a4034",
+          4
+        ],
+        [
+          "brick",
+          "#96584a",
+          3
+        ],
+        [
+          "brick",
+          "#6b3a31",
+          2
+        ],
+        [
+          "brick",
+          "#b08d6c",
+          2
+        ],
+        [
+          "brick",
+          "#d9d3c6",
+          1
+        ],
+        [
+          "brick",
+          "#9aa0a0",
+          1
+        ]
+      ],
+      "upper": null,
+      "halves_differ": 0.6,
+      "ornamental_gable": 0.0,
+      "posts": [
+        [
+          "round",
+          5
+        ],
+        [
+          "square",
+          3
+        ],
+        [
+          "brick",
+          2
+        ]
+      ],
+      "shutters": 0.3,
+      "arched": 0.35,
+      "timbers": 0.0,
+      "ground_window": {
+        "bay": 6,
+        "pair": 2
+      },
+      "upper_window": {
+        "bay": 5,
+        "two_singles": 2
+      }
+    },
+    {
+      "id": "flat_row",
+      "seen": 5,
+      "seen_tall_and_flat": 5,
+      "description": "Flat brick front with single sash windows in rows, a pale band above the ground floor and a cornice",
+      "lower": [
+        [
+          "brick",
+          "#8a4a3a",
+          5
+        ],
+        [
+          "brick",
+          "#7a4034",
+          4
+        ],
+        [
+          "brick",
+          "#96584a",
+          3
+        ],
+        [
+          "brick",
+          "#6b3a31",
+          2
+        ],
+        [
+          "brick",
+          "#b08d6c",
+          2
+        ],
+        [
+          "brick",
+          "#d9d3c6",
+          1
+        ],
+        [
+          "brick",
+          "#9aa0a0",
+          1
+        ]
+      ],
+      "upper": null,
+      "halves_differ": 0.6,
+      "ornamental_gable": 0.0,
+      "posts": [
+        [
+          "round",
+          5
+        ],
+        [
+          "square",
+          3
+        ],
+        [
+          "brick",
+          2
+        ]
+      ],
+      "shutters": 0.15,
+      "arched": 0.1,
+      "timbers": 0.0,
+      "ground_window": {
+        "pair": 3,
+        "triple": 1
+      },
+      "upper_window": {
+        "two_singles": 5,
+        "pair": 2
+      }
+    }
+  ],
+  "trims": {
+    "traditional": [
+      [
+        "#eeece6",
+        9
+      ],
+      [
+        "#d8cfbc",
+        2
+      ],
+      [
+        "#4a3a30",
+        2
+      ],
+      [
+        "#2f3133",
+        2
+      ]
+    ],
+    "modern": [
+      [
+        "#1f2123",
+        1
+      ]
+    ]
+  },
+  "doors": [
+    [
+      "#8e1f22",
+      4
+    ],
+    [
+      "#23262a",
+      4
+    ],
+    [
+      "#e6e3dc",
+      4
+    ],
+    [
+      "#5b3522",
+      4
+    ],
+    [
+      "#27384f",
+      2
+    ],
+    [
+      "#2f4a3a",
+      2
+    ],
+    [
+      "#7a7d7c",
+      2
+    ],
+    [
+      "#b9862f",
+      1
+    ]
+  ],
+  "railings": [
+    [
+      "wood",
+      "#e9e7e0",
+      5
+    ],
+    [
+      "wood",
+      "#7a5a40",
+      3
+    ],
+    [
+      "iron",
+      "#222325",
+      4
+    ],
+    [
+      "brick",
+      null,
+      2
+    ],
+    [
+      null,
+      null,
+      1
+    ]
+  ],
+  "shops": {
+    "description": "Two and three storey brick shop rows on Mount Pleasant Road: glass fronts and coloured signs below, plain windows above, some painted grey. Shops described from photos (facade_observations.json) lend their walls too, once each",
+    "walls": [
+      [
+        "brick",
+        "#99644c",
+        5
+      ],
+      [
+        "brick",
+        "#815e4d",
+        3
+      ],
+      [
+        "brick",
+        "#ceb597",
+        2
+      ],
+      [
+        "brick",
+        "#818183",
+        2
+      ],
+      [
+        "stucco",
+        "#c8c1b2",
+        2
+      ]
+    ],
+    "signs": [
+      [
+        "#1f2a33",
+        3
+      ],
+      [
+        "#7d1f22",
+        2
+      ],
+      [
+        "#224a35",
+        2
+      ],
+      [
+        "#d8d3c6",
+        2
+      ],
+      [
+        "#c0642b",
+        1
+      ],
+      [
+        "#294a6d",
+        1
+      ],
+      [
+        "#5a2d4f",
+        1
+      ]
+    ],
+    "awning": 0.4
+  },
+  "window_walls": {
+    "description": "Towers and offices, by the look of those around Yonge and Eglinton. bay, storey: size of one cell of the grid in metres. window: share of a cell's width and height that is glass. walls: material, colour and how often. Walls of buildings described from photos (facade_observations.json) are added to these, once each. ground: colour of the ground floor",
+    "glass_tower": {
+      "bay": 1.5,
+      "storey": 2.95,
+      "window": [
+        0.95,
+        0.84
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#8f979b",
+          3
+        ],
+        [
+          "concrete",
+          "#6f7a80",
+          2
+        ],
+        [
+          "concrete",
+          "#c3c6c6",
+          2
+        ]
+      ],
+      "ground": "#3c4144",
+      "balconies": true
+    },
+    "concrete_slabs": {
+      "bay": 3.3,
+      "storey": 2.8,
+      "window": [
+        0.72,
+        0.56
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#b9b2a5",
+          3
+        ],
+        [
+          "concrete",
+          "#c9c4b8",
+          2
+        ],
+        [
+          "concrete",
+          "#a59a8a",
+          1
+        ]
+      ],
+      "ground": "#6a655c",
+      "balconies": true
+    },
+    "punched_brick": {
+      "bay": 3.0,
+      "storey": 2.8,
+      "window": [
+        0.52,
+        0.52
+      ],
+      "walls": [
+        [
+          "brick",
+          "#8a5a46",
+          3
+        ],
+        [
+          "brick",
+          "#a98b6c",
+          2
+        ],
+        [
+          "brick",
+          "#7a4a3a",
+          1
+        ]
+      ],
+      "ground": "#5d4a3e",
+      "balconies": true
+    },
+    "mid_rise": {
+      "bay": 2.4,
+      "storey": 3.0,
+      "window": [
+        0.78,
+        0.74
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#4c4f52",
+          2
+        ],
+        [
+          "concrete",
+          "#d2cec5",
+          2
+        ],
+        [
+          "brick",
+          "#8b6a55",
+          1
+        ]
+      ],
+      "ground": "#3a3c3e",
+      "balconies": true
+    },
+    "office_glass": {
+      "bay": 1.5,
+      "storey": 3.7,
+      "window": [
+        0.95,
+        0.72
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#56636c",
+          2
+        ],
+        [
+          "concrete",
+          "#3f464b",
+          2
+        ],
+        [
+          "concrete",
+          "#7f8a8f",
+          1
+        ]
+      ],
+      "ground": "#3a3f42",
+      "balconies": false
+    },
+    "office_bands": {
+      "bay": 1.8,
+      "storey": 3.6,
+      "window": [
+        1.0,
+        0.46
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#bcb5a7",
+          3
+        ],
+        [
+          "brick",
+          "#8a6a55",
+          2
+        ],
+        [
+          "concrete",
+          "#d4d0c6",
+          1
+        ]
+      ],
+      "ground": "#57534c",
+      "balconies": false
+    },
+    "office_punched": {
+      "bay": 2.2,
+      "storey": 3.6,
+      "window": [
+        0.66,
+        0.55
+      ],
+      "walls": [
+        [
+          "brick",
+          "#9a7a62",
+          2
+        ],
+        [
+          "concrete",
+          "#b7afa2",
+          2
+        ],
+        [
+          "brick",
+          "#7a4e3e",
+          1
+        ]
+      ],
+      "ground": "#4d4a46",
+      "balconies": false
+    },
+    "bare_floors": {
+      "bay": 7.0,
+      "storey": 3.2,
+      "window": [
+        0.94,
+        0.88
+      ],
+      "walls": [
+        [
+          "concrete",
+          "#a9a69e",
+          1
+        ]
+      ],
+      "ground": "#a9a69e",
+      "balconies": false
+    }
+  }
+}

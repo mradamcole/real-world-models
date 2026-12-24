@@ -1,0 +1,95 @@
+# Hof van Delft, Delft: Van der Heimstraat, a street of brick row houses built around 1930.
+# Written by pipeline/new_place.py, and yours to change. Read by pipeline/site_config.py and pipeline/streets.py.
+# places/README.md explains how to add a street; places/toronto-midtown/place.toml shows more of what can be said about one.
+
+name = "Hof van Delft, Delft"  # shown as the title of the page
+contributor = "mradamcole"  # who made it, as shown on the overview map
+
+# Shown in the viewer. Every source used for this place has to be credited here.
+attribution = [
+    "Map data © OpenStreetMap contributors (ODbL)",
+    "Roads, sidewalks, covers and street lights: Basisregistratie Grootschalige Topografie (CC0 1.0)",
+    "LiDAR: Actueel Hoogtebestand Nederland, AHN5 or AHN6 (CC BY 4.0)",
+    "Aerial photo 2025: beeldmateriaal.nl (CC BY 4.0)",
+    "Buildings: 3DBAG by 3D geoinformation research group and 3DGI (CC BY 4.0)",
+    "Trees in Delft: Gemeente Delft (CC BY 4.0)",
+]
+
+# Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
+[shared]
+folder = "netherlands/delft/van_der_heimstraat"  # <country>/<city>/<unique name>, in small letters, digits and underscores
+covers = "Van der Heimstraat from Westplantsoen to Willemstraat"
+authored = 2026-12-24  # when it was made
+notes = "Shapes are measured; house fronts are guesses in the style of Washington"
+
+
+# ---------------------------------------------------------------- where it is
+
+[frame]
+crs = "EPSG:28992"  # the coordinate system of the city's own data, in metres
+# The point that is 0, 0, 0 in the world files: the middle of the chosen area, near ground level. x, y, and metres above sea level.
+# All world files depend on it, so do not change it.
+origin = [83667.0, 447347.0, 0.0]
+latitude = 52.0099  # latitude, longitude and time zone place the sun in the viewer
+longitude = 4.3482
+time_zone = "Europe/Amsterdam"
+
+
+# ---------------------------------------------------------------- what to download (pipeline/fetch_sources.py)
+
+[map]
+file = "map.json"  # name in data/raw/delft-heimstraat/osm/; choose a new one after changing the area, as files that exist are kept
+area = "52.0025,4.3375,52.0173,4.3589"  # south, west, north and east edge of the area around the streets, in degrees
+
+# The aerial photo comes in pieces, numbered eastwards and northwards from one corner.
+[aerial]
+west = 83592.0  # the south-western corner of piece 0, 0, in the coordinate system above
+south = 447272.0
+pixel_m = 0.08  # size of a pixel on the ground
+piece_pixels = [2400, 2400]  # width and height of a piece
+leaves = false  # whether it was taken while lawns are green. If not, ground that is not green may well be a garden
+
+# Which module in pipeline/adapters/ provides which kind of data. A kind that is left out does not exist here, and the model goes without it.
+[sources]
+lidar = "netherlands"    # heights of ground, buildings and trees
+photo = "netherlands"    # the aerial photo
+surfaces = "netherlands" # outlines of roads and sidewalks
+points = "netherlands"   # hydrants and the like
+poles = "netherlands"    # street lights and other poles
+trees = "netherlands"    # species and trunks of street trees
+blocks = "netherlands"   # simple shapes of the buildings further around
+
+
+# ---------------------------------------------------------------- the streets
+
+# From curb to curb, in metres, by name. Streets that are not listed get a width for their class (ROAD_WIDTH_BY_CLASS_M in pipeline/build_world.py).
+[road_widths_m]
+"Van der Heimstraat" = 8.88
+
+# Distances across a street are in metres from its centreline: positive to the left of the way from start to end, negative
+# to the right. Fields that are left out have the default given in the Street class in pipeline/streets.py.
+# Where two streets meet, the one that comes first owns the ground, so put the most important one first.
+
+# Measured by pipeline/measure_streets.py, except for lanes, drive and ride: 1.8 m on either side are parking bays, which leaves 5.4 m between them.
+[[streets]]
+key = "heimstraat"
+name = "Van der Heimstraat"
+start = "Westplantsoen"
+end = "Willemstraat"
+curbs = [4.44, -4.44]
+sidewalks = [[4.6, 8.09], [-7.9, -4.6]]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.35, 1.35]
+ride = [-1.7, 1.7]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = []
+
+
+# ---------------------------------------------------------------- the rides
+
+# What can be ridden, in the order of the menu in the viewer. A minus in front of a street means from its end to its start.
+
+[[rides]]
+name = "Van der Heimstraat: Westplantsoen to Willemstraat"
+streets = ["heimstraat"]
