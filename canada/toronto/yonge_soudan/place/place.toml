@@ -1,4 +1,4 @@
-# Midtown Toronto: Soudan Avenue from Bayview to Yonge, and Yonge Street from Eglinton to the lake.
+# Midtown Toronto: Soudan Avenue from Bayview to Yonge, Yonge Street from Eglinton to the lake, and the waterfront from Bathurst to the Leslie Street Spit.
 # Read by pipeline/site_config.py and pipeline/streets.py. places/README.md explains how to add a street.
 
 name = "Midtown Toronto"      # shown as the title of the page
@@ -18,9 +18,9 @@ attribution = [
 # Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
 [shared]
 folder = "canada/toronto/yonge_soudan"  # <country>/<city>/<unique name>, in small letters, digits and underscores
-covers = "Yonge Street from Eglinton Avenue to Queens Quay, Soudan Avenue from Yonge Street to Bayview Avenue, and Mount Pleasant Road from Eglinton Avenue to Davisville Avenue"
-authored = 2026-12-23  # when it was made
-notes = "25 landmarks and many fronts are described from photos; other fronts are guesses"
+covers = "Yonge Street from Eglinton Avenue to Queens Quay, Soudan Avenue from Yonge Street to Bayview Avenue, Mount Pleasant Road from Eglinton Avenue to Davisville Avenue, and the waterfront: Queens Quay from Bathurst Street to Parliament Street, the Distillery and Canary districts, Cherry Street, Unwin Avenue and the Leslie Street Spit"
+authored = 2026-12-24  # when it was made
+notes = "Over 80 landmarks, over 110 free-standing structures and many fronts are described from photos; other fronts are guesses"
 
 
 # ---------------------------------------------------------------- where it is
@@ -40,8 +40,12 @@ time_zone = "America/Toronto"
 # Which pieces of the aerial photo, squares of LiDAR and tree records are needed follows from the streets below.
 
 [map]
-file = "midtown_osm.json"  # name in data/raw/osm/; choose a new one after changing the area, as files that exist are kept
-area = "43.6380,-79.4020,43.7100,-79.3700"  # south, west, north and east edge of the area around the streets, in degrees
+file = "midtown_waterfront_osm.json"  # name in data/raw/osm/; choose a new one after changing the area, as files that exist are kept
+# South, west, north and east edge of the area around the streets, in degrees. Several areas may overlap; two small ones spare the map of everything between them.
+area = [
+    "43.6380,-79.4020,43.7100,-79.3700",  # Yonge, Soudan and Mount Pleasant
+    "43.6080,-79.4020,43.6560,-79.3150",  # the waterfront from Bathurst to the Leslie Street Spit
+]
 
 # The aerial photo comes in pieces, numbered eastwards and northwards from one corner.
 [aerial]
@@ -50,6 +54,13 @@ south = 4840415.0
 pixel_m = 0.08              # size of a pixel on the ground
 piece_pixels = [2920, 3080] # width and height of a piece
 leaves = true               # taken in summer: ground that is not green is paved. false for a photo from winter or early spring
+
+
+# What the ground is where it is neither paved nor mown (pipeline/land_cover.py). Boxes are west, south, east and north edge in metres from the origin above.
+[land_cover]
+rubble_shores = [[3800, -10300, 5712, -7700], [5560, -7700, 5715, -6590]]  # shores made of broken concrete and brick, which the map does not tell: the Leslie Street Spit
+bare_ground = [[2690, -7055, 2960, -6690], [3130, -6975, 3230, -6810]]  # building sites that the map says nothing of, or where it already shows the park to come, seen in the aerial photo of 2025: the west of Ookwemin Minising (Villiers Island) and the bank across the river
+waterfront = [[-900, -10800, 6600, -5300]]     # trees that nobody recorded are cottonwoods, poplars and willows in the wild places here, not those of midtown gardens
 
 
 # Which module in pipeline/adapters/ provides which kind of data. A kind that is left out does not exist here, and the model goes without it.
@@ -63,6 +74,22 @@ trees = "toronto"           # species and trunks of street trees
 blocks = "toronto"          # simple shapes of the buildings further around
 
 
+# Trails with a line painted along their middle (pipeline/tracks.py). The map does not tell; seen on the aerial photo of 2025, where all other trails show none.
+# name: as in OpenStreetMap. box: west, south, east and north edge of the part that has the line, in metres from the origin above. line: "blue_green", "yellow" or "white".
+[trails]
+lines = [
+    { name = "Waterfront Recreational Trail", box = [-700, -8000, 1100, -7150], line = "blue_green" },  # Queens Quay West
+    { name = "Waterfront Recreational Trail", box = [2700, -7110, 3400, -6280], line = "blue_green" },  # beside Cherry Street, from Lake Shore Boulevard to the Ship Channel
+]
+
+
+# How high the largest water on the map stands (here Lake Ontario) and everything joined to it: slips, channels, the mouth of the Don. Metres in the
+# world frame, so from the origin above. Ponds are measured one by one. Median of the LiDAR points on the water in May 2023, the same within 3 cm at
+# the Yonge slip, the Keating Channel, the Ship Channel and the Leslie Street Spit; the lake itself rises and falls by half a metre in a year.
+[water]
+level = -83.25
+
+
 # ---------------------------------------------------------------- the streets
 
 # From curb to curb, in metres. Soudan and Yonge were measured on the LiDAR; Mount Pleasant on the City's road outlines.
@@ -71,6 +98,15 @@ blocks = "toronto"          # simple shapes of the buildings further around
 "Soudan Avenue" = 8.5
 "Mount Pleasant Road" = 18.3
 "Yonge Street" = 16.6
+"Queens Quay West" = 6.6
+"Queens Quay East" = 19.2
+"Parliament Street" = 14.1
+"Front Street East" = 9.6
+"Cherry Street" = 12.9
+"Unwin Avenue" = 7.3
+"Leslie Street" = 7.1
+"Mill Street" = 10.1
+"Lake Shore Boulevard East" = 11.6  # each direction
 
 # Distances across a street are in metres from its centreline: positive to the left of the way from start to end, negative
 # to the right. Fields that are left out have the default given in the Street class in pipeline/streets.py.
@@ -272,6 +308,603 @@ is_main = true
 signals_at = ["Eglinton Avenue East", "Soudan Avenue", "Manor Road East", "Belsize Drive", "Davisville Avenue"]
 
 
+# ---- the waterfront
+# Measured on the City's road outlines (pipeline/measure_streets.py) unless a comment says otherwise. Streets whose crossing the map does not name begin or end at a place
+# in the world frame instead (start_at, end_at); places/README.md explains those and the other fields the streets above do not have.
+
+[[streets]]                 # two narrow lanes; the streetcar and the cycle track run beside them to the south, between road and promenade
+key = "queens_quay_bathurst"
+name = "Queens Quay West"
+start = "Bathurst Street"
+end = "Lower Spadina Avenue"
+curbs = [2.6, -2.6]
+sidewalks = [[2.76, 7.6], [-22.96, -19.8]]
+lanes = { middle = 0.0, width = 2.5, count = 2 }
+drive = [-1.25, 1.25]
+ride = [-19.2, -17.8]
+numbers_grow = [-1, 0]
+signals_at = ["Bathurst Street", "Dan Leckie Way", "Lower Spadina Avenue"]
+margins = [75, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # past HTO park; wider here because of lay-bys
+key = "queens_quay_rees"
+name = "Queens Quay West"
+start = "Lower Spadina Avenue"
+end = "Robertson Crescent"
+end_at = [430, -7417]
+curbs = [4.8, -4.8]
+sidewalks = [[4.96, 11.1], [-24.6, -18.4]]
+lanes = { middle = 0.0, width = 3.4, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-15.9, -14.5]
+numbers_grow = [-1, 0]
+signals_at = ["Lower Spadina Avenue", "Rees Street", "Robertson Crescent"]
+margins = [0, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # Harbourfront Centre
+key = "queens_quay_harbourfront"
+name = "Queens Quay West"
+start = "Robertson Crescent"
+end = "Lower Simcoe Street"
+start_at = [430, -7417]
+curbs = [3.32, -3.32]
+sidewalks = [[3.48, 8.85], [-24.85, -17.0]]
+lanes = { middle = 0.0, width = 3.2, count = 2 }
+drive = [-1.6, 1.6]
+ride = [-15.5, -14.1]
+numbers_grow = [-1, 0]
+signals_at = ["Robertson Crescent", "Lower Simcoe Street"]
+margins = [0, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # Queen's Quay Terminal
+key = "queens_quay_terminal"
+name = "Queens Quay West"
+start = "Lower Simcoe Street"
+end = "York Street"
+curbs = [4.82, -4.82]
+sidewalks = [[4.98, 12.35], [-25.27, -18.3]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-17.4, -16.0]
+numbers_grow = [-1, 0]
+signals_at = ["Lower Simcoe Street", "York Street"]
+margins = [0, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # the streetcar goes underground just before Bay
+key = "queens_quay_york"
+name = "Queens Quay West"
+start = "York Street"
+end = "Bay Street"
+curbs = [3.33, -3.33]
+sidewalks = [[3.49, 8.84], [-24.0, -20.6]]
+lanes = { middle = 0.0, width = 3.2, count = 2 }
+drive = [-1.6, 1.6]
+ride = [-19.7, -18.3]
+numbers_grow = [-1, 0]
+signals_at = ["York Street", "Bay Street"]
+margins = [0, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # four lanes from here on, as this part was not rebuilt
+key = "queens_quay_bay"
+name = "Queens Quay West"
+start = "Bay Street"
+end = "Yonge Street"
+curbs = [9.1, -9.1]
+sidewalks = [[9.26, 13.28], [-19.55, -14.4]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-13.6, -12.2]
+numbers_grow = [-1, 0]
+signals_at = ["Bay Street", "Yonge Street"]
+margins = [0, 0]
+reach = [115, 140]
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # Redpath Sugar, Sugar Beach and Bayside; the cycle track is on the south side
+key = "queens_quay_east"
+name = "Queens Quay East"
+start = "Yonge Street"
+end = "Parliament Street"
+curbs = [9.6, -9.6]
+sidewalks = [[9.76, 11.57], [-18.83, -15.9]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-14.2, -12.8]
+numbers_grow = [1, 0]
+signals_at = ["Yonge Street", "Freeland Street", "Lower Jarvis Street", "Lower Sherbourne Street"]
+margins = [0, 75]
+reach = 95
+speed_limit = 40
+is_main = true
+
+[[streets]]                 # from the lake to the expressway
+key = "parliament_lake"
+name = "Parliament Street"
+start = "Queens Quay East"
+end = "Lake Shore Boulevard West"
+curbs = [9.18, -9.18]
+sidewalks = [[9.34, 11.1], [-11.83, -9.34]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.48, 7.48]
+numbers_grow = [0, 1]
+signals_at = ["Lake Shore Boulevard West"]
+margins = [0, 0]
+speed_limit = 50
+is_main = true
+
+[[streets]]                 # under the Gardiner Expressway and the railway, then past the Distillery
+key = "parliament"
+name = "Parliament Street"
+start = "Lake Shore Boulevard West"
+end = "Front Street East"
+curbs = [7.05, -7.05]
+sidewalks = [[7.21, 9.47], [-9.7, -7.21]]
+lanes = { middle = 0.0, width = 3.4, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-5.35, 5.35]
+numbers_grow = [0, 1]
+signals_at = ["Lake Shore Boulevard West", "Mill Street", "Front Street East"]
+margins = [0, 75]
+speed_limit = 50
+is_main = true
+
+[[streets]]
+key = "front"
+name = "Front Street East"
+start = "Parliament Street"
+end = "Cherry Street"
+curbs = [4.8, -4.8]
+sidewalks = [[8.82, 10.77], [-8.61, -6.5]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-3.1, 3.1]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Parliament Street", "Cherry Street"]
+margins = [0, 0]
+gardens = false
+
+[[streets]]                 # the wide promenade of the Canary District
+key = "front_canary"
+name = "Front Street East"
+start = "Cherry Street"
+end = "Bayview Avenue"
+curbs = [4.04, -4.04]
+sidewalks = [[6.33, 8.95], [-13.74, -6.04]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.34, 2.34]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Cherry Street", "Bayview Avenue"]
+margins = [0, 75]
+reach = [112, 75]
+gardens = false
+
+[[streets]]                 # the streetcar runs on a track of its own on the east side as far as the Distillery loop
+key = "cherry_north"
+name = "Cherry Street"
+start = "Front Street East"
+end = "Lake Shore Boulevard East"
+curbs = [6.46, -6.46]
+sidewalks = [[15.61, 20.6], [-11.12, -8.82]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.76, 4.76]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street East", "Mill Street", "Lake Shore Boulevard East"]
+margins = [75, 0]
+reach = 100
+gardens = false
+
+[[streets]]                 # the new Cherry Street of 2024 with its bridge over the Keating Channel; the City's outlines still show the old one, so it is read off the 2025 aerial photo
+key = "cherry_villiers"
+name = "Cherry Street"
+start = "Lake Shore Boulevard East"
+end = "Commissioners Street"
+curbs = [5.8, -5.8]
+sidewalks = [[18.5, 21.5], [-14.5, -8.2]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-4.1, 4.1]
+numbers_grow = [0, 1]
+surveyed = false
+speed_limit = 40
+signals_at = ["Lake Shore Boulevard East", "Commissioners Street"]
+margins = [0, 50]
+reach = 110
+gardens = false
+
+[[streets]]                 # the new bridge over the mouth of the Don
+key = "cherry_river"
+name = "Cherry Street"
+start = "Commissioners Street"
+end = "Polson Street"
+curbs = [5.1, -5.1]
+sidewalks = [[6.2, 8.7], [-10.4, -5.3]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-3.4, 3.4]
+numbers_grow = [0, 1]
+surveyed = false
+speed_limit = 40
+signals_at = ["Commissioners Street", "Polson Street"]
+margins = [0, 76]
+reach = 110
+gardens = false
+
+[[streets]]                 # over the bascule bridge of 1931
+key = "cherry_ship_channel"
+name = "Cherry Street"
+start = "Polson Street"
+end = "the south side of the Ship Channel"
+end_at = [3395, -7190]
+curbs = [6.5, -6.5]
+sidewalks = [[6.66, 9.2], [-10.3, -7.2]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-4.8, 4.8]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Polson Street"]
+margins = [0, 0]
+reach = 100
+gardens = false
+
+[[streets]]
+key = "cherry_south"
+name = "Cherry Street"
+start = "the south side of the Ship Channel"
+end = "Unwin Avenue"
+start_at = [3395, -7190]
+curbs = [9.2, -9.2]
+sidewalks = [[11.1, 13.6], [-12.4, -10.9]]
+lanes = { middle = 0.0, width = 3.5, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-7.5, 7.5]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 0]
+reach = 100
+gardens = false
+
+[[streets]]                 # ends at the car park of the beach
+key = "cherry_beach"
+name = "Cherry Street"
+start = "Unwin Avenue"
+end = "Cherry Beach"
+end_at = [3746, -7579]
+curbs = [4.33, -4.33]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+reach = 130
+gardens = false
+
+[[streets]]                 # the eastbound half, beside and under the Gardiner Expressway, over the mouth of the Don to the Don Valley Parkway
+key = "lake_shore_east"
+name = "Lake Shore Boulevard East"
+start = "Parliament Street"
+end = "Don Roadway"
+start_at = [2388, -6442]
+curbs = [5.4, -5.4]
+sidewalks = [[], [-15.5, -11.5]]
+lanes = { middle = 0.0, width = 3.4, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.7, -3.7]
+numbers_grow = [1, 0]
+one_way = true
+is_centred = false
+speed_limit = 60
+is_main = true
+signals_at = ["Parliament Street", "Cherry Street", "Don Roadway"]
+margins = [0, 75]
+reach = 200
+
+[[streets]]                 # the westbound half; its bridge over the mouth of the Don was finished in 2025 and is not in the City's outlines yet
+key = "lake_shore_west"
+name = "Lake Shore Boulevard East"
+start = "Don Roadway"
+end = "Parliament Street"
+end_at = [2390, -6421]
+curbs = [5.4, -5.4]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.7, -3.7]
+numbers_grow = [1, 0]
+one_way = true
+surveyed = false
+is_centred = false
+speed_limit = 60
+is_main = true
+signals_at = ["Don Roadway", "Cherry Street", "Parliament Street"]
+margins = [75, 0]
+
+[[streets]]                 # the north side of the Distillery and the south side of the Canary District
+key = "mill"
+name = "Mill Street"
+start = "Parliament Street"
+end = "Bayview Avenue"
+curbs = [5.03, -5.03]
+sidewalks = [[5.79, 8.37], [-9.63, -6.6]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-3.33, 3.33]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Parliament Street", "Cherry Street"]
+margins = [0, 75]
+gardens = false
+
+[[streets]]
+key = "trinity_north"
+name = "Trinity Street"
+start = "Front Street East"
+end = "Mill Street"
+curbs = [3.76, -3.76]
+sidewalks = [[7.72, 9.19], [-9.49, -7.97]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.06, 2.06]
+numbers_grow = [0, 1]
+margins = [0, 0]
+gardens = false
+
+[[streets]]                 # the heart of the Distillery, for people on foot; brick from wall to wall
+key = "trinity"
+name = "Trinity Street"
+start = "Mill Street"
+end = "its southern end"
+end_at = [2540, -6221]
+curbs = [5.0, -5.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.0, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+surface = "brick"
+margins = [0, 40]
+gardens = false
+
+[[streets]]                 # for people on foot
+key = "tank_house"
+name = "Tank House Lane"
+start = "Trinity Street"
+end = "Cherry Street"
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.0, count = 2 }
+drive = []
+ride = [-1.2, 1.2]
+numbers_grow = [1, 0]
+surface = "brick"
+margins = [0, 0]
+gardens = false
+
+[[streets]]                 # a path through the Canary District
+key = "tank_house_east"
+name = "Tank House Lane"
+start = "Cherry Street"
+end = "the park"
+end_at = [2947, -5974]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.5, count = 2 }
+drive = []
+ride = [-1.0, 1.0]
+numbers_grow = [1, 0]
+surface = "asphalt"
+margins = [0, 60]
+gardens = false
+
+[[streets]]                 # for people on foot
+key = "gristmill"
+name = "Gristmill Lane"
+start = "Parliament Street"
+end = "Trinity Street"
+start_at = [2323, -6181]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.5, count = 2 }
+drive = []
+ride = [-1.0, 1.0]
+numbers_grow = [1, 0]
+surface = "brick"
+margins = [0, 0]
+gardens = false
+
+[[streets]]                 # between the Distillery and the railway, with its car park; reaches over the tracks to the expressway
+key = "distillery_lane"
+name = "Distillery Lane"
+start = "Parliament Street"
+end = "Cherry Street"
+curbs = [3.2, -3.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.0, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+margins = [0, 0]
+reach = 110
+gardens = false
+
+[[streets]]
+key = "cooperage"
+name = "Cooperage Street"
+start = "Front Street East"
+end = "Mill Street"
+curbs = [4.23, -4.23]
+sidewalks = [[4.39, 9.26], [-8.78, -4.39]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.53, 2.53]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "rolling_mills"
+name = "Rolling Mills Road"
+start = "Front Street East"
+end = "Mill Street"
+curbs = [4.25, -4.25]
+sidewalks = [[4.41, 8.89], [-8.97, -4.41]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "tannery"
+name = "Tannery Road"
+start = "Front Street East"
+end = "Mill Street"
+curbs = [4.24, -4.24]
+sidewalks = [[4.4, 8.94], [-8.91, -4.4]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-2.54, 2.54]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+gardens = false
+
+[[streets]]                 # its sections reach over Corktown Common
+key = "bayview_south"
+name = "Bayview Avenue"
+start = "Front Street East"
+end = "Mill Street"
+curbs = [4.77, -4.77]
+sidewalks = [[6.48, 10.56], [-10.56, -7.39]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.65, 1.65]
+ride = [-3.07, 3.07]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+reach = 190
+gardens = false
+
+[[streets]]                 # along the river, past Corktown Common
+key = "don_trail"
+name = "Lower Don Recreational Trail"
+start = "the railway"
+end = "the bridge at Corktown Common"
+start_at = [2935, -6158]
+end_at = [3228, -5755]
+curbs = [1.7, -1.7]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.6, count = 2 }
+drive = []
+ride = [-0.8, 0.8]
+numbers_grow = [0, 1]
+surface = "asphalt"
+margins = [20, 40]
+reach = 140
+gardens = false
+
+[[streets]]                 # a worn road without curbs, past the Hearn
+key = "unwin"
+name = "Unwin Avenue"
+start = "Cherry Street"
+end = "Leslie Street"
+curbs = [3.64, -3.64]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.94, 1.94]
+numbers_grow = [1, 0]
+surface = "asphalt"
+speed_limit = 40
+margins = [0, 0]
+reach = [205, 100]
+gardens = false
+
+[[streets]]                 # through the gate of Tommy Thompson Park and along the spine of the spit
+key = "leslie"
+name = "Leslie Street"
+start = "Unwin Avenue"
+end = "Leslie Street Spit Trail"
+end_at = [4875, -8727]
+curbs = [3.3, -3.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.6, 1.6]
+numbers_grow = [0, 1]
+margins = [75, 20]
+reach = 110
+speed_limit = 30
+surface = "asphalt"
+gardens = false
+
+[[streets]]                 # the short piece that joins both roads
+key = "spit_neck"
+name = "Leslie Street Spit Trail"
+start = "Leslie Street"
+end = "Tommy Thompson Park Road"
+start_at = [4875, -8727]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.4, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+numbers_grow = [0, 1]
+is_centred = false
+margins = [0, 0]
+reach = 110
+speed_limit = 30
+surface = "asphalt"
+gardens = false
+
+[[streets]]                 # out to the lighthouse
+key = "spit"
+name = "Tommy Thompson Park Road"
+start = "Leslie Street Spit Trail"
+end = "the lighthouse"
+end_at = [3925, -9978]
+curbs = [3.3, -3.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.2, count = 2 }
+drive = []
+ride = [-1.6, 1.6]
+numbers_grow = [0, 1]
+margins = [0, 280]
+reach = 110
+speed_limit = 30
+surface = "asphalt"
+gardens = false
+
+# ---- end of the waterfront
+
 # ---------------------------------------------------------------- the rides
 
 # What can be ridden, in the order of the menu in the viewer. A minus in front of a street means from its end to its start.
@@ -287,3 +920,79 @@ streets = ["yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yo
 [[rides]]
 name = "Mount Pleasant: Eglinton to Davisville"
 streets = ["mount_pleasant"]
+
+# ---- the waterfront
+
+[[rides]]
+name = "Waterfront: Bathurst to the Leslie Street Spit lighthouse"
+streets = ["queens_quay_bathurst", "queens_quay_rees", "queens_quay_harbourfront", "queens_quay_terminal", "queens_quay_york", "queens_quay_bay", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit"]
+
+[[rides]]
+name = "Yonge and waterfront: Eglinton to the Spit lighthouse"
+streets = ["yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit"]
+
+[[rides]]
+name = "Queens Quay: Bathurst to Parliament"
+streets = ["queens_quay_bathurst", "queens_quay_rees", "queens_quay_harbourfront", "queens_quay_terminal", "queens_quay_york", "queens_quay_bay", "queens_quay_east"]
+
+[[rides]]
+name = "Parliament: Queens Quay to Front"
+streets = ["parliament_lake", "parliament"]
+
+[[rides]]
+name = "Cherry: Front to Cherry Beach"
+streets = ["cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "cherry_beach"]
+
+[[rides]]
+name = "Unwin: Cherry to Leslie"
+streets = ["unwin"]
+
+[[rides]]
+name = "Leslie Street Spit: Unwin to the lighthouse"
+streets = ["leslie", "spit_neck", "spit"]
+
+[[rides]]
+name = "Distillery and Canary District loop"
+streets = ["mill", "-bayview_south", "-front_canary", "-front"]
+
+[[rides]]
+name = "Distillery: Trinity Street"
+streets = ["trinity_north", "trinity"]
+
+[[rides]]
+name = "Distillery: Tank House Lane to the Canary District"
+streets = ["tank_house", "tank_house_east"]
+
+[[rides]]
+name = "Distillery: Gristmill Lane"
+streets = ["gristmill"]
+
+[[rides]]
+name = "Distillery Lane"
+streets = ["distillery_lane"]
+
+[[rides]]
+name = "Cooperage Street"
+streets = ["cooperage"]
+
+[[rides]]
+name = "Rolling Mills Road"
+streets = ["rolling_mills"]
+
+[[rides]]
+name = "Tannery Road"
+streets = ["tannery"]
+
+[[rides]]
+name = "Lake Shore: Parliament to the Don Valley Parkway"
+streets = ["lake_shore_east"]
+
+[[rides]]
+name = "Lake Shore: Don Valley Parkway to Parliament"
+streets = ["lake_shore_west"]
+
+[[rides]]
+name = "Lower Don Trail"
+streets = ["don_trail"]
+
+# ---- end of the waterfront

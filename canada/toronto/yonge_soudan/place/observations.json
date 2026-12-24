@@ -1,38 +1,718 @@
 {
   "about": "Facts read off imagery by eye, kept apart from measured data so each can be checked or undone.",
   "removed_buildings": {
+    "osm-way-115684884": "Part of a floating landing stage beside the fire hall on Queens Quay, not a building, in the City's 2025 aerial photo",
     "osm-way-110480779": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
     "osm-way-113536984": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
-    "osm-way-127157292": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR"
+    "osm-way-127157292": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
+    "osm-way-302008151": "Hall of the old foundry: a parking lot in the City's 2025 aerial photo, and already flat ground in the 2023 LiDAR",
+    "osm-way-1025735146": "Small building of the old foundry: open ground in the City's 2025 aerial photo and in the 2023 LiDAR",
+    "osm-way-1321543180": "Not demolished, but not a building of its own: an outline of height 0 around the three Maple Houses and the walks between them, which would be drawn on top of them",
+    "osm-way-1486246501": "small construction hut beside the railway; open ground with machines in the 2025 photo",
+    "osm-way-1486246502": "small construction hut beside the railway; open ground with machines in the 2025 photo",
+    "osm-way-1486246503": "small construction hut beside the railway; open ground with machines in the 2025 photo"
   },
   "no_shared_front_gable": [
     "osm-way-785229034"
   ],
   "dug_up_in_2023": [
     {
-      "box": [-690, -198, -626, -142],
+      "box": [
+        -690,
+        -198,
+        -626,
+        -142
+      ],
       "below": -2.7,
       "note": "Pit of a building site north-east of Yonge and Soudan, 14 m deep in the 2023 LiDAR. In the City's 2025 aerial photo the building stands above ground. Box in world metres; ground points lower than 'below' inside it are left out"
     },
     {
-      "box": [-746, 26, -714, 50],
+      "box": [
+        -746,
+        26,
+        -714,
+        50
+      ],
       "below": 2.95,
       "note": "Yonge Street south of Eglinton, lowered by up to 1 m for the building of the Eglinton Crosstown station in the 2023 LiDAR"
     },
     {
-      "box": [589, -5012, 613, -4990],
+      "box": [
+        589,
+        -5012,
+        613,
+        -4990
+      ],
       "below": 1000,
       "note": "Yonge Street south of College: a pit 4 m deep and a heap in the 2023 LiDAR, gone in the City's 2025 aerial photo. The road falls evenly here, so all points are left out. The pit runs slantwise, so it takes three boxes"
     },
     {
-      "box": [594, -5030, 619, -5012],
+      "box": [
+        594,
+        -5030,
+        619,
+        -5012
+      ],
       "below": 1000,
       "note": "Middle of the pit south of College"
     },
     {
-      "box": [599, -5047, 624, -5030],
+      "box": [
+        599,
+        -5047,
+        624,
+        -5030
+      ],
       "below": 1000,
       "note": "Southern end of the pit south of College"
+    },
+    {
+      "box": [
+        2350,
+        -6340,
+        2452,
+        -6240
+      ],
+      "below": -82,
+      "note": "building pits of osm-way-1535196442 and 1535196443 east of Parliament, down to -92 in 2023; built over in 2025. Street level there is about -81"
+    },
+    {
+      "box": [
+        2411,
+        -6551,
+        2466,
+        -6488
+      ],
+      "below": -82.2,
+      "note": "north tip of the Parliament Slip, water at -83.3 in 2023, filled in by 2025 (also in OpenStreetMap)"
+    },
+    {
+      "box": [
+        2411,
+        -6562,
+        2446,
+        -6551
+      ],
+      "below": -82.2,
+      "note": "the same filled tip, next strip south; the water now begins at the line from 2411,-6584 to 2464.7,-6551.7"
+    },
+    {
+      "box": [
+        2411,
+        -6573,
+        2428,
+        -6562
+      ],
+      "below": -82.2,
+      "note": "the same filled tip, last strip"
+    },
+    {
+      "box": [
+        2684,
+        -5982,
+        2728,
+        -5886
+      ],
+      "below": 1000,
+      "note": "Building site of Canary House: floors under construction, up to 14 m above the street, are marked as ground in the 2023 LiDAR. A garden at street level now. The box holds points at every height, so all are left out"
+    },
+    {
+      "box": [
+        2536,
+        -6018,
+        2572,
+        -5986
+      ],
+      "below": -80.95,
+      "note": "Building site between West and East Cherry House, about 1 m lower than the ground around it in the 2023 LiDAR; still a site in the City's 2025 aerial photo"
+    },
+    {
+      "box": [
+        2338,
+        -6313,
+        2448,
+        -6244
+      ],
+      "below": -82.6,
+      "note": "Pit of 11 m for the towers at 33 Parliament Street in May 2023; in 2025 buildings stand in it. The ground around is at -81 to -82."
+    },
+    {
+      "box": [
+        2640,
+        -6500,
+        2702,
+        -6430
+      ],
+      "below": 1000,
+      "note": "heaps of earth from the building site; flat gravel with parked trucks in 2025"
+    },
+    {
+      "box": [
+        2720,
+        -6440,
+        2748,
+        -6350
+      ],
+      "below": 1000,
+      "note": "row of heaps west of the new Cherry Street; flat yard in 2025"
+    },
+    {
+      "box": [
+        2832,
+        -6484,
+        2846,
+        -6470
+      ],
+      "below": -78.7,
+      "note": "the last metres before the north end of the new Cherry Street bridge were 1 m too low, not yet filled; road level with the bridge in 2025"
+    },
+    {
+      "box": [
+        2864,
+        -6542,
+        2880,
+        -6528
+      ],
+      "below": -78.7,
+      "note": "the same at the south end"
+    },
+    {
+      "box": [
+        2340,
+        -6306,
+        2446,
+        -6235
+      ],
+      "below": -81.8,
+      "note": "excavation for the two buildings now standing south of the Distillery (osm-way-1535196442 and -443)"
+    },
+    {
+      "box": [
+        3215,
+        -6165,
+        3250,
+        -6120
+      ],
+      "below": 1000,
+      "note": "overgrown heap in a storage yard; lower and partly built over in 2025 (uncertain how much)"
+    },
+    {
+      "box": [
+        1896,
+        -6715,
+        2012,
+        -6610
+      ],
+      "below": -82.2,
+      "note": "Building pit north of Queens Quay between Richardson and Lower Sherbourne Streets in the 2023 LiDAR. In the City's 2025 aerial photo the basement is finished and floors rise from the level of the street"
+    },
+    {
+      "box": [
+        1838,
+        -6802,
+        1910,
+        -6738
+      ],
+      "below": -82.2,
+      "note": "Pit of the building at 162 Queens Quay East (osm-way-1562664901), 4 to 5 m deep in the 2023 LiDAR; the building is finished in the 2025 aerial photo and in street photos of July 2025"
+    },
+    {
+      "box": [
+        1412,
+        -6938,
+        1500,
+        -6812
+      ],
+      "below": 1000,
+      "note": "Heaps up to 6 m high on the liquor board's former land in the 2023 LiDAR; flat, bare ground in the 2025 aerial photo, with a long water-filled trench at its south edge"
+    },
+    {
+      "box": [
+        1794,
+        -7032,
+        1836,
+        -6974
+      ],
+      "below": -82.6,
+      "note": "Open holds of the ship in the Jarvis Slip, taken for ground in the 2023 LiDAR; there is water, and the quay beside it is at -81.9"
+    },
+    {
+      "box": [
+        912,
+        -7242,
+        932,
+        -7212
+      ],
+      "below": -82.65,
+      "note": "LiDAR points down to -87 beside the RBC tower where the 2025 photo shows paving and lawn: Love Park was still being finished in May 2023, or reflections off glass"
+    },
+    {
+      "box": [
+        964,
+        -7268,
+        990,
+        -7256
+      ],
+      "below": -82.65,
+      "note": "LiDAR points down to -98 on Queens Quay in front of the RBC tower: reflections off its glass"
+    },
+    {
+      "box": [
+        1103,
+        -7192,
+        1118,
+        -7178
+      ],
+      "below": -82.65,
+      "note": "stray LiDAR points down to -87 beside Waterpark Place South"
+    },
+    {
+      "box": [
+        676,
+        -7562,
+        722,
+        -7500
+      ],
+      "below": -82.75,
+      "note": "the drained pond of Harbourfront Centre (floor about -83.2): in the 2025 photo it is a dry paved plaza with painted circles. Its floor is really a little lower than its edge, but the lake level of -83 would flood it"
+    },
+    {
+      "box": [
+        5690,
+        -5785,
+        5788,
+        -5628
+      ],
+      "below": -81.5,
+      "note": "open pit for the treatment plant's new outfall channel, 5 m deep in 2023; in 2025 a concrete channel deck fills it, with the round shaft at 5760,-5778"
+    },
+    {
+      "box": [
+        5595,
+        -5636,
+        5676,
+        -5575
+      ],
+      "below": -82,
+      "note": "trench of a conduit in 2023, filled and level in 2025 (may go on west of x 5595, which I did not check)"
+    },
+    {
+      "box": [
+        5638,
+        -5972,
+        5704,
+        -5890
+      ],
+      "below": 1000,
+      "note": "two settling basins with banks in 2023, level gravel in 2025"
+    },
+    {
+      "box": [
+        5685,
+        -5800,
+        5735,
+        -5775
+      ],
+      "below": 1000,
+      "note": "small spoil heaps of 2023 beside the pit; in 2025 a larger heap lies over x 5690..5735, y -5815..-5775"
+    },
+    {
+      "box": [
+        5694,
+        -6396,
+        5762,
+        -6358
+      ],
+      "below": 1000,
+      "note": "heaps of stone and soil in 2023, levelled bare soil in 2025"
+    },
+    {
+      "box": [
+        5296,
+        -5772,
+        5324,
+        -5698
+      ],
+      "below": -82.45,
+      "note": "Leslie Lookout Park was a building site in May 2023; the 2025 photo shows the finished flat sand and paving. The hills were already there and are right."
+    },
+    {
+      "box": [
+        4225,
+        -6855,
+        4300,
+        -6765
+      ],
+      "below": -82.0,
+      "note": "Settling pond of the soil works along the north side of Unwin Avenue: LiDAR gives hardly any points on the water. In 2025 there is still a pond, brown water about level with the yard."
+    },
+    {
+      "box": [
+        3095,
+        -6848,
+        3262,
+        -6722
+      ],
+      "below": 1000,
+      "note": "2023: pit of the new river mouth (bottom -86) beside the bank that carried old Cherry Street (about -80). 2025: the mouth of the Don with a wetland pond; both are gone. Water where the map has water, banks around -82 elsewhere"
+    },
+    {
+      "box": [
+        3160,
+        -6968,
+        3212,
+        -6912
+      ],
+      "below": 1000,
+      "note": "heap of earth up to -75 north of Polson Street; 2025 level ground with two curved park paths"
+    },
+    {
+      "box": [
+        3250,
+        -6900,
+        3305,
+        -6860
+      ],
+      "below": 1000,
+      "note": "heap of earth up to -75; 2025 low planted ground beside the new road"
+    },
+    {
+      "box": [
+        3380,
+        -6930,
+        3640,
+        -6785
+      ],
+      "below": 1000,
+      "note": "rows of heaps up to -73 between river and Ship Channel; 2025 graded building ground at about -80 with other, moving heaps"
+    },
+    {
+      "box": [
+        3510,
+        -6785,
+        3735,
+        -6695
+      ],
+      "below": 1000,
+      "note": "heaps up to -73; 2025 graded ground"
+    },
+    {
+      "box": [
+        3525,
+        -6690,
+        3605,
+        -6642
+      ],
+      "below": 1000,
+      "note": "heaps up to -74; 2025 path and planted slope south of the river"
+    },
+    {
+      "box": [
+        2710,
+        -6900,
+        2915,
+        -6800
+      ],
+      "below": 1000,
+      "note": "heap of earth up to -72 on the west end of the island; 2025 a park with low mounds and curved paths being built. How high the finished mounds are is not known: flat is a guess"
+    },
+    {
+      "box": [
+        2825,
+        -6800,
+        2955,
+        -6690
+      ],
+      "below": 1000,
+      "note": "heaps of rubble up to -74; 2025 cleared, only small piles"
+    },
+    {
+      "box": [
+        2940,
+        -6836,
+        3015,
+        -6797
+      ],
+      "below": 1000,
+      "note": "heaps up to -76 north-west of the new bridge; 2025 a low green mound beside the pavement"
+    },
+    {
+      "box": [
+        2690,
+        -6325,
+        2806,
+        -6274
+      ],
+      "below": 1000,
+      "note": "Trench and heap where the new Cherry Street meets Lake Shore Boulevard; level road in the 2025 aerial photo"
+    },
+    {
+      "box": [
+        3370,
+        -6150,
+        3426,
+        -6078
+      ],
+      "below": 1000,
+      "note": "Building ground before the western end of Lake Shore Boulevard's bridge over the Don; the road rises to the bridge here now"
+    },
+    {
+      "box": [
+        2815,
+        -6484,
+        2846,
+        -6462
+      ],
+      "below": 1000,
+      "note": "Gap between the new Cherry Street and the northern end of its bridge, not yet filled in the 2023 LiDAR"
+    },
+    {
+      "box": [
+        2866,
+        -6034,
+        2890,
+        -6014
+      ],
+      "below": 1000,
+      "note": "Step of a building site on Tank House Lane in the 2023 LiDAR"
+    }
+  ],
+  "heights_by_eye": {
+    "osm-way-1382156023": {
+      "height": 8.7,
+      "note": "Aqualuna: base with terraces only, measured in 2023; the blocks and towers above it are 'towers' of its landmark. Half built in the LiDAR, with two cranes"
+    },
+    "osm-way-1535196442": {
+      "height": 107,
+      "note": "A pit in 2023. Tower part only, its podium is about 20 m. From its angle above the horizon in a panorama of September 2025, give or take 10 m. Not needed where the structure of the same place replaces it."
+    },
+    "osm-way-1535196443": {
+      "height": 78,
+      "note": "A pit in 2023. Bare concrete frame, still growing in September 2025; from its angle in a panorama, give or take 10 m. Not needed where the structure of the same place replaces it."
+    },
+    "osm-way-1392013476": {
+      "height": 43,
+      "note": "Only a few floors stood in the 2023 LiDAR. From the City's 3D Massing of 2026: the corner tower at Front and Cherry is 52 m high, the wing along Cherry 43, the south wing 36 to 40, the wing on Front 40, the low part in the middle 10"
+    },
+    "osm-way-298938780": {
+      "height": 43,
+      "note": "Only a few floors stood in the 2023 LiDAR. From the City's 3D Massing of 2026: the north-west corner is 52 m high, the wing beside it on Front 48, the west wing 43, the south wing 33 to 40, the low part in the middle 10"
+    },
+    "osm-way-1392013475": {
+      "height": 38,
+      "note": "Only 6 m high in the LiDAR of May 2023; finished in a panorama of September 2025. 12 storeys on the map at about 3 m, with a high ground floor."
+    },
+    "osm-way-1427622914": {
+      "height": 44,
+      "note": "Six to eight floors stood in the 2023 LiDAR. From the City's 3D Massing of 2026: 44 m for the end over the old school on Front Street and for the end on Mill Street, 50 with the rooms on their roofs, but only 28 for the long wing between them"
+    },
+    "osm-way-1562664901": {
+      "height": 43,
+      "note": "A pit in the 2023 LiDAR; 12 to 13 storeys counted on Panoramax photos of 2025"
+    },
+    "osm-way-305420075": {
+      "height": 46,
+      "note": "Half built in the 2023 LiDAR; from its shadow in the 2025 aerial photo"
+    },
+    "osm-way-1504554724": {
+      "height": 8,
+      "note": "2023 LiDAR shows the brick building that stood here before; 2025 aerial photo a steel frame going up; 2026 street photo a low showroom with parked cars behind a fence on its roof. 8 m is an estimate from that photo"
+    },
+    "osm-way-205006668": {
+      "height": 3.3,
+      "note": "Entrance kiosk, too small for the LiDAR grid; its points of May 2023 reach 3.3 m, the map says 3 m"
+    },
+    "osm-way-43805347": {
+      "height": 7.4,
+      "note": "Only the two storeys of old wall around the foot of 80 Mill Street (osm-way-340214381); the LiDAR shows the tower inside it"
+    }
+  },
+  "cleared_blocks": [
+    {
+      "box": [
+        2165,
+        -6177,
+        2292,
+        -6030
+      ],
+      "note": "site of the first Parliament, now the Ontario Line's Corktown station: no building is left in the aerial photo of 2025"
+    },
+    {
+      "box": [
+        2135,
+        -6025,
+        2250,
+        -5925
+      ],
+      "note": "northern half of the same station site, open pit in 2025"
+    },
+    {
+      "box": [
+        1385,
+        -6945,
+        1502,
+        -6778
+      ],
+      "note": "Former land of the liquor board: its buildings stand in the LiDAR of 2023 and perhaps in the City's 3D Massing, but only walls in the 2025 aerial photo"
+    },
+    {
+      "box": [
+        2165,
+        -6177,
+        2292,
+        -6030
+      ],
+      "note": "Site of the first Parliament, now a station of the Ontario Line: its low buildings of 2023 are gone in the 2025 aerial photo"
+    },
+    {
+      "box": [
+        3195,
+        -6470,
+        3290,
+        -6385
+      ],
+      "note": "A large hall south of the Keating Channel in the 2023 LiDAR, rubble in 2025"
+    },
+    {
+      "box": [
+        225,
+        -7100,
+        362,
+        -6994
+      ],
+      "note": "CN Tower: the City's 3D Massing has it as a block 553 m high; it is described in structures.json instead"
+    },
+    {
+      "box": [
+        12,
+        -7292,
+        270,
+        -7030
+      ],
+      "note": "Rogers Centre: described in structures.json instead of the flat slices of the City's 3D Massing"
+    }
+  ],
+  "removed_roads": [
+    {
+      "outline": [
+        [
+          2912,
+          -6396
+        ],
+        [
+          2950,
+          -6390
+        ],
+        [
+          2985,
+          -6472
+        ],
+        [
+          2950,
+          -6490
+        ]
+      ],
+      "note": "The old Cherry Street over the Keating Channel, still in the City's road outlines; its lift bridge is gone in the 2025 aerial photo"
+    },
+    {
+      "outline": [
+        [
+          3230,
+          -6400
+        ],
+        [
+          3230,
+          -6345
+        ],
+        [
+          3470,
+          -6200
+        ],
+        [
+          3490,
+          -6235
+        ],
+        [
+          3310,
+          -6400
+        ]
+      ],
+      "note": "Villiers Street towards Don Roadway, still in the City's road outlines; building ground in the 2025 aerial photo"
+    },
+    {
+      "outline": [
+        [
+          3088,
+          -6706
+        ],
+        [
+          3120,
+          -6697
+        ],
+        [
+          3222,
+          -6866
+        ],
+        [
+          3243,
+          -6900
+        ],
+        [
+          3214,
+          -6877
+        ],
+        [
+          3183,
+          -6859
+        ]
+      ],
+      "note": "Old Cherry Street south of Commissioners Street, still in the City's road outlines; it lies in the new river mouth now"
+    }
+  ],
+  "built_since_2023": [
+    {
+      "outline": [
+        [
+          3425,
+          -6080
+        ],
+        [
+          3508,
+          -6026
+        ],
+        [
+          3526,
+          -6060
+        ],
+        [
+          3420,
+          -6127
+        ]
+      ],
+      "height": -79.6,
+      "note": "Lake Shore Boulevard's new bridge over the mouth of the Don: a building pit in the 2023 LiDAR, both carriageways on the map of 2026. Height of the bank at both ends"
+    },
+    {
+      "outline": [
+        [
+          3301,
+          -5819
+        ],
+        [
+          3292,
+          -5822
+        ],
+        [
+          3260,
+          -5776
+        ],
+        [
+          3269,
+          -5768
+        ]
+      ],
+      "height": -80.9,
+      "note": "The Lower Don Trail under the railway bridge, which hides it from the LiDAR: as high as the trail on both sides"
     }
   ]
 }

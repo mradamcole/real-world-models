@@ -466,6 +466,1017 @@
         {"along": 46, "from": 9, "width": 7, "height": 24, "colour": "#cfe3f0"},
         {"along": 62, "from": 19, "width": 18, "height": 12, "colour": "#e3e3ea"}
       ]
+    },
+    "osm-way-468577351": {
+      "name": "Aqualina",
+      "photos": ["Toronto, November 12, 2023 - 105.jpg", "Maple Leaf Mills Silos.jpg"],
+      "lower": ["metal", "#4b5053"],
+      "upper": ["metal", "#6d7579"],
+      "upper_from": 8.4,
+      "bands": [
+        {"from": 0.4, "to": 4.6, "bay": 4.2, "storey": 4.2, "window": [0.9, 0.84], "colour": "#3a3e40"},
+        {"from": 4.8, "to": 8, "bay": 3, "storey": 3.2, "window": [0.86, 0.76], "colour": "#4b5053"},
+        {"from": 8.8, "bay": 2.1, "storey": 3.05, "window": [0.88, 0.78], "colour": "#6d7579"}
+      ],
+      "ledges": [
+        {"at": 8, "height": 0.9, "depth": 1.1, "colour": "#cfc8ba"},
+        {"at": 21.2, "height": 0.9, "depth": 1.1, "colour": "#cfc8ba"},
+        {"at": 33.6, "height": 0.9, "depth": 1.1, "colour": "#cfc8ba"},
+        {"at": "top", "height": 0.9, "depth": 1.1, "colour": "#cfc8ba"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 8, "every": 10.5, "width": 1.1, "depth": 1.0, "colour": "#cfc8ba"},
+        {"from": 8.9, "to": 21.2, "every": 25, "width": 1.2, "depth": 1.0, "colour": "#cfc8ba"},
+        {"from": 22.1, "to": 33.6, "every": 25, "width": 1.2, "depth": 1.0, "colour": "#cfc8ba"}
+      ],
+      "shops_up_to": 4.6
+    },
+    "osm-way-1382156023": {
+      "name": "Aqualuna",
+      "photos": ["panoramax:470b56a6-ad75-45f6-80de-17bba434ca63", "panoramax:09c66d3c-81aa-42ab-828d-271fde440db0", "panoramax:0421138c-e31d-42fa-ae8d-afc23d7840e9"],
+      "lower": ["metal", "#8a4f30"],
+      "upper": ["metal", "#a8683f"],
+      "upper_from": 9,
+      "bands": [
+        {"from": 0.4, "to": 5, "bay": 3.4, "storey": 4.6, "window": [0.8, 0.8], "colour": "#8a4f30"},
+        {"from": 5.2, "to": 8.6, "bay": 2, "storey": 3.4, "window": [0.55, 0.7], "colour": "#8a4f30"},
+        {"from": 9, "bay": 2.6, "storey": 3.1, "window": [0.72, 0.7], "colour": "#a8683f"}
+      ],
+      "ledges": [
+        {"at": 8.7, "height": 0.7, "depth": 0.5, "colour": "#95573a"},
+        {"at": "top", "height": 0.6, "depth": 1.2, "colour": "#95573a"}
+      ],
+      "towers": [
+        {"at": [2382.2, -6615.1], "stages": [{"size": [48.0, 31.5], "from": 8.7, "to": 9.1, "wall": ["metal", "#95573a"]}, {"size": [46, 29.5], "from": 9.1, "to": 12.1, "wall": ["metal", "#a8683f"], "bands": [{"from": 9.1, "to": 12.1, "bay": 2.6, "storey": 3.0, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [48.0, 31.5], "from": 12.1, "to": 12.5, "wall": ["metal", "#95573a"]}, {"size": [46, 29.5], "from": 12.5, "to": 15.5, "wall": ["metal", "#a8683f"], "bands": [{"from": 12.5, "to": 15.5, "bay": 2.6, "storey": 3.0, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [48.0, 31.5], "from": 15.5, "to": 15.9, "wall": ["metal", "#95573a"]}, {"size": [46, 29.5], "from": 15.9, "to": 18.9, "wall": ["metal", "#a8683f"], "bands": [{"from": 15.9, "to": 18.9, "bay": 2.6, "storey": 3.0, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [48.0, 31.5], "from": 18.9, "to": 19.3, "wall": ["metal", "#95573a"]}, {"size": [46, 29.5], "from": 19.3, "to": 22.3, "wall": ["metal", "#a8683f"], "bands": [{"from": 19.3, "to": 22.3, "bay": 2.6, "storey": 3.0, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [48.0, 31.5], "from": 22.3, "to": 22.7, "wall": ["metal", "#95573a"]}, {"size": [46, 29.5], "from": 22.7, "to": 25.7, "wall": ["metal", "#a8683f"], "bands": [{"from": 22.7, "to": 25.7, "bay": 2.6, "storey": 3.0, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2400.3, -6649.6], "stages": [{"size": [34.0, 29.5], "from": 8.7, "to": 9.1, "wall": ["metal", "#95573a"]}, {"size": [32, 27.5], "from": 9.1, "to": 11.9, "wall": ["metal", "#a8683f"], "bands": [{"from": 9.1, "to": 11.9, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [34.0, 29.5], "from": 11.9, "to": 12.3, "wall": ["metal", "#95573a"]}, {"size": [32, 27.5], "from": 12.3, "to": 15.1, "wall": ["metal", "#a8683f"], "bands": [{"from": 12.3, "to": 15.1, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [34.0, 29.5], "from": 15.1, "to": 15.5, "wall": ["metal", "#95573a"]}, {"size": [32, 27.5], "from": 15.5, "to": 18.3, "wall": ["metal", "#a8683f"], "bands": [{"from": 15.5, "to": 18.3, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [34.0, 29.5], "from": 18.3, "to": 18.7, "wall": ["metal", "#95573a"]}, {"size": [32, 27.5], "from": 18.7, "to": 21.5, "wall": ["metal", "#a8683f"], "bands": [{"from": 18.7, "to": 21.5, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2425.4, -6679.6], "stages": [{"size": [58.0, 32.0], "from": 8.7, "to": 9.1, "wall": ["metal", "#95573a"]}, {"size": [56, 30], "from": 9.1, "to": 11.9, "wall": ["metal", "#a8683f"], "bands": [{"from": 9.1, "to": 11.9, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [58.0, 32.0], "from": 11.9, "to": 12.3, "wall": ["metal", "#95573a"]}, {"size": [56, 30], "from": 12.3, "to": 15.1, "wall": ["metal", "#a8683f"], "bands": [{"from": 12.3, "to": 15.1, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [58.0, 32.0], "from": 15.1, "to": 15.5, "wall": ["metal", "#95573a"]}, {"size": [56, 30], "from": 15.5, "to": 18.3, "wall": ["metal", "#a8683f"], "bands": [{"from": 15.5, "to": 18.3, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [58.0, 32.0], "from": 18.3, "to": 18.7, "wall": ["metal", "#95573a"]}, {"size": [56, 30], "from": 18.7, "to": 21.5, "wall": ["metal", "#a8683f"], "bands": [{"from": 18.7, "to": 21.5, "bay": 2.6, "storey": 2.8, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2379.5, -6611.4], "stages": [{"size": [39.0, 30.0], "from": 25.7, "to": 26.1, "wall": ["metal", "#95573a"]}, {"size": [37, 28], "from": 26.1, "to": 28.77, "wall": ["metal", "#a8683f"], "bands": [{"from": 26.1, "to": 28.77, "bay": 2.6, "storey": 2.67, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [39.0, 30.0], "from": 28.77, "to": 29.17, "wall": ["metal", "#95573a"]}, {"size": [37, 28], "from": 29.17, "to": 31.83, "wall": ["metal", "#a8683f"], "bands": [{"from": 29.17, "to": 31.83, "bay": 2.6, "storey": 2.67, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [39.0, 30.0], "from": 31.83, "to": 32.23, "wall": ["metal", "#95573a"]}, {"size": [37, 28], "from": 32.23, "to": 34.9, "wall": ["metal", "#a8683f"], "bands": [{"from": 32.23, "to": 34.9, "bay": 2.6, "storey": 2.67, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2378.4, -6610.8], "stages": [{"size": [35.0, 27.5], "from": 34.9, "to": 35.3, "wall": ["metal", "#95573a"]}, {"size": [33, 25.5], "from": 35.3, "to": 38.0, "wall": ["metal", "#a8683f"], "bands": [{"from": 35.3, "to": 38.0, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [35.0, 27.5], "from": 38.0, "to": 38.4, "wall": ["metal", "#95573a"]}, {"size": [33, 25.5], "from": 38.4, "to": 41.1, "wall": ["metal", "#a8683f"], "bands": [{"from": 38.4, "to": 41.1, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [35.0, 27.5], "from": 41.1, "to": 41.5, "wall": ["metal", "#95573a"]}, {"size": [33, 25.5], "from": 41.5, "to": 44.2, "wall": ["metal", "#a8683f"], "bands": [{"from": 41.5, "to": 44.2, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2377.9, -6611.4], "stages": [{"size": [32.5, 25.0], "from": 44.2, "to": 44.6, "wall": ["metal", "#95573a"]}, {"size": [30.5, 23], "from": 44.6, "to": 47.3, "wall": ["metal", "#a8683f"], "bands": [{"from": 44.6, "to": 47.3, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [32.5, 25.0], "from": 47.3, "to": 47.7, "wall": ["metal", "#95573a"]}, {"size": [30.5, 23], "from": 47.7, "to": 50.4, "wall": ["metal", "#a8683f"], "bands": [{"from": 47.7, "to": 50.4, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [32.5, 25.0], "from": 50.4, "to": 50.8, "wall": ["metal", "#95573a"]}, {"size": [30.5, 23], "from": 50.8, "to": 53.5, "wall": ["metal", "#a8683f"], "bands": [{"from": 50.8, "to": 53.5, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2431.2, -6685.7], "stages": [{"size": [42.0, 27.0], "from": 21.5, "to": 21.9, "wall": ["metal", "#95573a"]}, {"size": [40, 25], "from": 21.9, "to": 24.6, "wall": ["metal", "#a8683f"], "bands": [{"from": 21.9, "to": 24.6, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [42.0, 27.0], "from": 24.6, "to": 25.0, "wall": ["metal", "#95573a"]}, {"size": [40, 25], "from": 25.0, "to": 27.7, "wall": ["metal", "#a8683f"], "bands": [{"from": 25.0, "to": 27.7, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [42.0, 27.0], "from": 27.7, "to": 28.1, "wall": ["metal", "#95573a"]}, {"size": [40, 25], "from": 28.1, "to": 30.8, "wall": ["metal", "#a8683f"], "bands": [{"from": 28.1, "to": 30.8, "bay": 2.6, "storey": 2.7, "window": [0.74, 0.8], "colour": "#a8683f"}]}]},
+        {"at": [2436.9, -6689.6], "stages": [{"size": [30.0, 20.0], "from": 30.8, "to": 31.2, "wall": ["metal", "#95573a"]}, {"size": [28, 18], "from": 31.2, "to": 33.6, "wall": ["metal", "#a8683f"], "bands": [{"from": 31.2, "to": 33.6, "bay": 2.6, "storey": 2.4, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [30.0, 20.0], "from": 33.6, "to": 34.0, "wall": ["metal", "#95573a"]}, {"size": [28, 18], "from": 34.0, "to": 36.4, "wall": ["metal", "#a8683f"], "bands": [{"from": 34.0, "to": 36.4, "bay": 2.6, "storey": 2.4, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [30.0, 20.0], "from": 36.4, "to": 36.8, "wall": ["metal", "#95573a"]}, {"size": [28, 18], "from": 36.8, "to": 39.2, "wall": ["metal", "#a8683f"], "bands": [{"from": 36.8, "to": 39.2, "bay": 2.6, "storey": 2.4, "window": [0.74, 0.8], "colour": "#a8683f"}]}, {"size": [30.0, 20.0], "from": 39.2, "to": 39.6, "wall": ["metal", "#95573a"]}, {"size": [28, 18], "from": 39.6, "to": 42.0, "wall": ["metal", "#a8683f"], "bands": [{"from": 39.6, "to": 42.0, "bay": 2.6, "storey": 2.4, "window": [0.74, 0.8], "colour": "#a8683f"}]}]}
+      ]
+    },
+    "osm-way-243576611": {
+      "name": "Monde",
+      "photos": ["panoramax:85da398a-9135-4272-ab25-fe2aca179d92", "panoramax:1abf2b60-2bac-48a4-9ed2-cb4ed49ca79a", "panoramax:745209e7-4146-485e-9eb9-f6f4b9383993"],
+      "lower": ["concrete", "#c2baab"],
+      "upper": ["metal", "#cfd6d8"],
+      "upper_from": 34.2,
+      "bands": [
+        {"from": 0.4, "to": 8, "bay": 6.2, "storey": 3.8, "window": [0.84, 0.86], "colour": "#c2baab"},
+        {"from": 8.6, "to": 33.4, "bay": 2.9, "storey": 3.1, "window": [0.42, 0.62], "colour": "#c2baab"},
+        {"from": 34.4, "bay": 2.6, "storey": 3.05, "window": [0.9, 0.7], "colour": "#cfd6d8"}
+      ],
+      "ledges": [
+        {"at": 8, "height": 0.6, "depth": 0.3, "colour": "#cbc4b6"}
+      ],
+      "shops_up_to": 4.4
+    },
+    "osm-way-1098900364": {
+      "name": "T3 Bayside",
+      "photos": ["panoramax:bf93bb31-2fe6-422c-b1e8-dbb2a243be8b", "panoramax:6943b181-a179-4a0d-93ce-a846ac36b219"],
+      "lower": ["metal", "#4d4d45"],
+      "upper": ["metal", "#5a564a"],
+      "upper_from": 6,
+      "bands": [
+        {"from": 0.3, "to": 5.4, "bay": 2.6, "storey": 5.1, "window": [0.95, 0.95], "colour": "#4d4d45"},
+        {"from": 6.2, "to": 41.6, "bay": 1.5, "storey": 3.95, "window": [0.8, 0.92], "colour": "#5a564a"}
+      ],
+      "ledges": [
+        {"at": 5.4, "height": 0.7, "depth": 0.35, "colour": "#7d786a"},
+        {"at": "top", "height": 0.5, "depth": 0.3, "colour": "#6b6759"}
+      ],
+      "pilasters": [
+        {"from": 6.2, "to": 41.6, "every": 1.5, "width": 0.18, "depth": 0.4, "colour": "#7a7463"}
+      ]
+    },
+    "osm-way-151181508": {
+      "name": "Toronto Police 51 Division",
+      "photos": ["51 Division Police Station, Front and Parliament streets, Toronto -a.jpg", "panoramax:8e4264cf-d0ea-4553-8a3e-4d78ea6ba41e", "panoramax:6d87fcda-40b5-4f20-80cc-9530ec24bd87"],
+      "lower": ["brick", "#7d4433"],
+      "upper": ["brick", "#844936"],
+      "upper_from": 5.2,
+      "bands": [
+        {"from": 1.4, "to": 4.8, "bay": 2.7, "storey": 3.4, "window": [0.62, 0.72], "colour": "#7d4433"},
+        {"from": 6.2, "to": 10.4, "bay": 2.7, "storey": 4.2, "window": [0.46, 0.8], "colour": "#844936", "arched": true}
+      ],
+      "ledges": [
+        {"at": 0.9, "height": 0.35, "depth": 0.2, "colour": "#a8957c"},
+        {"at": 5.2, "height": 0.4, "depth": 0.2, "colour": "#b09b80"},
+        {"at": "top", "height": 0.5, "depth": 0.35, "colour": "#5d3a2e"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 10, "every": 5.4, "width": 0.7, "depth": 0.25, "colour": "#7a4231"}
+      ]
+    },
+    "osm-way-210413729": {
+      "name": "Palace Street School, later Cherry Street Hotel and Canary Restaurant",
+      "photos": ["CanaryRestaurant 2025.jpg", "Excursion, 2021 06 15 (51250023493).jpg", "panoramax:aae9b863-e90d-41f9-817b-4a53be57d561", "panoramax:de3e0391-9c50-475c-ac18-780980448e33", "panoramax:1ba42297-16dc-48b5-b362-1b7f556860ef"],
+      "lower": ["brick", "#7d3a2a"],
+      "upper": ["brick", "#7d3a2a"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 1, "to": 4.2, "bay": 3.4, "storey": 3.2, "window": [0.42, 0.86], "colour": "#7d3a2a"},
+        {"from": 5.2, "to": 8.2, "bay": 2.8, "storey": 3, "window": [0.34, 0.8], "colour": "#7d3a2a", "arched": true}
+      ],
+      "ledges": [
+        {"at": 4.5, "height": 0.3, "depth": 0.2, "colour": "#6f7a6e"},
+        {"at": 8.5, "height": 0.35, "depth": 0.35, "colour": "#2f3336"},
+        {"at": "top", "height": 0.4, "depth": 0.25, "colour": "#5a5f62"}
+      ],
+      "pediments": [
+        {"along": 14, "from": 8.8, "width": 5.6, "height": 6.4, "depth": 0.5, "colour": "#7d3a2a"}
+      ],
+      "towers": [
+        {"at": {"along": 3, "ahead": -2.8}, "stages": [{"size": [6, 6], "from": 8.8, "to": 14.6, "wall": ["brick", "#7d3a2a"], "bands": [{"from": 9.6, "to": 13.4, "bay": 2, "storey": 3.8, "window": [0.62, 0.7], "colour": "#7d3a2a"}]}, {"size": [6.5, 6.5], "from": 14.6, "to": 15.1, "wall": ["metal", "#3c4144"]}, {"size": [6, 6], "from": 15.1, "to": 15.9, "wall": ["metal", "#aeb8bf"]}]},
+        {"at": [2659.6, -5887.6], "stages": [{"size": [1.6, 1.3], "from": 8.8, "to": 18, "wall": ["brick", "#7d3a2a"]}, {"size": [1.9, 1.6], "from": 18, "to": 18.5, "wall": ["brick", "#7d3a2a"]}]},
+        {"at": {"along": 9.2, "ahead": -0.1}, "stages": [{"size": [4, 0.6], "from": 8.8, "to": 13.4, "wall": ["stucco", "#5d6268"]}]},
+        {"at": {"along": 19, "ahead": -0.1}, "stages": [{"size": [4.4, 0.6], "from": 8.8, "to": 13.4, "wall": ["stucco", "#5d6268"]}]},
+        {"at": {"along": 9.2, "ahead": -0.2}, "stages": [{"size": [2, 1.6], "from": 8.8, "to": 11.8, "wall": ["brick", "#7d3a2a"], "bands": [{"from": 9.2, "to": 11.6, "bay": 1, "storey": 2.4, "window": [0.62, 0.78], "colour": "#7d3a2a"}]}], "top": {"kind": "pyramid", "height": 4.2, "colour": "#5d6268"}},
+        {"at": {"along": 18.6, "ahead": -0.2}, "stages": [{"size": [2, 1.6], "from": 8.8, "to": 11.8, "wall": ["brick", "#7d3a2a"], "bands": [{"from": 9.2, "to": 11.6, "bay": 1, "storey": 2.4, "window": [0.62, 0.78], "colour": "#7d3a2a"}]}], "top": {"kind": "pyramid", "height": 4.2, "colour": "#5d6268"}},
+        {"at": [2662.6, -5886.7], "stages": [{"size": [2, 2], "from": 8.8, "to": 11.8, "wall": ["brick", "#7d3a2a"], "bands": [{"from": 9.2, "to": 11.6, "bay": 1, "storey": 2.4, "window": [0.62, 0.78], "colour": "#7d3a2a"}]}], "top": {"kind": "pyramid", "height": 4.2, "colour": "#5d6268"}},
+        {"at": [2665.8, -5885.6], "stages": [{"size": [2, 2], "from": 8.8, "to": 11.8, "wall": ["brick", "#7d3a2a"], "bands": [{"from": 9.2, "to": 11.6, "bay": 1, "storey": 2.4, "window": [0.62, 0.78], "colour": "#7d3a2a"}]}], "top": {"kind": "pyramid", "height": 4.2, "colour": "#5d6268"}}
+      ],
+      "arches": [
+        {"kind": "window", "along": 14, "from": 9.6, "width": 2.2, "height": 2.4, "colour": "#46525a", "surround": "#7d3a2a"},
+        {"kind": "door", "along": 14, "from": 0.3, "width": 2, "height": 3.2, "colour": "#4b3a2c", "surround": "#a8604a"}
+      ]
+    },
+    "osm-way-298450369": {
+      "name": "Former Canadian National Railways police building",
+      "photos": ["Canadian National Railway Police Office Building 2025.jpg", "CanaryRestaurant 2025.jpg", "panoramax:e7e198e5-1bac-4129-b628-210e41a97902"],
+      "lower": ["brick", "#8a5039"],
+      "upper": ["brick", "#8a5039"],
+      "upper_from": 1,
+      "bands": [
+        {"from": 1.2, "to": 4.6, "bay": 2.9, "storey": 3.4, "window": [0.52, 0.8], "colour": "#8a5039", "arched": true},
+        {"from": 5.2, "to": 7.8, "bay": 1.7, "storey": 2.6, "window": [0.52, 0.78], "colour": "#8a5039", "arched": true}
+      ],
+      "ledges": [
+        {"at": 0, "height": 0.9, "depth": 0.08, "colour": "#b9b2a4"},
+        {"at": 8.1, "height": 0.3, "depth": 0.1, "colour": "#7c3a29"},
+        {"at": "top", "height": 0.25, "depth": 0.12, "colour": "#b9b3a6"}
+      ],
+      "pilasters": [
+        {"from": 0.9, "to": 8, "every": 4.4, "width": 0.8, "depth": 0.14, "colour": "#8a5039"}
+      ],
+      "pediments": [
+        {"along": 6.7, "from": 9, "width": 10, "height": 1.3, "depth": 0.35, "colour": "#8a5039"}
+      ],
+      "arches": [
+        {"kind": "door", "along": 6.7, "from": 0.2, "width": 1.9, "height": 3.1, "colour": "#6d4a33", "surround": "#8a5039"}
+      ]
+    },
+    "osm-way-438900671": {
+      "name": "Cooper Koo Family YMCA",
+      "photos": ["Old TTC CLRV in front of the new YMCA in the so-called 'Canary District' 2016 08 22 (3).JPG - panoramio.jpg", "panoramax:0fd4d8fe-3f2f-48b6-a831-d95093c36566", "panoramax:5a36bc27-a4a1-46af-891a-af109f5e971a", "panoramax:0e15606b-cd2b-4296-9a90-f9394932bc64", "panoramax:7b03d27d-38af-4614-8006-bfd707b3a97e"],
+      "lower": ["metal", "#2f3437"],
+      "upper": ["brick", "#75797c"],
+      "upper_from": 3.4,
+      "bands": [
+        {"from": 0.3, "to": 3.3, "bay": 2.6, "storey": 3, "window": [0.9, 0.92], "colour": "#3a3f42"},
+        {"from": 4, "to": 8, "bay": 7.5, "storey": 4, "window": [0.24, 0.9], "colour": "#8d8578"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.25, "depth": 0.05, "colour": "#5c6063"}
+      ]
+    },
+    "osm-way-338717373": {
+      "name": "Cherry Street signal tower (Cherry Street Interlocking Tower)",
+      "photos": ["panoramax:6770f138-8e6b-454b-bcb1-b3789ea82709", "panoramax:af1b405a-35e5-459b-b6f1-036883594d94", "panoramax:1946a81d-ab86-4c93-809c-e66d01c4c906"],
+      "lower": ["concrete", "#c6baa6"],
+      "upper": ["brick", "#93775a"],
+      "upper_from": 4.4,
+      "bands": [
+        {"from": 5.2, "to": 8, "bay": 3, "storey": 2.8, "window": [0.36, 0.74], "colour": "#93775a", "arched": true},
+        {"from": 8.6, "to": 10.9, "bay": 2.3, "storey": 2.3, "window": [0.46, 0.82], "colour": "#93775a"}
+      ],
+      "ledges": [
+        {"at": 4.2, "height": 0.2, "depth": 0.08, "colour": "#b8ac98"},
+        {"at": 11.2, "height": 0.25, "depth": 1.3, "colour": "#3f4143"}
+      ],
+      "towers": [
+        {"at": [2752, -6155.8], "stages": [{"size": [1.1, 0.8], "from": 11, "to": 17, "wall": ["brick", "#8a6e53"]}]}
+      ]
+    },
+    "osm-way-1306222715": {
+      "name": "Anishnawbe Health Toronto",
+      "photos": ["Cherry Street in Toronto, September 30 2026.jpg", "panoramax:73a233e2-7639-4d6d-8118-9efeabcdfb37", "panoramax:6f037ab1-182f-4cbe-8ce3-951db1fa9df7", "panoramax:16369c74-d55b-43b8-b199-55ea11285609"],
+      "lower": ["metal", "#4a4643"],
+      "upper": ["metal", "#c6c9ca"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.4, "to": 4.4, "bay": 3, "storey": 4, "window": [0.6, 0.9], "colour": "#4a4643"},
+        {"from": 6.6, "to": 17.6, "bay": 3.1, "storey": 3.8, "window": [0.3, 0.56], "colour": "#c6c9ca"}
+      ],
+      "ledges": [
+        {"at": 4.8, "height": 0.4, "depth": 0.3, "colour": "#6e6a67"},
+        {"at": "top", "height": 1.6, "depth": 0.05, "colour": "#5d5552"}
+      ]
+    },
+    "osm-way-1336697639": {
+      "name": "Miziwe Biik training centre",
+      "photos": ["CanaryRestaurant 2025.jpg", "panoramax:b856d83d-32a0-42d5-ba55-b67eb55801e0", "panoramax:de3e0391-9c50-475c-ac18-780980448e33"],
+      "lower": ["metal", "#e3e4e2"],
+      "upper": ["metal", "#e3e4e2"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.4, "to": 4.4, "bay": 4.4, "storey": 4, "window": [0.4, 0.9], "colour": "#d4d6d5"},
+        {"from": 5.6, "to": 20.5, "bay": 4.4, "storey": 7.4, "window": [0.2, 0.72], "colour": "#e3e4e2"}
+      ]
+    },
+    "osm-way-1427622914": {
+      "name": "Canary House, the block around the old school",
+      "photos": ["CanaryRestaurant 2025.jpg", "Cherry Street in Toronto, September 30 2026.jpg", "panoramax:16369c74-d55b-43b8-b199-55ea11285609", "panoramax:53c42737-e20b-4187-ba72-334b30ebaf33", "panoramax:138dd1e8-7d27-46c5-9f41-9e592d7705d6"],
+      "lower": ["concrete", "#d6d1c5"],
+      "upper": ["brick", "#d3bd98"],
+      "upper_from": 6.4,
+      "bands": [
+        {"from": 0.4, "to": 6.2, "bay": 5.2, "storey": 5.8, "window": [0.82, 0.9], "colour": "#cfcabd"},
+        {"from": 6.6, "to": 22.6, "bay": 3.6, "storey": 3.2, "window": [0.48, 0.62], "colour": "#d3bd98"},
+        {"from": 22.8, "bay": 3, "storey": 3.05, "window": [0.4, 0.94], "colour": "#c3cbd1"}
+      ],
+      "ledges": [
+        {"at": 6.2, "height": 0.4, "depth": 0.1, "colour": "#bba883"},
+        {"at": 22.4, "height": 0.35, "depth": 0.12, "colour": "#bba883"}
+      ]
+    },
+    "osm-way-1103035239": {
+      "name": "West Maple House (Canary Landing)",
+      "photos": ["panoramax:138dd1e8-7d27-46c5-9f41-9e592d7705d6", "panoramax:16369c74-d55b-43b8-b199-55ea11285609", "Mill St in West Don Lands 2024.jpg", "West Don Lands aerial view 2025.jpg"],
+      "lower": ["brick", "#6d4d45"],
+      "upper": ["concrete", "#dddcd7"],
+      "upper_from": 23.4,
+      "bands": [
+        {"from": 0.4, "to": 6.6, "bay": 6, "storey": 6.2, "window": [0.76, 0.92], "colour": "#6d4d45"},
+        {"from": 7, "to": 23.4, "bay": 6, "storey": 3.2, "window": [0.7, 0.62], "colour": "#6d4d45"},
+        {"from": 23.799999999999997, "bay": 3.6, "storey": 3, "window": [0.62, 0.72], "colour": "#dddcd7"}
+      ],
+      "ledges": [
+        {"at": 6.6, "height": 0.4, "depth": 0.15, "colour": "#5d413b"}
+      ]
+    },
+    "osm-way-1103035235": {
+      "name": "Central Maple House (Canary Landing)",
+      "photos": ["panoramax:e12ebb6f-17ca-414d-8787-a91d7fe958a2", "Mill St in West Don Lands 2024.jpg", "West Don Lands aerial view 2025.jpg"],
+      "lower": ["brick", "#6d4d45"],
+      "upper": ["concrete", "#dddcd7"],
+      "upper_from": 23,
+      "bands": [
+        {"from": 0.4, "to": 6.6, "bay": 6, "storey": 6.2, "window": [0.76, 0.92], "colour": "#6d4d45"},
+        {"from": 7, "to": 23, "bay": 6, "storey": 3.2, "window": [0.7, 0.62], "colour": "#6d4d45"},
+        {"from": 23.4, "bay": 3.6, "storey": 3, "window": [0.62, 0.72], "colour": "#dddcd7"}
+      ],
+      "ledges": [
+        {"at": 6.6, "height": 0.4, "depth": 0.15, "colour": "#5d413b"}
+      ]
+    },
+    "osm-way-1103035231": {
+      "name": "East Maple House (Canary Landing)",
+      "photos": ["RollingMillsRoad 2025.jpg", "Mill St in West Don Lands 2024.jpg", "West Don Lands aerial view 2025.jpg", "panoramax:c8f6ea54-43f9-461f-96c5-55d8180b0dc2"],
+      "lower": ["brick", "#6a4640"],
+      "upper": ["concrete", "#deddd8"],
+      "upper_from": 22.8,
+      "bands": [
+        {"from": 0.4, "to": 6.4, "bay": 3.4, "storey": 6, "window": [0.5, 0.94], "colour": "#6a4640"},
+        {"from": 6.8, "to": 14.6, "bay": 3.4, "storey": 7.8, "window": [0.46, 0.92], "colour": "#6a4640"},
+        {"from": 15, "to": 22.6, "bay": 3.4, "storey": 7.6, "window": [0.46, 0.92], "colour": "#6a4640"},
+        {"from": 23, "bay": 3, "storey": 6.1, "window": [0.46, 0.96], "colour": "#deddd8"}
+      ],
+      "ledges": [
+        {"at": 6.5, "height": 0.35, "depth": 0.12, "colour": "#2c2c2e"},
+        {"at": 14.6, "height": 0.35, "depth": 0.12, "colour": "#2c2c2e"},
+        {"at": 22.6, "height": 0.35, "depth": 0.12, "colour": "#2c2c2e"}
+      ]
+    },
+    "osm-way-1392013476": {
+      "name": "East Cherry House",
+      "photos": ["Cherry Street in Toronto, September 30 2026.jpg", "panoramax:00decf20-29c9-4073-8540-b6d5cec4e1bd", "panoramax:7d6d89fa-ceac-4978-8983-65a4cc7bf186"],
+      "lower": ["brick", "#96665c"],
+      "upper": ["metal", "#b4bcc1"],
+      "upper_from": 16.4,
+      "bands": [
+        {"from": 0.4, "to": 7.2, "bay": 4.8, "storey": 6.8, "window": [0.72, 0.92], "colour": "#96665c"},
+        {"from": 7.4, "to": 16.2, "bay": 4.8, "storey": 3, "window": [0.72, 0.76], "colour": "#96665c"},
+        {"from": 16.6, "bay": 3.4, "storey": 3, "window": [0.46, 0.8], "colour": "#b4bcc1"}
+      ],
+      "ledges": [
+        {"at": 7.2, "height": 0.3, "depth": 0.12, "colour": "#875a51"},
+        {"at": 16.2, "height": 0.3, "depth": 0.12, "colour": "#875a51"}
+      ]
+    },
+    "osm-way-298938780": {
+      "name": "West Cherry House",
+      "photos": ["panoramax:b4697d50-eb4a-45ef-90d1-98faa5335d5a"],
+      "lower": ["brick", "#96665c"],
+      "upper": ["metal", "#b4bcc1"],
+      "upper_from": 16.4,
+      "bands": [
+        {"from": 0.4, "to": 7.2, "bay": 4.8, "storey": 6.8, "window": [0.72, 0.92], "colour": "#96665c"},
+        {"from": 7.4, "to": 16.2, "bay": 4.8, "storey": 3, "window": [0.72, 0.76], "colour": "#96665c"},
+        {"from": 16.6, "bay": 3.4, "storey": 3, "window": [0.46, 0.8], "colour": "#b4bcc1"}
+      ],
+      "ledges": [
+        {"at": 7.2, "height": 0.3, "depth": 0.12, "colour": "#875a51"},
+        {"at": 16.2, "height": 0.3, "depth": 0.12, "colour": "#875a51"}
+      ]
+    },
+    "osm-way-1392013475": {
+      "name": "South Cherry House",
+      "photos": ["panoramax:3bdfe43d-af80-4f56-a331-e28d856b8473"],
+      "lower": ["metal", "#5d5648"],
+      "upper": ["brick", "#70443a"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.3, "to": 4.8, "bay": 2.4, "storey": 4.5, "window": [0.84, 0.88], "colour": "#5d5648"},
+        {"from": 5, "to": 32, "bay": 2.9, "storey": 3, "window": [0.56, 0.76], "colour": "#70443a"},
+        {"from": 32.2, "bay": 1.5, "storey": 3, "window": [0.92, 0.86], "colour": "#3d4a50"}
+      ],
+      "ledges": [
+        {"at": 4.7, "height": 0.4, "depth": 0.2, "colour": "#b8aa8c"}
+      ]
+    },
+    "osm-way-192836912": {
+      "name": "Stone Distillery (Gooderham and Worts, buildings 3 and 5)",
+      "photos": ["Buildings 3 (grist mill) and 5 (stone distillery) of the Distillery District.jpg", "Building 3 (grist mill) of the Distillery District.jpg"],
+      "lower": ["stone", "#a99e87"],
+      "upper": ["stone", "#a99e87"],
+      "upper_from": 4.9,
+      "bands": [
+        {"from": 0.4, "to": 4.9, "bay": 3.86, "storey": 4.5, "window": [0.27, 0.4], "colour": "#a99e87", "frame": "#2c4f43"},
+        {"from": 4.9, "to": 18.1, "bay": 3.86, "storey": 4.4, "window": [0.27, 0.44], "colour": "#a99e87", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": 4.9, "height": 0.3, "depth": 0.1, "colour": "#b8ae98"},
+        {"at": 9.3, "height": 0.25, "depth": 0.1, "colour": "#b8ae98"},
+        {"at": 13.7, "height": 0.25, "depth": 0.1, "colour": "#b8ae98"},
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ]
+    },
+    "osm-way-192836911": {
+      "name": "The Fermenting Cellar",
+      "photos": ["Buildings 3 (grist mill) and 5 (stone distillery) of the Distillery District.jpg", "To the fermenting cellar.jpg"],
+      "lower": ["stone", "#a99e87"],
+      "upper": ["stone", "#a99e87"],
+      "upper_from": 4,
+      "bands": [
+        {"from": 0.8, "to": 4.6, "bay": 4.2, "storey": 3.8, "window": [0.24, 0.46], "colour": "#a99e87", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ]
+    },
+    "osm-way-43806108": {
+      "name": "Malt House",
+      "photos": ["Boiler House.jpg", "Distillery District Warehouses (9160056867).jpg", "Heritage building, SW corner of Mill and Trinity, Distillery District, 2014 11 05 (1) (15726105485).jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 1.5,
+      "bands": [
+        {"from": 1.5, "to": 5.2, "bay": 3.7, "storey": 3.7, "window": [0.3, 0.5], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 5.2, "to": 12.6, "bay": 3.7, "storey": 3.7, "window": [0.28, 0.4], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": 12.4, "height": 0.5, "depth": 0.12, "colour": "#744535"},
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 1.5, "to": 12.4, "every": 3.7, "width": 0.5, "depth": 0.14, "colour": "#84523f"}
+      ],
+      "towers": [
+        {"at": [2488.2, -6117.2], "stages": [{"size": [4.2, 4.2], "from": 19.2, "to": 20.6, "wall": ["wood", "#1d2a27"]}, {"size": [3.4, 3.4], "from": 20.6, "to": 24.6, "wall": ["wood", "#1f4b3d"], "bands": [{"from": 21.2, "to": 24.3, "bay": 1.13, "storey": 3.1, "window": [0.55, 0.8], "colour": "#1f4b3d", "arched": true}]}], "top": {"kind": "pyramid", "height": 1.2, "colour": "#1b3f34", "overhang": 0.8}}
+      ]
+    },
+    "osm-way-205006663": {
+      "name": "The Cooperage",
+      "photos": ["Cooperage Building (3) (23101104055).jpg", "Distillery cooperage building.jpg", "Distillery District Plaza 3 (52656984343).jpg", "Exploring the Distillery District (54590882177).jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 1.5,
+      "bands": [
+        {"from": 1.5, "to": 5.4, "bay": 3.4, "storey": 3.9, "window": [0.44, 0.72], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 5.4, "bay": 3.4, "storey": 4, "window": [0.32, 0.5], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 1.5, "to": 5, "every": 3.4, "width": 0.45, "depth": 0.14, "colour": "#84523f"}
+      ],
+      "towers": [
+        {"at": [2490.6, -6171.4], "stages": [{"size": [3, 3], "from": 19, "to": 20.3, "wall": ["wood", "#26302d"]}, {"size": [2.3, 2.3], "from": 20.3, "to": 23.6, "wall": ["wood", "#1f4b3d"], "bands": [{"from": 20.6, "to": 23.4, "bay": 1.15, "storey": 2.8, "window": [0.6, 0.84], "colour": "#1f4b3d", "arched": true}]}, {"size": [3.2, 3.2], "from": 23.6, "to": 23.9, "wall": ["wood", "#1b3f34"]}, {"size": [0.9, 0.9], "from": 23.9, "to": 25.4, "wall": ["wood", "#1f4b3d"]}], "top": {"kind": "dome", "height": 0.9, "colour": "#4a6a5c", "overhang": 0.4}}
+      ]
+    },
+    "osm-way-327171381": {
+      "name": "Link between the Malt House and the Cooperage",
+      "photos": ["Boiler House.jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 1.2,
+      "bands": [
+        {"from": 1.2, "to": 4.6, "bay": 3.4, "storey": 3.4, "window": [0.46, 0.78], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ]
+    },
+    "osm-way-43805649": {
+      "name": "Low wing on Gristmill Lane",
+      "photos": ["Exploring the Distillery District (54590882177).jpg"],
+      "lower": ["brick", "#84523f"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 4,
+      "bands": [
+        {"from": 0.8, "to": 5.4, "bay": 3.8, "storey": 4.6, "window": [0.42, 0.66], "colour": "#84523f", "arched": true, "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.5, "colour": "#1f4b3d"}
+      ]
+    },
+    "osm-way-205006662": {
+      "name": "Boiler House complex",
+      "photos": ["Old Smokestack (9160058487).jpg", "panoramax:d4211c5e-5133-4e3e-93e3-7fa8deb83295", "panoramax:cd1cfaf1-23c1-44da-bdc7-bbc47a352393"],
+      "lower": ["brick", "#84523f"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 4,
+      "bands": [
+        {"from": 0.9, "to": 3.9, "bay": 6.5, "storey": 3, "window": [0.32, 0.58], "colour": "#84523f", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.5, "depth": 0.45, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 3.8, "every": 6.5, "width": 0.6, "depth": 0.14, "colour": "#84523f"}
+      ]
+    },
+    "osm-way-43812197": {
+      "name": "Low brick building on Tank House Lane (12 Tank House Lane)",
+      "photos": ["Distillery District in Toronto, September 30 2026 (11).jpg"],
+      "lower": ["brick", "#84523f"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 3.4,
+      "bands": [
+        {"from": 0.3, "to": 3.4, "bay": 4, "storey": 3.1, "window": [0.72, 0.86], "colour": "#84523f", "frame": "#2c4f43"},
+        {"from": 3.6, "to": 6.4, "bay": 4, "storey": 2.8, "window": [0.3, 0.55], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.4, "depth": 0.2, "colour": "#744535"}
+      ]
+    },
+    "osm-way-43807812": {
+      "name": "Pure Spirits building and tank houses",
+      "photos": ["Distillery District Plaza 1 (52656938270).jpg", "Distillery District, looking northeast 2026.jpg", "Distillery District in Toronto, September 30 2026 (11).jpg", "Case Goods Lane facing west, Toronto 2026.jpg", "Tank House Lane facing west, Toronto 2026.jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 1.6,
+      "bands": [
+        {"from": 1.6, "to": 4.7, "bay": 3.5, "storey": 3.1, "window": [0.34, 0.5], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 4.7, "to": 7.8, "bay": 3.5, "storey": 3.1, "window": [0.34, 0.46], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 8, "to": 12, "bay": 3.5, "storey": 4, "window": [0.46, 0.62], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 12, "to": 15.2, "bay": 3.5, "storey": 3.2, "window": [0.42, 0.5], "colour": "#84523f", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.25, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 1.6, "to": 6, "every": 7, "width": 0.6, "depth": 0.14, "colour": "#84523f"}
+      ]
+    },
+    "osm-way-205006666": {
+      "name": "Mill Street Brew Pub (building 63)",
+      "photos": ["Building 63 of the Distillery District.jpg"],
+      "lower": ["brick", "#8f5334"],
+      "upper": ["brick", "#8f5334"],
+      "upper_from": 3,
+      "bands": [
+        {"from": 0.3, "to": 4.4, "bay": 7.4, "storey": 4.1, "window": [0.3, 0.78], "colour": "#8f5334", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": 4.9, "height": 0.3, "depth": 0.15, "colour": "#87502f"},
+        {"at": "top", "height": 0.5, "depth": 0.5, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 5, "every": 7.4, "width": 0.6, "depth": 0.14, "colour": "#8f5334"}
+      ]
+    },
+    "osm-way-43805353": {
+      "name": "Rack house on Case Goods Lane",
+      "photos": ["Case Goods Lane facing west, Toronto 2026.jpg"],
+      "lower": ["brick", "#784a3a"],
+      "upper": ["brick", "#784a3a"],
+      "upper_from": 4,
+      "bands": [
+        {"from": 0.1, "to": 3.8, "bay": 4.2, "storey": 3.7, "window": [0.36, 0.72], "colour": "#784a3a", "frame": "#2c4f43"},
+        {"from": 4.2, "to": 12.2, "bay": 4.2, "storey": 4, "window": [0.34, 0.5], "colour": "#784a3a", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.4, "depth": 0.4, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 12, "every": 4.2, "width": 0.5, "depth": 0.14, "colour": "#784a3a"}
+      ]
+    },
+    "osm-way-43807808": {
+      "name": "Tank houses and Young Centre for the Performing Arts, Mill Street",
+      "photos": ["panoramax:cd1cfaf1-23c1-44da-bdc7-bbc47a352393", "panoramax:b743974e-00d9-48e5-a75d-535fcea51b5a", "panoramax:3bdfe43d-af80-4f56-a331-e28d856b8473"],
+      "lower": ["brick", "#784a3a"],
+      "upper": ["brick", "#784a3a"],
+      "upper_from": 3,
+      "bands": [
+        {"from": 2.6, "to": 4.8, "bay": 14.25, "storey": 2.2, "window": [0.14, 0.62], "colour": "#784a3a", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": 5.2, "height": 0.25, "depth": 0.14, "colour": "#835140"},
+        {"at": "top", "height": 0.35, "depth": 0.3, "colour": "#1f4b3d"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 5.2, "every": 4.75, "width": 0.55, "depth": 0.14, "colour": "#784a3a"}
+      ],
+      "towers": [
+        {"at": [2586.4, -6093.3], "stages": [{"size": [6, 6], "from": 6.5, "to": 9.2, "wall": ["wood", "#7b5a48"]}], "top": {"kind": "pyramid", "height": 3.6, "colour": "#4b4743"}}
+      ]
+    },
+    "osm-way-43807811": {
+      "name": "Rack House D",
+      "photos": ["Distillery district warhouse, originally for aging whiskey, 2014 11 05.jpg", "Malt House and Granary.jpg", "panoramax:d4211c5e-5133-4e3e-93e3-7fa8deb83295", "Rack House D at the Distillery District.jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 0.9,
+      "bands": [
+        {"from": 0.9, "bay": 0, "storey": 3, "window": [0, 0], "colour": "#84523f"}
+      ],
+      "ledges": [
+        {"at": 1.0, "height": 0.5, "depth": 0.12, "colour": "#7a4837"},
+        {"at": "top", "height": 0.5, "depth": 0.4, "colour": "#3f6b58"}
+      ],
+      "pilasters": [
+        {"from": 1, "to": 14.2, "every": 4.1, "width": 0.6, "depth": 0.2, "colour": "#84523f"}
+      ]
+    },
+    "osm-way-43804881": {
+      "name": "Maintenance shop, Mill and Trinity",
+      "photos": ["Maintenance Shop.jpg", "Distillery district, Mill Street 2021-05-06 (51162375041).jpg", "panoramax:fc337baf-ba0b-442a-b7e9-205475b5c887"],
+      "lower": ["brick", "#74443a"],
+      "upper": ["brick", "#74443a"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0, "bay": 0, "storey": 3, "window": [0, 0], "colour": "#74443a"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.4, "depth": 0.3, "colour": "#2f3a35"}
+      ],
+      "pilasters": []
+    },
+    "osm-way-156716970": {
+      "name": "Pure Spirit",
+      "photos": ["33 Mill St., Toronto.jpg", "panoramax:97bb6db1-06f0-43c7-acfd-9fc35b04386a", "panoramax:1dcbbb3e-a876-4825-b2a9-97147442c475", "Distillery Creature (1).jpg"],
+      "lower": ["concrete", "#3f474a"],
+      "upper": ["brick", "#8a5a49"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 0.2, "to": 4.5, "bay": 2.4, "storey": 4.3, "window": [0.92, 0.9], "colour": "#59636a"},
+        {"from": 4.7, "to": 17.6, "bay": 4.6, "storey": 3.2, "window": [0.68, 0.66], "colour": "#8a5a49"},
+        {"from": 18.6, "bay": 1.5, "storey": 3.02, "window": [0.94, 0.8], "colour": "#8f979b"}
+      ],
+      "ledges": [
+        {"at": 4.4, "height": 0.5, "depth": 0.15, "colour": "#8a5a49"},
+        {"at": "top", "height": 0.4, "depth": 0.2, "colour": "#6f777b"}
+      ]
+    },
+    "osm-way-1103036741": {
+      "name": "Clear Spirit",
+      "photos": ["Distillery District Plaza 1 (52656938270).jpg", "33 Mill St., Toronto.jpg", "panoramax:d4211c5e-5133-4e3e-93e3-7fa8deb83295"],
+      "lower": ["concrete", "#5b6468"],
+      "upper": ["concrete", "#e4e7e6"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.2, "to": 4.8, "bay": 2.4, "storey": 4.6, "window": [0.9, 0.88], "colour": "#5b6468"},
+        {"from": 5, "bay": 1.5, "storey": 2.95, "window": [0.97, 0.7], "colour": "#e4e7e6"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.8, "depth": 0.5, "colour": "#5a646b"}
+      ]
+    },
+    "osm-way-43805126": {
+      "name": "Gooderham",
+      "photos": ["Distillery District Plaza 1 (52656938270).jpg", "Exploring the Distillery District (54590882177).jpg", "panoramax:d4211c5e-5133-4e3e-93e3-7fa8deb83295"],
+      "lower": ["concrete", "#5b6468"],
+      "upper": ["concrete", "#e4e7e6"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 0.2, "to": 4.8, "bay": 2.4, "storey": 4.6, "window": [0.9, 0.88], "colour": "#5b6468"},
+        {"from": 5, "bay": 1.5, "storey": 2.95, "window": [0.97, 0.7], "colour": "#e4e7e6"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.8, "depth": 0.5, "colour": "#5a646b"}
+      ]
+    },
+    "osm-way-43807806": {
+      "name": "39 Parliament Street",
+      "photos": ["Highrises in the distillery district lit by the setting sun, 2014 02 22 -a.jpg", "panoramax:1dcbbb3e-a876-4825-b2a9-97147442c475", "panoramax:4caf0b86-d7f7-4881-81d7-657f48c46061", "panoramax:d51bd126-7ea6-44cd-a885-a3fa2e4a1bfa"],
+      "lower": ["concrete", "#a68c6c"],
+      "upper": ["brick", "#80503f"],
+      "upper_from": 8,
+      "bands": [
+        {"from": 0.3, "to": 7.8, "bay": 5, "storey": 3.75, "window": [0.6, 0.72], "colour": "#a68c6c"},
+        {"from": 8, "to": 34.6, "bay": 3.3, "storey": 2.95, "window": [0.46, 0.56], "colour": "#80503f"},
+        {"from": 34.8, "bay": 2.2, "storey": 3, "window": [0.74, 0.72], "colour": "#cfc3a3"}
+      ],
+      "ledges": [
+        {"at": 7.6, "height": 0.5, "depth": 0.3, "colour": "#b39a7a"},
+        {"at": 34.4, "height": 0.4, "depth": 0.3, "colour": "#cfc3a3"},
+        {"at": "top", "height": 0.5, "depth": 0.9, "colour": "#b9ae93"}
+      ]
+    },
+    "osm-way-43804880": {
+      "name": "Lindenwood (70 Mill Street)",
+      "photos": ["Building 63 of the Distillery District.jpg", "panoramax:cd1cfaf1-23c1-44da-bdc7-bbc47a352393", "panoramax:b743974e-00d9-48e5-a75d-535fcea51b5a"],
+      "lower": ["brick", "#7a4a3b"],
+      "upper": ["brick", "#8a5f4e"],
+      "upper_from": 7.4,
+      "bands": [
+        {"from": 1.2, "to": 7.2, "bay": 4.8, "storey": 3, "window": [0.26, 0.46], "colour": "#7a4a3b", "arched": "flat", "frame": "#2c4f43"},
+        {"from": 7.6, "to": 27, "bay": 3.5, "storey": 2.85, "window": [0.54, 0.56], "colour": "#8a5f4e"},
+        {"from": 27.2, "bay": 2.6, "storey": 2.9, "window": [0.74, 0.74], "colour": "#d3cba6"}
+      ],
+      "ledges": [
+        {"at": 27, "height": 0.35, "depth": 0.25, "colour": "#d3cba6"},
+        {"at": "top", "height": 0.5, "depth": 0.9, "colour": "#cfc8ac"}
+      ]
+    },
+    "osm-way-340214381": {
+      "name": "80 Mill Street",
+      "photos": ["panoramax:3bdfe43d-af80-4f56-a331-e28d856b8473", "panoramax:b743974e-00d9-48e5-a75d-535fcea51b5a"],
+      "lower": ["brick", "#7a4a3b"],
+      "upper": ["brick", "#8a5f4e"],
+      "upper_from": 7.4,
+      "bands": [
+        {"from": 0.8, "to": 7.2, "bay": 4.8, "storey": 3.2, "window": [0.4, 0.56], "colour": "#d3cba6"},
+        {"from": 7.6, "to": 34.4, "bay": 3.5, "storey": 2.85, "window": [0.56, 0.56], "colour": "#8a5f4e"},
+        {"from": 34.6, "bay": 2.6, "storey": 2.9, "window": [0.74, 0.74], "colour": "#d3cba6"}
+      ],
+      "ledges": [
+        {"at": 34.4, "height": 0.35, "depth": 0.25, "colour": "#d3cba6"},
+        {"at": "top", "height": 0.5, "depth": 0.9, "colour": "#cfc8ac"}
+      ]
+    },
+    "osm-way-302107922": {
+      "name": "45 Parliament Street (data centre)",
+      "photos": ["Distillery district, Mill Street 2021-05-06 (51162375041).jpg", "panoramax:97bb6db1-06f0-43c7-acfd-9fc35b04386a", "panoramax:1dcbbb3e-a876-4825-b2a9-97147442c475"],
+      "lower": ["concrete", "#8d8a86"],
+      "upper": ["brick", "#a5623c"],
+      "upper_from": 4,
+      "bands": [
+        {"from": 4, "to": 21.5, "bay": 0, "storey": 3, "window": [0, 0], "colour": "#a5623c"},
+        {"from": 21.5, "bay": 0, "storey": 3, "window": [0, 0], "colour": "#4b4541"}
+      ],
+      "ledges": [
+        {"at": 21.4, "height": 0.4, "depth": 0.2, "colour": "#4b4541"}
+      ]
+    },
+    "osm-way-951362268": {
+      "name": "Cherry Street Stormwater Management Facility",
+      "photos": ["Old Cherry Street in Toronto, November 13 2026 (02).jpg"],
+      "lower": ["concrete", "#c6c0b0"],
+      "upper": ["concrete", "#c6c0b0"],
+      "upper_from": 4,
+      "bands": []
+    },
+    "osm-way-43804626": {
+      "name": "Redpath Sugar refinery, main building",
+      "photos": ["panoramax:72275e3a-315d-4f13-93b3-4d367efc258b", "panoramax:97c86e00-9d36-4346-aaa3-539d16f0c942"],
+      "lower": ["concrete", "#b5b0a5"],
+      "upper": ["concrete", "#d6d1c6"],
+      "upper_from": 15.5,
+      "bands": [
+        {"from": 0.6, "to": 4.6, "bay": 2.4, "storey": 4, "window": [0.9, 0.78], "colour": "#24463b"},
+        {"from": 5.6, "to": 13.4, "bay": 2.6, "storey": 3.9, "window": [0.94, 0.46], "colour": "#b5b0a5"}
+      ],
+      "ledges": [
+        {"at": 4.7, "height": 0.5, "depth": 0.5, "colour": "#bdb8ad"},
+        {"at": "top", "height": 0.4, "depth": 0.12, "colour": "#e3dfd6"}
+      ]
+    },
+    "osm-way-286527483": {
+      "name": "Redpath raw sugar shed",
+      "photos": ["Redpath Sugar Refinery - 024 04 12 (53649579906).jpg", "panoramax:bc7b3438-c069-4597-a0fd-b16ddbfe3506", "panoramax:b1fc4ec9-a35f-4d50-b7b9-01b075c1f6ec"],
+      "lower": ["metal", "#3f5a5d"],
+      "upper": ["metal", "#468088"],
+      "upper_from": 11,
+      "bands": [
+        {"from": 0, "bay": null, "storey": 4, "window": [0.1, 0.1], "colour": "#468088"}
+      ],
+      "ledges": [
+        {"at": 10.6, "height": 0.3, "depth": 0.3, "colour": "#2f3a3b"}
+      ]
+    },
+    "osm-way-943379291": {
+      "name": "Pier 27, east buildings",
+      "photos": ["panoramax:45f101b4-4bf3-4918-ae02-462970a488ab", "panoramax:7daf8155-0cfd-4fd4-a5e6-04f169c3b266"],
+      "lower": ["metal", "#8f9698"],
+      "upper": ["metal", "#a9b3b3"],
+      "upper_from": 37.5,
+      "bands": [
+        {"from": 0.4, "to": 4.2, "bay": 3, "storey": 3.8, "window": [0.88, 0.86], "colour": "#6f7678"},
+        {"from": 4.6, "to": 37.2, "bay": 3, "storey": 3.25, "window": [0.92, 0.72], "colour": "#c9cccb"},
+        {"from": 39.4, "to": 50, "bay": 1.5, "storey": 3.5, "window": [0.93, 0.9], "colour": "#7f9896"}
+      ],
+      "ledges": [
+        {"at": 37.6, "height": 0.7, "depth": 0.5, "colour": "#dcdcd8"},
+        {"at": "top", "height": 0.5, "depth": 0.2, "colour": "#dcdcd8"}
+      ]
+    },
+    "osm-way-943379292": {
+      "name": "Pier 27, west buildings",
+      "photos": ["panoramax:45f101b4-4bf3-4918-ae02-462970a488ab", "panoramax:7daf8155-0cfd-4fd4-a5e6-04f169c3b266"],
+      "lower": ["metal", "#8f9698"],
+      "upper": ["metal", "#a9b3b3"],
+      "upper_from": 37.5,
+      "bands": [
+        {"from": 0.4, "to": 4.2, "bay": 3, "storey": 3.8, "window": [0.88, 0.86], "colour": "#6f7678"},
+        {"from": 4.6, "to": 37.2, "bay": 3, "storey": 3.25, "window": [0.92, 0.72], "colour": "#c9cccb"},
+        {"from": 39.4, "to": 50, "bay": 1.5, "storey": 3.5, "window": [0.93, 0.9], "colour": "#7f9896"}
+      ],
+      "ledges": [
+        {"at": 37.6, "height": 0.7, "depth": 0.5, "colour": "#dcdcd8"},
+        {"at": "top", "height": 0.5, "depth": 0.2, "colour": "#dcdcd8"}
+      ]
+    },
+    "osm-way-34720688": {
+      "name": "Corus Quay",
+      "photos": ["Corus Quay (5798491862).jpg", "CityNewsCorusQuay 02.jpg"],
+      "lower": ["concrete", "#4a4b4c"],
+      "upper": ["metal", "#8d9d9b"],
+      "upper_from": 7.6,
+      "bands": [
+        {"from": 0.4, "to": 7, "bay": 3, "storey": 6.6, "window": [0.8, 0.9], "colour": "#3c3e40"},
+        {"from": 8, "to": 21.4, "bay": 1.5, "storey": 4.4, "window": [0.94, 0.5], "colour": "#8d9d9b"},
+        {"from": 21.6, "to": 24.6, "bay": 6, "storey": 3, "window": [0.84, 0.9], "colour": "#3f4446"},
+        {"from": 24.8, "bay": 1.5, "storey": 4.4, "window": [0.94, 0.55], "colour": "#8d9d9b"}
+      ],
+      "ledges": [
+        {"at": 7.3, "height": 0.5, "depth": 0.4, "colour": "#5a5d5e"}
+      ],
+      "pilasters": [
+        {"from": 0, "to": 7.3, "every": 9, "width": 1.3, "depth": 0.7, "colour": "#55575a"}
+      ]
+    },
+    "osm-way-181906001": {
+      "name": "George Brown College, Daphne Cockwell Health Sciences",
+      "photos": ["panoramax:d55f74ee-e18a-4d36-b16e-2ad8882422a7", "panoramax:81947747-1281-429b-a652-01d8bc11e954"],
+      "lower": ["metal", "#4a6a7c"],
+      "upper": ["metal", "#8d9296"],
+      "upper_from": 18.5,
+      "bands": [
+        {"from": 0.3, "to": 5.4, "bay": 2.2, "storey": 5.1, "window": [0.93, 0.92], "colour": "#23292c"},
+        {"from": 5.8, "to": 18.2, "bay": 1.5, "storey": 4.1, "window": [0.95, 0.93], "colour": "#4a6a7c"},
+        {"from": 19.5, "to": 31, "bay": 7.5, "storey": 5.7, "window": [0.5, 0.34], "colour": "#8d9296"}
+      ],
+      "ledges": [
+        {"at": 5.4, "height": 0.45, "depth": 0.5, "colour": "#7a4a3a"},
+        {"at": 18.2, "height": 0.4, "depth": 0.3, "colour": "#5d6164"}
+      ]
+    },
+    "osm-way-305420075": {
+      "name": "Limberlost Place",
+      "photos": ["panoramax:09d7cb17-3ff6-4f7c-8799-5ff10425ce3e", "panoramax:51217e6b-7dfc-462e-b92c-9a71a1e6d769", "panoramax:f3ff46ca-04c5-4278-afc7-eef539dd9624"],
+      "lower": ["metal", "#4b4a4b"],
+      "upper": ["metal", "#b8733f"],
+      "upper_from": 6.2,
+      "bands": [
+        {"from": 0.4, "to": 6, "bay": 1.9, "storey": 5.6, "window": [0.92, 0.94], "colour": "#2d3033"},
+        {"from": 6.6, "bay": 4.4, "storey": 8, "window": [0.42, 0.93], "colour": "#b8733f"}
+      ],
+      "ledges": [
+        {"at": 6, "height": 0.4, "depth": 0.25, "colour": "#8f5630"},
+        {"at": 14.4, "height": 0.35, "depth": 0.25, "colour": "#8f5630"},
+        {"at": 22.4, "height": 0.35, "depth": 0.25, "colour": "#8f5630"}
+      ],
+      "pilasters": [
+        {"from": 6.6, "to": 27, "every": 4.4, "width": 0.3, "depth": 0.3, "colour": "#a4622f"}
+      ]
+    },
+    "osm-way-943701267": {
+      "name": "Waterfront Innovation Centre, east block",
+      "photos": ["panoramax:2ff13ebb-4615-493e-8a08-130fa9be65bb", "panoramax:3c10cb4f-9278-462c-bd76-3378a30bc2e3"],
+      "lower": ["metal", "#2b3033"],
+      "upper": ["metal", "#75655a"],
+      "upper_from": 11.4,
+      "bands": [
+        {"from": 0.4, "to": 11, "bay": 2.2, "storey": 5.2, "window": [0.95, 0.95], "colour": "#2b3033"},
+        {"from": 12.4, "bay": 1.5, "storey": 4.1, "window": [0.95, 0.86], "colour": "#8a5a3a"}
+      ],
+      "ledges": [
+        {"at": 11.2, "height": 1, "depth": 0.8, "colour": "#5a5f63"}
+      ]
+    },
+    "osm-way-43804408": {
+      "name": "Loblaws at Lower Jarvis",
+      "photos": ["Loblaws, Lower Jarvis and Queen's Quay, 2023 05 28 (52932914512).jpg", "panoramax:b1fc4ec9-a35f-4d50-b7b9-01b075c1f6ec", "panoramax:84869be5-8402-459a-94fa-6405805c3b0c"],
+      "lower": ["concrete", "#d8d6cf"],
+      "upper": ["concrete", "#e2e0d9"],
+      "upper_from": 4.6,
+      "bands": [
+        {"from": 0.4, "to": 4, "bay": 5.5, "storey": 3.6, "window": [0.78, 0.84], "colour": "#d8d6cf"},
+        {"from": 5.2, "to": 9, "bay": 5.5, "storey": 3.8, "window": [0.7, 0.9], "colour": "#e2e0d9"},
+        {"from": 9.6, "to": 10.8, "bay": 2.75, "storey": 1.2, "window": [0.9, 0.8], "colour": "#cfcdc6"}
+      ],
+      "ledges": [
+        {"at": 4.3, "height": 0.35, "depth": 1.8, "colour": "#74857d"},
+        {"at": "top", "height": 0.4, "depth": 1.4, "colour": "#dedcd5"}
+      ],
+      "pilasters": [
+        {"from": 4.7, "to": 9.3, "every": 5.5, "width": 1.1, "depth": 0.35, "colour": "#eceae4"}
+      ],
+      "shops_up_to": 4.2
+    },
+    "osm-way-943602453": {
+      "name": "100 Queens Quay East",
+      "photos": ["Loblaws, Lower Jarvis and Queen's Quay, 2023 05 28 (52932914512).jpg", "panoramax:cf616354-e7cc-4cc6-8b1e-ecc93aa66c9b", "panoramax:97c86e00-9d36-4346-aaa3-539d16f0c942"],
+      "lower": ["metal", "#23272b"],
+      "upper": ["metal", "#4c6a9c"],
+      "upper_from": 13.4,
+      "bands": [
+        {"from": 0.4, "to": 13, "bay": 1.8, "storey": 6.3, "window": [0.93, 0.93], "colour": "#23272b"},
+        {"from": 14.6, "to": 21, "bay": 1.5, "storey": 3.2, "window": [0.96, 0.95], "colour": "#5f7894"},
+        {"from": 21.4, "bay": 1.5, "storey": 4.0, "window": [0.96, 0.95], "colour": "#4c6a9c"}
+      ],
+      "ledges": [
+        {"at": 13.2, "height": 1.2, "depth": 1.2, "colour": "#2f3337"}
+      ]
+    },
+    "osm-way-943701268": {
+      "name": "Waterfront Innovation Centre, west block",
+      "photos": ["panoramax:337552c5-599a-48f3-95ed-65d3d494f0e5", "panoramax:3c10cb4f-9278-462c-bd76-3378a30bc2e3"],
+      "lower": ["metal", "#2b3033"],
+      "upper": ["metal", "#75655a"],
+      "upper_from": 11.4,
+      "bands": [
+        {"from": 0.4, "to": 11, "bay": 2.2, "storey": 5.2, "window": [0.95, 0.95], "colour": "#2b3033"},
+        {"from": 12.4, "bay": 1.5, "storey": 4.1, "window": [0.95, 0.86], "colour": "#8a5a3a"}
+      ],
+      "ledges": [
+        {"at": 11.2, "height": 1, "depth": 0.8, "colour": "#5a5f63"}
+      ]
+    },
+    "osm-way-34615193": {
+      "name": "Queen's Quay Terminal",
+      "photos": ["Queens Quay Terminal 2009.jpg", "Toronto Waterfront, July 20 2026.jpg"],
+      "lower": ["concrete", "#cbb998"],
+      "upper": ["metal", "#a9c9c0"],
+      "upper_from": 31,
+      "bands": [
+        {"from": 0.4, "to": 5.2, "bay": 5.6, "storey": 4.8, "window": [0.78, 0.78], "colour": "#cbb998"},
+        {"from": 5.4, "to": 30.4, "bay": 5.6, "storey": 3.57, "window": [0.6, 0.62], "colour": "#cbb998"},
+        {"from": 31.2, "bay": 1.9, "storey": 3.0, "window": [0.9, 0.8], "colour": "#a9c9c0"}
+      ],
+      "ledges": [
+        {"at": 5.1, "height": 0.35, "depth": 0.25, "colour": "#bfae8e"}
+      ],
+      "pilasters": [
+        {"from": 5.5, "to": 30.4, "every": 5.6, "width": 1.1, "depth": 0.35, "colour": "#d0bf9f"}
+      ],
+      "towers": [
+        {"at": [821, -7398], "stages": [{"size": [8, 8], "from": 30, "to": 43.7, "wall": ["concrete", "#cbb998"], "bands": [{"from": 32, "to": 37.6, "bay": 2.6, "storey": 5.6, "window": [0.2, 0.85], "colour": "#cbb998"}]}], "clock": {"height": 40.6, "radius": 1.3}}
+      ]
+    },
+    "osm-way-35893777": {
+      "name": "The Power Plant and Harbourfront Centre Theatre",
+      "photos": ["The Power Plant smokestack, Toronto 2025.jpg", "Toronto, November 12, 2023 - 157.jpg", "Harbourfront-Centre.jpg"],
+      "lower": ["brick", "#8c4f3b"],
+      "upper": ["brick", "#8c4f3b"],
+      "upper_from": 9,
+      "bands": [
+        {"from": 3.2, "to": 5.8, "bay": 3.2, "storey": 2.6, "window": [0.24, 0.8], "colour": "#8c4f3b"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.12, "colour": "#4a4442"}
+      ]
+    },
+    "osm-way-232951664": {
+      "name": "Hearn Generating Station",
+      "photos": ["Hearne Generating Plant 2021 01 23 -a (50867322308).jpg", "The old Hearn Generating plant will be repurposed soon, 2020 11 28 -f (50658263742).jpg", "Unwin St Hearn Plant.jpg", "panoramax:8cdb097a-85c0-4276-bd48-6a74c2c1eb31", "panoramax:5c497b03-0c32-4998-8b7f-6c88b368f860", "panoramax:69a00850-cbd7-4472-b7d4-595507ccc0ab"],
+      "lower": ["brick", "#a4533f"],
+      "upper": ["brick", "#a4533f"],
+      "upper_from": 5,
+      "bands": [
+        {"from": 29.4, "to": 36.4, "bay": 16, "storey": 7, "window": [0.55, 0.6], "colour": "#a4533f"},
+        {"from": 42.6, "to": 50.4, "bay": 14, "storey": 7.8, "window": [0.12, 0.3], "colour": "#8b8a84"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.7, "depth": 0.15, "colour": "#c3baa6"}
+      ]
+    },
+    "osm-way-176711932": {
+      "name": "Portlands Energy Centre",
+      "photos": ["panoramax:06ecb764-e080-4c06-bb86-f00eefefc237"],
+      "lower": ["metal", "#cdd0d1"],
+      "upper": ["metal", "#cdd0d1"],
+      "upper_from": 5,
+      "ledges": [
+        {"at": "top", "height": 0.4, "depth": 0.1, "colour": "#b4b8ba"}
+      ],
+      "bands": []
+    },
+    "osm-way-289264087": {
+      "name": "Former bank at Cherry and Commissioners Streets",
+      "photos": ["panoramax:8565341f-4b89-401d-9d18-d8ab65c28346", "panoramax:bd5bbd57-ab46-45e7-8f8c-be42beb1b154"],
+      "lower": ["brick", "#a49b88"],
+      "upper": ["brick", "#7d4e40"],
+      "upper_from": 1.1,
+      "bands": [
+        {"from": 1.4, "to": 4.6, "bay": 2.9, "storey": 3.2, "window": [0.46, 0.78], "colour": "#7d4e40"}
+      ],
+      "ledges": [
+        {"at": 1.0, "height": 0.25, "depth": 0.12, "colour": "#b3a88f"},
+        {"at": 4.6, "height": 0.3, "depth": 0.1, "colour": "#b3a88f"},
+        {"at": 6.0, "height": 0.55, "depth": 0.6, "colour": "#a88f70"}
+      ]
+    },
+    "osm-way-1199672458": {
+      "name": "Former hydro substation on Cherry Street",
+      "photos": ["panoramax:00422e24-909d-4252-a125-94465ae21a8b", "panoramax:d1632ffc-9da8-4355-ba62-6d800e364835"],
+      "lower": ["brick", "#9c5440"],
+      "upper": ["brick", "#9c5440"],
+      "upper_from": 3,
+      "bands": [
+        {"from": 0.7, "to": 2.9, "bay": 2.8, "storey": 2.2, "window": [0.38, 0.8], "colour": "#9c5440"},
+        {"from": 3.3, "to": 5.0, "bay": 2.8, "storey": 1.7, "window": [0.4, 0.72], "colour": "#9c5440"}
+      ],
+      "ledges": [
+        {"at": 5.3, "height": 0.7, "depth": 0.08, "colour": "#c4b28f"},
+        {"at": "top", "height": 0.25, "depth": 0.12, "colour": "#b9a88a"}
+      ]
+    },
+    "osm-way-176694668": {
+      "name": "Former bank at 309 Cherry Street",
+      "photos": ["panoramax:24b3b516-6964-48e7-9113-b3984dbcaabd", "panoramax:c5ac1cfb-ed62-481b-b5b2-bcc4c70b7b43"],
+      "lower": ["concrete", "#c6b99c"],
+      "upper": ["concrete", "#c6b99c"],
+      "upper_from": 1.1,
+      "bands": [
+        {"from": 1.6, "to": 5.6, "bay": 4.2, "storey": 4.0, "window": [0.3, 0.72], "colour": "#c6b99c"}
+      ],
+      "ledges": [
+        {"at": 1.0, "height": 0.2, "depth": 0.1, "colour": "#b5a98f"},
+        {"at": 6.0, "height": 0.45, "depth": 0.35, "colour": "#d0c5ab"},
+        {"at": "top", "height": 0.3, "depth": 0.12, "colour": "#d0c5ab"}
+      ]
+    },
+    "osm-way-43805124": {
+      "name": "Streamlined office building on old Cherry Street",
+      "photos": ["panoramax:c5ac1cfb-ed62-481b-b5b2-bcc4c70b7b43", "panoramax:ca15c1a3-35ac-4426-9ffe-158ca2b0b8aa", "panoramax:f6a9d298-9981-419b-ab74-3b79025d4f58"],
+      "lower": ["brick", "#b89c6e"],
+      "upper": ["brick", "#b89c6e"],
+      "upper_from": 3.4,
+      "bands": [
+        {"from": 0.9, "to": 3.1, "bay": 3.6, "storey": 2.2, "window": [0.78, 0.82], "colour": "#b89c6e"},
+        {"from": 3.9, "to": 5.7, "bay": 3.6, "storey": 1.8, "window": [0.82, 0.86], "colour": "#b89c6e"}
+      ],
+      "ledges": [
+        {"at": 3.3, "height": 0.25, "depth": 0.08, "colour": "#cbbb97"},
+        {"at": "top", "height": 0.25, "depth": 0.1, "colour": "#cbbb97"}
+      ]
+    },
+    "osm-way-43805347": {
+      "name": "Old rack house walls at the foot of 80 Mill Street",
+      "photos": ["panoramax:3bdfe43d-af80-4f56-a331-e28d856b8473", "panoramax:b743974e-00d9-48e5-a75d-535fcea51b5a"],
+      "lower": ["brick", "#7a4a3b"],
+      "upper": ["brick", "#7a4a3b"],
+      "upper_from": 3,
+      "bands": [
+        {"from": 0.9, "to": 6.9, "bay": 4.4, "storey": 3, "window": [0.27, 0.5], "colour": "#7a4a3b", "arched": "flat", "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.2, "colour": "#8a5f4e"}
+      ]
+    },
+    "osm-way-1040906356": {
+      "name": "Low link at the foot of the pipe bridge, 11 Trinity Street",
+      "photos": ["Distillery District, looking northeast 2026.jpg"],
+      "lower": ["stone", "#b9b5aa"],
+      "upper": ["brick", "#84523f"],
+      "upper_from": 0.8,
+      "bands": [
+        {"from": 0.8, "to": 5, "bay": 2.7, "storey": 4.2, "window": [0.5, 0.74], "colour": "#84523f", "arched": true, "frame": "#2c4f43"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.35, "depth": 0.2, "colour": "#1f4b3d"}
+      ]
+    },
+    "osm-way-205006668": {
+      "name": "Entrance kiosk on Trinity Street",
+      "photos": ["panoramax:d4211c5e-5133-4e3e-93e3-7fa8deb83295"],
+      "lower": ["metal", "#26382f"],
+      "upper": ["metal", "#26382f"],
+      "upper_from": 2,
+      "bands": [
+        {"from": 0.9, "to": 2.5, "bay": 2.8, "storey": 1.6, "window": [0.5, 0.9], "colour": "#26382f"}
+      ],
+      "ledges": [
+        {"at": "top", "height": 0.3, "depth": 0.35, "colour": "#3a3d3c"}
+      ]
     }
   }
 }

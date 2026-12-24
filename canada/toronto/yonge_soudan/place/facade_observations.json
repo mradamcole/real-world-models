@@ -7222,6 +7222,2023 @@
      }
     ]
    }
+  ],
+  "osm-way-785428804": [
+   {
+    "year": 2016,
+    "photos": [
+     "own"
+    ],
+    "style": "dormer_over_brick",
+    "arched": "ground_floor",
+    "brick": "brick_mixed",
+    "ornamental_gables": false,
+    "confidence": "good; numbers 338 and 340 beside the doors, seen in 2014, 2015 and 2016",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f6c60"
+      ],
+      "upper": [
+       "shingle",
+       "#b08674"
+      ],
+      "trim": "#e3d8bd",
+      "door": "#5d625c",
+      "door_style": "storm_door",
+      "door_side": "party",
+      "ground_window": "triple",
+      "upper_window": "triple",
+      "window_boards": true,
+      "posts": "brick",
+      "railing": [
+       "slanted_boards",
+       "#958783"
+      ],
+      "steps": [
+       "wood",
+       "#958783"
+      ],
+      "grilles": false,
+      "shutters": null,
+      "garage": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#8f6c60"
+      ],
+      "upper": [
+       "shingle",
+       "#b08674"
+      ],
+      "trim": "#e3d8bd",
+      "door": "#2e2623",
+      "door_side": "party",
+      "ground_window": "triple",
+      "upper_window": "pair",
+      "window_boards": true,
+      "posts": "brick",
+      "railing": [
+       "wood",
+       "#9c6b49"
+      ],
+      "steps": [
+       "wood",
+       "#a08a78"
+      ],
+      "grilles": false,
+      "shutters": null,
+      "garage": false,
+      "door_style": "half_glass"
+     }
+    ]
+   },
+   {
+    "year": 2021,
+    "photos": [
+     "own"
+    ],
+    "style": "dormer_over_brick",
+    "arched": "ground_floor",
+    "brick": "brick_mixed",
+    "ornamental_gables": false,
+    "confidence": "good; numbers 338 and 340 on the front; taken in the evening, so colours less sure",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f6c60"
+      ],
+      "upper": [
+       "shingle",
+       "#b08674"
+      ],
+      "trim": "#e3d8bd",
+      "upper_window": "triple",
+      "window_boards": true,
+      "posts": "brick",
+      "railing": [
+       "slanted_boards",
+       "#958783"
+      ],
+      "steps": [
+       "wood",
+       "#958783"
+      ],
+      "shutters": null,
+      "garage": false
+     },
+     {
+      "lower": [
+       "brick",
+       "#8f6c60"
+      ],
+      "upper": [
+       "shingle",
+       "#b08674"
+      ],
+      "door": "#2e2623",
+      "door_style": "half_glass",
+      "door_side": "party",
+      "posts": "brick",
+      "window_boards": true,
+      "garage": false
+     }
+    ]
+   }
+  ],
+  "osm-way-943559319": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6943b181-a179-4a0d-93ce-a846ac36b219",
+     "panoramax:3f6fe2b4-cd2d-44ce-adeb-fcd75b4d9bab"
+    ],
+    "confidence": "good; Aquavista, 13 storeys, dark grey panels with a regular grid of windows, pale balconies",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#45484b"
+      ],
+      "upper": [
+       "concrete",
+       "#54585b"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-813718174": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:df982dbb-cf8c-45e1-bfad-e06e4367d660",
+     "panoramax:0421138c-e31d-42fa-ae8d-afc23d7840e9"
+    ],
+    "confidence": "good; Aquabella, a pale grey concrete grid with deep balconies, stepping down in terraces",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a9aaa6"
+      ],
+      "upper": [
+       "concrete",
+       "#bcbdb8"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43805119": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:78fc71a2-f1bd-48cd-82c4-74d0f3c6a992",
+     "panoramax:9c07c77e-de68-4282-a39d-bbb69137c639"
+    ],
+    "confidence": "good; low hall painted black, one long row of small windows",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#25282a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43809905": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:78fc71a2-f1bd-48cd-82c4-74d0f3c6a992",
+     "panoramax:43e26c6f-8cf7-4ec3-bec3-63fe9b5dceea"
+    ],
+    "confidence": "good; low building painted black, few windows; a bright mural on the wall under the expressway",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#232628"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43812198": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:42e16323-613d-4fb2-9560-7c813c050d81"
+    ],
+    "confidence": "good; two storeys, painted black, few small windows",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stucco",
+       "#262a2a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-302107922": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:4f9cf668-c374-4b1e-9a1b-48a061672367",
+     "panoramax:f6c0a53d-0c15-4b14-8d60-a7d720a8cbc4",
+     "panoramax:b0e1233b-bc56-421b-88de-cd57cf767ca0"
+    ],
+    "confidence": "fair; dark slatted front in the dusk, partly behind a tree",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#5d4a45"
+      ],
+      "upper": [
+       "metal",
+       "#6a4a44"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-156716970": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:56dc2b0e-95d4-4c44-93d8-3904543da762",
+     "panoramax:b534e2ee-dd8e-4c2d-b902-d60e58e00c65"
+    ],
+    "confidence": "good; red-brown brick base of five storeys with wide windows, glass shops, a glass prow at Parliament; the tower on it is glass with cream balconies",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8d4f3c"
+      ],
+      "upper": [
+       "brick",
+       "#9a5742"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43807806": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:56dc2b0e-95d4-4c44-93d8-3904543da762",
+     "panoramax:1f833616-a3a1-4e4b-9324-1a5bf08d3446"
+    ],
+    "confidence": "good; red brick with separate windows, base striped in buff and red-brown stone, top storeys buff",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#b3926f"
+      ],
+      "upper": [
+       "brick",
+       "#8f4a38"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-302110804": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d29cd879-e525-46f1-bdbf-9e449153b7f1"
+    ],
+    "confidence": "fair, seen in rain at dusk; brown-red brick slab with regular separate windows",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#7f4c3c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-59259525": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:aa1cc970-0571-443c-95b9-4717dc3dbdfb"
+    ],
+    "confidence": "good; long red-brick slab, regular separate windows, round-arched arcade on the ground floor",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#96594a"
+      ],
+      "upper": [
+       "brick",
+       "#9e6350"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450363": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:01fc48d7-d25b-4d12-8e0e-02dbc91a58a4",
+     "panoramax:7d6d89fa-ceac-4978-8983-65a4cc7bf186",
+     "panoramax:0e15606b-cd2b-4296-9a90-f9394932bc64"
+    ],
+    "confidence": "good; upright strips of white, grey and blue-black panels with narrow windows between; the end to Cherry Street is all glass",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#5a5f64"
+      ],
+      "upper": [
+       "metal",
+       "#99a2ab"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450364": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (6) - panoramio.jpg",
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (4) - panoramio.jpg"
+    ],
+    "confidence": "good",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#4c5156"
+      ],
+      "upper": [
+       "metal",
+       "#474c52"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450373": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (3) - panoramio.jpg",
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (4) - panoramio.jpg"
+    ],
+    "confidence": "good; mostly glass between pale metal strips, dark ends",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8d8b86"
+      ],
+      "upper": [
+       "metal",
+       "#8b959c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-326314247": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (4) - panoramio.jpg",
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (6) - panoramio.jpg"
+    ],
+    "confidence": "good",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#3f444a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-636437595": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6afda61e-420d-4c99-8c56-c68243d3ac99",
+     "commons:West Don Lands aerial view 2025.jpg"
+    ],
+    "confidence": "good; white bands of balconies on every floor",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8e8c87"
+      ],
+      "upper": [
+       "concrete",
+       "#e3e2de"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450367": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:b320d7f1-04f1-4242-873f-042ae8edc3d4",
+     "panoramax:1abe8203-724c-4173-a654-a9ad4fd45102",
+     "panoramax:c5e55375-3fcb-4f47-b5e7-0ba84e96e7a7"
+    ],
+    "confidence": "good; dark brick with glass balconies, pale balcony edges to Front Street",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#494b4d"
+      ],
+      "upper": [
+       "brick",
+       "#55585a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450366": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c5e55375-3fcb-4f47-b5e7-0ba84e96e7a7",
+     "panoramax:e0989fbf-be0a-4d24-a27c-89eb7729b296"
+    ],
+    "confidence": "good; long grey balconies with glass",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#494b4d"
+      ],
+      "upper": [
+       "brick",
+       "#55585a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450374": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (6) - panoramio.jpg",
+     "commons:Exploring Toronto's 'Priyat', the newly opened Canary District, 2016 05 02 (27).JPG - panoramio.jpg"
+    ],
+    "confidence": "good; the oval drum on the roof is pale green, #a9c7ad",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#474a4d"
+      ],
+      "upper": [
+       "brick",
+       "#4f5356"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450375": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f798c23c-32f8-4e2a-b03b-1a109feaaa3c",
+     "commons:Exploring Toronto's 'Priyat', the newly opened Canary District, 2016 05 02 (27).JPG - panoramio.jpg"
+    ],
+    "confidence": "good; dark panels, glass balconies; the oval drum on the roof is pale green, #a9c7ad",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#474a4d"
+      ],
+      "upper": [
+       "brick",
+       "#4f5356"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450371": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:53c42737-e20b-4187-ba72-334b30ebaf33",
+     "commons:Excursion, 2021 06 15 (51250590954).jpg"
+    ],
+    "confidence": "good",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b9b8b3"
+      ],
+      "upper": [
+       "brick",
+       "#45484b"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450372": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Exploring Toronto's 'Priyat', the newly opened Canary District, 2016 05 02 (27).JPG - panoramio.jpg"
+    ],
+    "confidence": "good",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#5a5d60"
+      ],
+      "upper": [
+       "brick",
+       "#4a4d50"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1291184658": [
+   {
+    "year": 2024,
+    "photos": [
+     "commons:Mill St in West Don Lands 2024.jpg",
+     "panoramax:81237c97-6169-4502-b6bf-6dc42633faaa",
+     "commons:West Don Lands aerial view 2025.jpg"
+    ],
+    "confidence": "good; stone-coloured ground floor, white-edged glass balconies, brown soffits",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#a99c8b"
+      ],
+      "upper": [
+       "metal",
+       "#c9cccd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43805347": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3bdfe43d-af80-4f56-a331-e28d856b8473",
+     "panoramax:b743974e-00d9-48e5-a75d-535fcea51b5a",
+     "panoramax:f8ff62ec-b7d0-45fc-9afa-7958435c058a",
+     "panoramax:d05af595-9cd5-432e-a149-2062e7845b1e"
+    ],
+    "confidence": "good; the old rack house walls kept as the foot of 80 Mill Street, two storeys, green shutters",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#8f4030"
+      ],
+      "upper": [
+       "brick",
+       "#8f4030"
+      ],
+      "trim": "#1f4b3d",
+      "door": "#1f4b3d"
+     }
+    ]
+   }
+  ],
+  "osm-way-340214381": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f8ff62ec-b7d0-45fc-9afa-7958435c058a",
+     "panoramax:d05af595-9cd5-432e-a149-2062e7845b1e"
+    ],
+    "confidence": "good",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#98523f"
+      ],
+      "upper": [
+       "brick",
+       "#a5644e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43804880": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2cc3e97b-31f8-4cf3-8cc3-f6045221f46c"
+    ],
+    "confidence": "good; one white strip of windows up the front",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#98523f"
+      ],
+      "upper": [
+       "brick",
+       "#b0705a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43807811": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d9584e1a-92fc-4bc2-9f40-2a5badb2f801"
+    ],
+    "confidence": "good; almost no windows, brick piers, green shutters",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a0523c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43804881": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5820a0a7-cbe0-498e-8f53-e8a781e0a7d1"
+    ],
+    "confidence": "good for the Mill Street front; boarded windows, green garage doors",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a35545"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-338717382": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:01fc48d7-d25b-4d12-8e0e-02dbc91a58a4",
+     "panoramax:21b518f6-30b7-460b-9de3-5edda7d07649"
+    ],
+    "confidence": "good; nearly blank walls",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d9d8d2"
+      ],
+      "upper": [
+       "metal",
+       "#c9bfa9"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450370": [
+   {
+    "year": 2026,
+    "photos": [
+     "commons:Construction of Cherry Place in Toronto, September 30 2026 (03).jpg",
+     "panoramax:94bb8714-ce4e-4bb0-ab23-0d57bf53a37c"
+    ],
+    "confidence": "good; white panels, glass at the corner",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#b9bdbf"
+      ],
+      "upper": [
+       "metal",
+       "#d4d5d3"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-170270157": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8168b637-f81a-40d8-a9de-586e86941c1f"
+    ],
+    "confidence": "fair; dusk and rain",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#dcdedd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-170269984": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:b4697d50-eb4a-45ef-90d1-98faa5335d5a"
+    ],
+    "confidence": "fair; partly behind a tree",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#5b5f61"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-184346534": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8168b637-f81a-40d8-a9de-586e86941c1f"
+    ],
+    "confidence": "fair; only the edge is in the photo",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#54524f"
+      ],
+      "upper": [
+       "brick",
+       "#a56a4c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-298450368": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (2) - panoramio.jpg"
+    ],
+    "confidence": "good; one tall floor with large divided windows",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#86523f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-302008155": [
+   {
+    "year": 2016,
+    "photos": [
+     "commons:Panorama in the so-called 'Canary District' 2016 08 22 (2) - panoramio.jpg"
+    ],
+    "confidence": "good",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#97452f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-557180305": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:97c86e00-9d36-4346-aaa3-539d16f0c942",
+     "panoramax:337552c5-599a-48f3-95ed-65d3d494f0e5",
+     "panoramax:b1fc4ec9-a35f-4d50-b7b9-01b075c1f6ec"
+    ],
+    "confidence": "good; the two dark towers of Sugar Wharf behind 100 Queens Quay East",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d8d8d5"
+      ],
+      "upper": [
+       "metal",
+       "#34373b"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-680567502": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:45f101b4-4bf3-4918-ae02-462970a488ab"
+    ],
+    "confidence": "good; tower of Pier 27 with zigzag balcony edges",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#7b8186"
+      ],
+      "upper": [
+       "metal",
+       "#8a9197"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-425415470": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:84869be5-8402-459a-94fa-6405805c3b0c",
+     "panoramax:337552c5-599a-48f3-95ed-65d3d494f0e5",
+     "panoramax:09d7cb17-3ff6-4f7c-8799-5ff10425ce3e"
+    ],
+    "confidence": "good; towers behind the office building at 130 Queens Quay East",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#c9c9c4"
+      ],
+      "upper": [
+       "concrete",
+       "#b9bab6"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-495300892": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:337552c5-599a-48f3-95ed-65d3d494f0e5",
+     "panoramax:bc7b3438-c069-4597-a0fd-b16ddbfe3506"
+    ],
+    "confidence": "good; number 130 and its position. The east wing is in red-brown brick, the west one in dark metal",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#35373a"
+      ],
+      "upper": [
+       "brick",
+       "#6f5047"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1562664901": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2ff13ebb-4615-493e-8a08-130fa9be65bb",
+     "panoramax:09d7cb17-3ff6-4f7c-8799-5ff10425ce3e",
+     "panoramax:2b9c8138-36a9-4b37-944b-7975ead3fd66"
+    ],
+    "confidence": "good; being finished in July 2025",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#565b60"
+      ],
+      "upper": [
+       "metal",
+       "#a9aeb3"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43804620": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:09d7cb17-3ff6-4f7c-8799-5ff10425ce3e"
+    ],
+    "confidence": "good; low building beside the car park, buff brick",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a5845a"
+      ],
+      "upper": [
+       "brick",
+       "#a5845a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-43807766": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f72dcec8-e404-48e8-baf3-d0a5e6ab286c",
+     "panoramax:bc7b3438-c069-4597-a0fd-b16ddbfe3506"
+    ],
+    "confidence": "fair; seen from the street over the yard",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cfccc4"
+      ],
+      "upper": [
+       "concrete",
+       "#cfccc4"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1431416797": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:72795242-c1f1-4392-9ea2-b3eab8e839fe",
+     "panoramax:8fe328e2-8c14-43c7-950a-604fd9123cd5",
+     "panoramax:6f63db15-e17b-4abb-95ec-e62e4637f4a1"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#bfa986"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1431416798": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:72795242-c1f1-4392-9ea2-b3eab8e839fe",
+     "panoramax:8fe328e2-8c14-43c7-950a-604fd9123cd5",
+     "panoramax:6f63db15-e17b-4abb-95ec-e62e4637f4a1"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#bfa986"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1431416799": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:72795242-c1f1-4392-9ea2-b3eab8e839fe",
+     "panoramax:8fe328e2-8c14-43c7-950a-604fd9123cd5",
+     "panoramax:6f63db15-e17b-4abb-95ec-e62e4637f4a1"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#bfa986"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-179161490": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:72795242-c1f1-4392-9ea2-b3eab8e839fe",
+     "panoramax:6f63db15-e17b-4abb-95ec-e62e4637f4a1"
+    ],
+    "confidence": "good; three open parking floors above shops, so the bands are really openings without glass",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#bfa986"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-179161491": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:72795242-c1f1-4392-9ea2-b3eab8e839fe",
+     "panoramax:6f63db15-e17b-4abb-95ec-e62e4637f4a1"
+    ],
+    "confidence": "good; three open parking floors above shops, so the bands are really openings without glass",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#bfa986"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34615190": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a3545345-be36-4f78-8221-afcbcb312de0",
+     "panoramax:654989ce-78e3-459e-8412-bd5d45827ca0"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d6d5cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34615191": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a3545345-be36-4f78-8221-afcbcb312de0",
+     "panoramax:654989ce-78e3-459e-8412-bd5d45827ca0"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d6d5cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-172869963": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:a3545345-be36-4f78-8221-afcbcb312de0",
+     "panoramax:654989ce-78e3-459e-8412-bd5d45827ca0"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d6d5cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34615192": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6897971f-9a17-4c86-9ceb-4fbe5e9dac84",
+     "panoramax:243f09f8-a167-4597-9436-baab0ffa400c",
+     "panoramax:2f654baf-b389-411a-833f-bb9e73971a39",
+     "panoramax:776a48ed-3288-4bf1-890f-e388fdc8e0d7"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#8f959a"
+      ],
+      "upper": [
+       "concrete",
+       "#8d949a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35980718": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2475c194-2e5f-4fbd-883c-f86d55b82c88",
+     "panoramax:bf82000a-4a51-43ca-9d2d-e59a97bd0bc2"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cfc3b0"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35980719": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2475c194-2e5f-4fbd-883c-f86d55b82c88",
+     "panoramax:bf82000a-4a51-43ca-9d2d-e59a97bd0bc2"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cfc3b0"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34769937": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c0b3aaf0-4953-47bf-8ce7-1a7c8a88ad54",
+     "panoramax:6d14c9c8-b312-4fec-b433-1c0323e131bb",
+     "panoramax:563c29bb-d829-45a7-802d-167d92ed8865"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#ada08f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34769938": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c0b3aaf0-4953-47bf-8ce7-1a7c8a88ad54",
+     "panoramax:6d14c9c8-b312-4fec-b433-1c0323e131bb",
+     "panoramax:563c29bb-d829-45a7-802d-167d92ed8865"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#ada08f"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-179148771": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6d14c9c8-b312-4fec-b433-1c0323e131bb",
+     "panoramax:c0b3aaf0-4953-47bf-8ce7-1a7c8a88ad54"
+    ],
+    "confidence": "good; open concrete parking floors, so the bands are really openings without glass",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a1978a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34615187": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:78e02e39-e530-4bd3-9e08-03f600b2ca2d",
+     "panoramax:e80b4686-fcba-4a0f-b700-3a0eb4b0f018"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b0927a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34615186": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:e232d0f7-5000-41cd-85cf-999f81975a2e",
+     "panoramax:44d27f29-c627-4bfb-be48-82d787c44f04"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#b0927a"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-231268036": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:146c9c91-764e-487b-8acf-72519a0d0752",
+     "panoramax:d0eb58cf-c52d-4e2f-9986-0018a2e2c37d",
+     "panoramax:e80b4686-fcba-4a0f-b700-3a0eb4b0f018"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#5a666f"
+      ],
+      "upper": [
+       "concrete",
+       "#6d7c88"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-301418957": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:32fff4f5-7078-4f82-a2a3-7cefedaf3117",
+     "panoramax:d0eb58cf-c52d-4e2f-9986-0018a2e2c37d",
+     "panoramax:e80b4686-fcba-4a0f-b700-3a0eb4b0f018"
+    ],
+    "confidence": "good for the office tower; the two flats towers on the same outline have white waving balconies instead",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#4b5863"
+      ],
+      "upper": [
+       "concrete",
+       "#5a6c7c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-301418954": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:d0ca80e2-2c6a-4eac-bb0c-9fa48fc92a80",
+     "panoramax:243f09f8-a167-4597-9436-baab0ffa400c",
+     "panoramax:2f654baf-b389-411a-833f-bb9e73971a39"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a7adb0"
+      ],
+      "upper": [
+       "concrete",
+       "#8a959e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-168876332": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:c77e9961-ef47-416e-bc76-3c387a8e1619",
+     "panoramax:09717eb8-0a0e-4519-a1d5-72906e859e6a",
+     "panoramax:c04bb3b5-7c58-4041-b268-b8b3ffaf1017",
+     "panoramax:56f6f4aa-ee99-40e9-81d4-a313e84144bd"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a2998b"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-150212768": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:f4c1b34e-a45f-4cb6-8f63-fd775b040f67",
+     "panoramax:7698a68a-6dfd-4eac-a23f-861060933b98"
+    ],
+    "confidence": "good; ribbed concrete blocks, nearly without windows",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a59a88"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34769936": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0682169d-df53-4fb8-b062-e8afc435ed04",
+     "panoramax:6d14c9c8-b312-4fec-b433-1c0323e131bb"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d2cdc0"
+      ],
+      "upper": [
+       "concrete",
+       "#d5d8cf"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-301736351": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:0682169d-df53-4fb8-b062-e8afc435ed04"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d2cdc0"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-42333323": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:f151c429-e8a0-4697-b99a-238e22117b31"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_punched",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#94866e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-300881635": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2e79edc5-978a-41a3-a9b9-ecaf2efea0f9"
+    ],
+    "confidence": "good; white frame, green glass",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#d5d5cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-146040703": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:1ce5e00d-bdc7-422f-b162-f4e241009d04",
+     "panoramax:8a2f349d-9fe9-40dd-a684-d82718131b11"
+    ],
+    "confidence": "good; the brick is painted nearly black, and the rounded north-west corner has three rows of wide windows",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#3b3c41"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35893795": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:f0e4c0b3-ed11-4bc4-aa34-9b97d4492760"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#35312e"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35893794": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:57aca793-8afd-4980-abe0-506a917c2be0"
+    ],
+    "confidence": "good; a dark gabled shed with a glass front",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#242628"
+      ],
+      "door": "#1b1c1e"
+     }
+    ]
+   }
+  ],
+  "osm-way-35980717": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2475c194-2e5f-4fbd-883c-f86d55b82c88",
+     "panoramax:bf82000a-4a51-43ca-9d2d-e59a97bd0bc2"
+    ],
+    "confidence": "good; found by its place on the map",
+    "style": "main_street_shops",
+    "units": [
+     {
+      "lower": [
+       "wood",
+       "#a8251f"
+      ],
+      "trim": "#e4e0d8",
+      "door": "#e4e0d8"
+     }
+    ]
+   }
+  ],
+  "osm-way-34529457": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283",
+     "panoramax:ebaf2c09-125b-4ea2-b434-e7a076c9c358"
+    ],
+    "confidence": "good; off-white precast, round balconies, teal glass",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#dcd9d1"
+      ],
+      "upper": [
+       "concrete",
+       "#d9d6cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34529456": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283",
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95"
+    ],
+    "confidence": "good; twin of the building east of it",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#dcd9d1"
+      ],
+      "upper": [
+       "concrete",
+       "#d9d6cd"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34614747": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283",
+     "panoramax:d531e275-6f0e-42c5-bab7-bd2b511af252",
+     "panoramax:ebaf2c09-125b-4ea2-b434-e7a076c9c358"
+    ],
+    "confidence": "good; brick frame up to the eighth storey, pale panels and glass above and to the north",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cfc6b4"
+      ],
+      "upper": [
+       "brick",
+       "#a3523c"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34529401": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:06c86533-e59f-4a7c-a044-a2ff37145e59",
+     "panoramax:d531e275-6f0e-42c5-bab7-bd2b511af252"
+    ],
+    "confidence": "good; red brick, glass in the set-back storeys",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#c9bda6"
+      ],
+      "upper": [
+       "brick",
+       "#8d4837"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34614787": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:06c86533-e59f-4a7c-a044-a2ff37145e59",
+     "panoramax:e09975ce-db48-4396-a892-8041935dc7ed"
+    ],
+    "confidence": "good; sand-coloured precast, terraces with glass stepping back",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cdb697"
+      ],
+      "upper": [
+       "concrete",
+       "#cdb697"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34614513": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2a131410-b9ed-48fb-a64b-83165aeaa601",
+     "panoramax:e09975ce-db48-4396-a892-8041935dc7ed"
+    ],
+    "confidence": "good; two storeys of beige stone, teal mirror glass above",
+    "style": "office_glass",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#cfbb9d"
+      ],
+      "upper": [
+       "metal",
+       "#5c9ea6"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35980713": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:2a131410-b9ed-48fb-a64b-83165aeaa601",
+     "panoramax:8f525aa0-e63f-4868-bfe5-a8b05afa37d3"
+    ],
+    "confidence": "good; pale stone frame below, long balconies above",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "stone",
+       "#cdc5b4"
+      ],
+      "upper": [
+       "concrete",
+       "#d2ccbe"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35980714": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:3d935a96-5f1c-4edf-b73c-c1f1b6b4dc6b",
+     "panoramax:8f525aa0-e63f-4868-bfe5-a8b05afa37d3"
+    ],
+    "confidence": "good; number 401 on the wall; light grey tiles, ground floor on round pillars",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#c6c4bd"
+      ],
+      "upper": [
+       "concrete",
+       "#d0cfca"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-40542427": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8f525aa0-e63f-4868-bfe5-a8b05afa37d3",
+     "panoramax:6930b036-2598-492f-b802-b1bf03aa82e3"
+    ],
+    "confidence": "good; number 390 on the front; grey panels, orange fields below some windows (not drawn)",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#63676c"
+      ],
+      "upper": [
+       "metal",
+       "#8d9197"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-35980705": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:6930b036-2598-492f-b802-b1bf03aa82e3",
+     "panoramax:8f525aa0-e63f-4868-bfe5-a8b05afa37d3",
+     "panoramax:5db19126-cb45-4fac-a857-afee698474a7"
+    ],
+    "confidence": "good; number 350 on the front; grey panels, orange fields below some windows (not drawn)",
+    "style": "punched_brick",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#6f7378"
+      ],
+      "upper": [
+       "metal",
+       "#a3a7ac"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-34550700": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95",
+     "panoramax:dea01fe4-9265-459e-b084-5b9c6124b9d9"
+    ],
+    "confidence": "fair; against the light; grey concrete, green glass balconies all round",
+    "style": "concrete_slabs",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#a3a099"
+      ],
+      "upper": [
+       "concrete",
+       "#a3a099"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-149578979": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:ebaf2c09-125b-4ea2-b434-e7a076c9c358",
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283",
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95"
+    ],
+    "confidence": "good; oval tower, light balcony bands all round, dark glass at the top",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#4a4e53"
+      ],
+      "upper": [
+       "metal",
+       "#8b9298"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-232907462": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:ebaf2c09-125b-4ea2-b434-e7a076c9c358"
+    ],
+    "confidence": "good; dark grey brick with light bands",
+    "style": "mid_rise",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#6f7d7e"
+      ],
+      "upper": [
+       "brick",
+       "#4b4e53"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-22952670": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95",
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283"
+    ],
+    "confidence": "good; red brick with white bands, set-back glass storey",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#a25540"
+      ],
+      "upper": [
+       "brick",
+       "#a25540"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-537274899": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95"
+    ],
+    "confidence": "fair; seen from 150 m; pale blue glass and white",
+    "style": "glass_tower",
+    "units": [
+     {
+      "lower": [
+       "metal",
+       "#a9b7c0"
+      ],
+      "upper": [
+       "metal",
+       "#c3d2dc"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-relation-1580841": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:173dc225-6dd2-4923-ba03-5bb0dd345a95",
+     "panoramax:5c898c8f-e89a-4284-b5fe-a66822553283"
+    ],
+    "confidence": "good; red brick, pale stone below the school's part; murals on the walls left out",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "brick",
+       "#9c5340"
+      ],
+      "upper": [
+       "brick",
+       "#9c5340"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-57743553": [
+   {
+    "year": 2025,
+    "photos": [
+     "panoramax:8f525aa0-e63f-4868-bfe5-a8b05afa37d3"
+    ],
+    "confidence": "good; light grey blocks, glazed doors for the engines",
+    "style": "institution",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#aeb0ab"
+      ],
+      "upper": [
+       "concrete",
+       "#aeb0ab"
+      ]
+     }
+    ]
+   }
+  ],
+  "osm-way-1504554724": [
+   {
+    "year": 2026,
+    "photos": [
+     "panoramax:456a8859-2f28-44a5-8607-ddca68971155",
+     "panoramax:60bb18f6-1c77-47e4-9c82-7a8be0bfdb9d"
+    ],
+    "confidence": "good: the only new building at this corner, seen across the park from the north-east; ground floor partly hidden by planting",
+    "style": "office_bands",
+    "units": [
+     {
+      "lower": [
+       "concrete",
+       "#3c4146"
+      ],
+      "upper": [
+       "metal",
+       "#c9cbcc"
+      ]
+     }
+    ]
+   }
   ]
  },
  "records": {
