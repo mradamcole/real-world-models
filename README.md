@@ -16,3 +16,9 @@ Names are in small letters, with underscores between words.
 ## Sources
 
 The models are made from open data. `attribution` in the `place/place.toml` of each map names the sources that have to be credited, with their licences.
+
+## Licence
+
+The maps are available under the [Open Database License (ODbL) 1.0](LICENSE.md). You may use, change and share them, also commercially, if you credit
+"mradamcole/real-world-models" and the sources of the map, and share databases that you make from them under the same licence.
+What the maps contain from other sources stays under the licences named in `attribution`. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
