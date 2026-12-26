@@ -1,0 +1,58 @@
+[
+ {
+  "id": "summerhill-up",
+  "name": "Climb at Summerhill",
+  "waypoints": [
+   [-121.46, -2715.66],
+   [-266.65, -2268.49]
+  ]
+ },
+ {
+  "id": "summerhill-down",
+  "name": "Down to Summerhill",
+  "waypoints": [
+   [-266.65, -2268.49],
+   [-121.46, -2715.66]
+  ]
+ },
+ {
+  "id": "cemetery-up",
+  "name": "Climb by the cemetery",
+  "waypoints": [
+   [-494.05, -1349.98],
+   [-448.67, -1616.14]
+  ]
+ },
+ {
+  "id": "bloor-college",
+  "name": "Bloor to College",
+  "waypoints": [
+   [285.9, -4001.03],
+   [589.59, -4943.91]
+  ]
+ },
+ {
+  "id": "college-bloor",
+  "name": "College to Bloor",
+  "waypoints": [
+   [589.59, -4943.91],
+   [285.9, -4001.03]
+  ]
+ },
+ {
+  "id": "lake-sprint",
+  "name": "Sprint to the lake",
+  "waypoints": [
+   [1154.28, -6663.65],
+   [1283.88, -7041.74]
+  ]
+ },
+ {
+  "id": "soudan",
+  "name": "Along Soudan",
+  "waypoints": [
+   [981.59, 295.09],
+   [81.4, 24.46]
+  ]
+ }
+]

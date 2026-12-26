@@ -1,0 +1,79 @@
+[
+ {
+  "id": "from-the-lake-to-the-top",
+  "name": "From the Lake to the Top",
+  "laps": 1,
+  "isLoop": false,
+  "waypoints": [
+   [1216.41, -6851.18],
+   [278.75, -3978.13],
+   [-575.21, -876.91],
+   [-686.91, -207.15],
+   [1030.03, 309.89]
+  ]
+ },
+ {
+  "id": "summerhill-hill-repeats",
+  "name": "Summerhill Hill Repeats",
+  "laps": 3,
+  "isLoop": true,
+  "waypoints": [
+   [100.2, -3419.94, "turn"],
+   [-379.16, -1919.73, "turn"]
+  ]
+ },
+ {
+  "id": "waterfront-to-the-lighthouse",
+  "name": "Waterfront to the Lighthouse",
+  "laps": 1,
+  "isLoop": false,
+  "waypoints": [
+   [-571.98, -7815.14],
+   [1315.99, -7103.69],
+   [2332.43, -6583.22],
+   [3005.57, -6750.7],
+   [4681.42, -6599.71],
+   [5464.44, -5862.86],
+   [3928.97, -9969.67]
+  ]
+ },
+ {
+  "id": "distillery-and-canary-laps",
+  "name": "Distillery and Canary Laps",
+  "laps": 4,
+  "isLoop": true,
+  "waypoints": [
+   [2326.61, -5992.12],
+   [2449.21, -5950.98],
+   [2517.28, -6150.65],
+   [2708.97, -6084.5],
+   [2780.56, -5998.47],
+   [3030.88, -5853.88],
+   [2699.71, -5865.09]
+  ]
+ },
+ {
+  "id": "there-and-back-on-the-spit",
+  "name": "There and Back on the Spit",
+  "laps": 1,
+  "isLoop": false,
+  "waypoints": [
+   [5464.44, -5862.86],
+   [4875.61, -8727.41],
+   [3928.97, -9969.67, "turn"],
+   [4875.61, -8727.41],
+   [5464.44, -5862.86]
+  ]
+ },
+ {
+  "id": "sprint-from-y-e-to-the-don-river",
+  "name": "Sprint from Y&E to the Don River",
+  "laps": 1,
+  "isLoop": false,
+  "waypoints": [
+   [-731.99, 64.85],
+   [1316.74, -7104.53],
+   [3451.96, -6096.3]
+  ]
+ }
+]
