@@ -15,10 +15,29 @@ Names are in small letters, with underscores between words.
 
 ## Sources
 
-The models are made from open data. `attribution` in the `place/place.toml` of each map names the sources that have to be credited, with their licences.
+The models are made from open data: OpenStreetMap everywhere, and what cities, provinces and countries publish openly.
+[ATTRIBUTION.md](ATTRIBUTION.md) names, for every map, the sources that have to be credited, with their licences.
+It is written from `attribution` in the `place/place.toml` of each map.
 
 ## Licence
 
 The maps are available under the [Open Database License (ODbL) 1.0](LICENSE.md). You may use, change and share them, also commercially, if you credit
 "mradamcole/real-world-models" and the sources of the map, and share databases that you make from them under the same licence.
-What the maps contain from other sources stays under the licences named in `attribution`. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+What the maps contain from other sources stays under the licences named in [ATTRIBUTION.md](ATTRIBUTION.md). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+## Thanks
+
+We gratefully acknowledge the open data and the open-source software these maps are built on. In particular, thank you Toronto for all of your open datasets!
+
+This repository holds data only, no software. The maps were made with these open-source libraries, each under the licence it states:
+
+| Library | Licence |
+| --- | --- |
+| [laspy](https://github.com/laspy/laspy), with lazrs | BSD-2-Clause, MIT |
+| [NumPy](https://numpy.org) | BSD-3-Clause and others |
+| [Pillow](https://pillow.readthedocs.io) | MIT-CMU |
+| [pyogrio](https://pyogrio.readthedocs.io) | MIT |
+| [pyproj](https://github.com/pyproj4/pyproj) | MIT |
+| [Rasterio](https://rasterio.readthedocs.io) | BSD-3-Clause |
+| [SciPy](https://scipy.org) | BSD |
+| [Shapely](https://shapely.readthedocs.io) | BSD-3-Clause |

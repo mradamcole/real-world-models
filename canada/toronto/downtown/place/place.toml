@@ -17,7 +17,7 @@ attribution = [
 
 # Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
 [shared]
-folder = "canada/toronto/yonge_soudan"  # <country>/<city>/<unique name>, in small letters, digits and underscores
+folder = "canada/toronto/downtown"  # <country>/<city>/<unique name>, in small letters, digits and underscores
 covers = "Yonge Street from Eglinton Avenue to Queens Quay, Soudan Avenue from Yonge Street to Bayview Avenue, Mount Pleasant Road from Eglinton Avenue to Davisville Avenue, and the waterfront: Queens Quay from Bathurst Street to Parliament Street, the Distillery and Canary districts, Cherry Street, Unwin Avenue and the Leslie Street Spit"
 authored = 2026-12-24  # when it was made
 notes = "Over 80 landmarks, over 110 free-standing structures and many fronts are described from photos; other fronts are guesses"
