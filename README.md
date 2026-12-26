@@ -35,7 +35,7 @@ So please bring your maps and corrections here: a fork made to send a pull reque
 
 ## Thanks
 
-We gratefully acknowledge the open data and the open-source software these maps are built on. In particular, thank you Toronto for all of your open datasets!
+We gratefully acknowledge the open data and the open-source software these maps are built on. In particular, thank you Toronto for all of your open datasets 🦝❤️
 
 This repository holds data only, no software. The maps were made with these open-source libraries, each under the licence it states:
 
