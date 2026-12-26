@@ -25,6 +25,14 @@ The maps are available under the [Open Database License (ODbL) 1.0](LICENSE.md).
 "mradamcole/real-world-models" and the sources of the map, and share databases that you make from them under the same licence.
 What the maps contain from other sources stays under the licences named in [ATTRIBUTION.md](ATTRIBUTION.md). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+## One world model, open to everybody
+
+This repository is open source under the [Open Database License (ODbL) 1.0](LICENSE.md), and always will be.
+
+You are welcome to fork it. However, we ask that you do not keep a fork going as a world model of its own, as that leads to several world models that are
+updated independently of each other. We believe the bigger benefit is a single, comprehensive world model that is always up to date and open to everybody.
+So please bring your maps and corrections here: a fork made to send a pull request to this repository is exactly what we hope for.
+
 ## Thanks
 
 We gratefully acknowledge the open data and the open-source software these maps are built on. In particular, thank you Toronto for all of your open datasets!
